@@ -1,0 +1,65 @@
+{
+  "DOCX_opening": "Both files reopened successfully with python-docx; native Word UI opening/rendering is not claimed",
+  "all_pages_rendered": 57,
+  "automated_layout_checks": "Narrative completeness, text/image overlap, page bounds, blank pages, glyph replacement, DOCX ZIP/XML and semantic reopen checks passed",
+  "documents": {
+    "paper": {
+      "docx": "documents/revised/DhakaNest_Academic_Research_Paper.docx",
+      "docx_sha256": "f8654bed2ecb4d3b0924d43e17dd7b867f1a47fe4b758102e1263bc80fd2b9cf",
+      "equations": 12,
+      "figures": 11,
+      "numbered_tables": 7,
+      "pdf": "documents/revised/DhakaNest_Academic_Research_Paper.pdf",
+      "pdf_pages": 18,
+      "pdf_sha256": "ff0c9fb59f7ed87157435d1d31a2b7fe102a19d90fea8e0aa4172dfe22254fbf"
+    },
+    "report": {
+      "docx": "documents/revised/DhakaNest_Complete_Research_and_Development_Report.docx",
+      "docx_sha256": "afaf62f95f3f42f203d7d791170e5afbb6e5f3d364d47419499d1e11b7db22c9",
+      "equations": 12,
+      "figures": 19,
+      "numbered_tables": 14,
+      "pdf": "documents/revised/DhakaNest_Complete_Research_and_Development_Report.pdf",
+      "pdf_pages": 39,
+      "pdf_sha256": "a5da1030957cb5b988d8e127e9ddbc44448b2b2e201b320f9a0581d3683c6515"
+    }
+  },
+  "heldout_rankings": 0,
+  "model_inference": 0,
+  "native_Word_render": "Not verified for revision; earlier Word automation did not complete and is documented in the preserved v1 QA. No new Word process started.",
+  "new_experiments": 0,
+  "new_human_judgments": 0,
+  "new_routing_calls": 0,
+  "original_archive_sha256": "e350a120f89578b5989902fa763c038250d5b866bbdd1a2336a98fbfd278ac85",
+  "protected_files_reverified": 1999,
+  "remaining_issues": [
+    "Fill five editable author/institution placeholders with verified details",
+    "Native Microsoft Word layout rendering remains unverified",
+    "Research protocol/PolicyB and final-heldout approvals remain separately pending"
+  ],
+  "runtime_seconds": 23.766000000061467,
+  "tests": [
+    {
+      "modules": [
+        "research.document_revision_v2.tests"
+      ],
+      "returncode": 0,
+      "tests": 22
+    },
+    {
+      "modules": [
+        "tests.test_recommendation_part1",
+        "tests.test_recommendation_part2",
+        "tests.test_recommendation_part3",
+        "tests.test_recommendation_part4",
+        "tests.test_recommendation_part5",
+        "tests.test_recommendation_part7"
+      ],
+      "returncode": 0,
+      "tests": 128
+    }
+  ],
+  "tests_passed": 150,
+  "tracked_diff": "",
+  "verdict": "PASS_WITH_IDENTIFICATION_AND_NATIVE_WORD_LIMITATIONS"
+}

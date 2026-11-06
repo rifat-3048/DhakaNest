@@ -1,0 +1,17 @@
+{
+  "allowed_after_authorization": "Only the approved computational measurements; no human metrics or relevance ground truth invented",
+  "analysis": "Family-stratified descriptive distributions first; no IID-profile significance. Any confirmatory H5/H6 inference requires a separately approved exact hypothesis/ground truth/chance model and dependence assumptions",
+  "authorized": false,
+  "permitted_now": "Input, hash and existing non-outcome integrity checks only; no new held-out ranks or policy selection",
+  "proposed_after_approval": "One versioned computational-only140-profile run with all methods/parameters/QC frozen, all cases reported and no human metrics",
+  "requires": [
+    "Supervisor-reviewed no-human/provider amendment and chosen QC requirement",
+    "Frozen versioned methods, ties, seeds, controls, perturbations, metrics and exclusions",
+    "Development implementation/tests complete; no further tuning after unlock",
+    "Explicit separate user authorization for final annotation-independent held-out run",
+    "Append-only manifests and report every profile including empty/uncertain/adverse results"
+  ],
+  "split": "60 development/three families; 140 held-out/seven families unchanged",
+  "status": "NOT_AUTHORIZED",
+  "tuning_after_inspection": false
+}

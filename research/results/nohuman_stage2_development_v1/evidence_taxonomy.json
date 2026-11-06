@@ -1,0 +1,30 @@
+{
+  "assumptions": [
+    "Provisional PolicyB is not approved",
+    "Warm prepared-kernel timing excludes IO and shared preparation",
+    "Resource stop limits and fixed seed42"
+  ],
+  "derived_metrics": [
+    "Candidate reduction percentages",
+    "Jaccard/displacement and score deltas",
+    "Aggregate distributions of directly computed values"
+  ],
+  "direct_computational": [
+    "Literal software-case observed acceptance/rejection",
+    "Actual ranks, scalar scores and deterministic-repeat checks",
+    "perf_counter times and process working sets"
+  ],
+  "human_dependent_not_computed": [
+    "Relevance/retention, NDCG, Precision, satisfaction, superiority, human-grounded p-values"
+  ],
+  "previously_frozen": [
+    "ORS cells and raw receipts",
+    "Stored XGBoost assessments",
+    "Historical official-test predictions/targets",
+    "Prior QC outputs used ONLY as replay checks"
+  ],
+  "uncertain": [
+    "REVIEW_REQUIRED routing candidates are neither failures nor successes",
+    "Malformed raw-record correctness claims blocked if literal tests fail"
+  ]
+}

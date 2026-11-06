@@ -1,0 +1,15 @@
+{
+  "protocol_version": "1.2.0-phase4-noroute",
+  "status": "DRAFT - SUPERVISOR / ETHICS APPROVAL PENDING",
+  "common": {"top_k": 10, "knn_k": 10, "ties": "Stable listing ID ascending after method keys; input sorted by ID", "eligibility": "Identical non-route eligibility; no fake routing fields", "component_reference": "Unmodified production wsm_v4 scalar functions", "feature_reference": "Unmodified production property feature construction; sklearn cosine brute neighbors; new non-route view instead of routed response", "held_out_execution": false},
+  "methods": [
+    {"id": "NR_RANDOM_v1", "definition": "Seeded uniform eligible permutation: seed string 42:profile_id:trial. Trial zero nominates top ten for draft pilot. Future random reference averages 1000 trials 0..999 within a fully judged declared pool, before profile aggregation."},
+    {"id": "NR_FILTER_v1", "definition": "All eligible inventory; created_at descending then ID. Missing timestamps sort last; if all absent, explicitly report identifier-order baseline."},
+    {"id": "NR_KNN_v1", "definition": "Production property-feature cosine similarity; choose top ten from the method input pool. No WSM ordering."},
+    {"id": "NR_WSM_v1", "definition": "Four-criterion score over ALL eligible candidates; not forced through KNN."},
+    {"id": "NR_HYBRID_v1", "definition": "KNN top ten then four-criterion WSM ordering. S_NR=sum(priority*score)/sum(priority), budget/space/amenities/rent_fairness only."},
+    {"id": "NR_AREA_FIRST_v1", "role": "secondary neighborhood-preference comparator", "definition": "Predeclared preferred micro-area, then broad area, then outside; distance from maximum rent budget, recency and ID break ties. Never derives areas from destinations/ranking/labels.", "justification": "Profiles already contain independently declared conventional neighborhood preferences. Display only these neutral neighborhood preferences to assessors; forbid inference of commute feasibility."}
+  ],
+  "no_equivalence_claim": "None is the unchanged production five-criterion B_FULL. No dummy Location score or route object is constructed.",
+  "provenance": ["Source function hashes", "Input/pool fingerprint", "Exact four component values/weights in INTERNAL outputs only", "Method/seed/trial/K/feature order", "Dependency versions", "Eligibility counts", "Model assessment source unchanged"]
+}

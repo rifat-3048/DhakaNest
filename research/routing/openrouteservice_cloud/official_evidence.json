@@ -1,0 +1,13 @@
+{
+  "review_date_client": "2026-11-04",
+  "endpoint": "https://api.heigit.org/openrouteservice/v2/matrix/driving-car",
+  "profile": "driving-car",
+  "migration": {"url": "https://ask.openrouteservice.org/t/deprecating-api-openrouteservice-org-in-favour-of-api-heigit-org/7912/", "finding": "Official team announcement replaces api.openrouteservice.org/v2/matrix with api.heigit.org/openrouteservice/v2/matrix; existing keys apply. Deprecated-host shutdown scheduled 2026-11-02 through 06."},
+  "quota_migration": {"url": "https://ask.openrouteservice.org/t/reducing-the-quota-of-deprecated-api-api-openrouteservice-org/8013", "finding": "Deprecated hostname quota was reduced; dashboard reflects new hostname. No use of deprecated quota as another allowance."},
+  "matrix": {"url": "https://giscience.github.io/openrouteservice/api-reference/endpoints/matrix/", "finding": "Explicit zero-based sources/destinations; default all-to-all forbidden in this workflow; locations longitude/latitude; request both metrics; distance units m, duration seconds."},
+  "free_plan": {"url": "https://staging.openrouteservice.org/plans/", "access": "Official-domain indexed copy readable via search; direct requests currently return 403. Main /plans returns 404 during website outage.", "published_standard_matrix_daily": 500, "published_standard_matrix_per_minute": 40, "account_specific_verified": false},
+  "matrix_restrictions": {"url": "https://staging.openrouteservice.org/restrictions/", "access": "Official-domain indexed copy; direct 403 during website outage", "standard_max_combinations": 3500, "with_dynamic_arguments": 25, "dynamic_arguments_used": false},
+  "quota_semantics": {"url": "https://giscience.github.io/openrouteservice/frequently-asked-questions", "finding": "Daily window resets after 24 hours from first use; daily exhaustion 403, minute limit 429; remaining/reset may be supplied in headers."},
+  "scope": "Published defaults are not proof of this account's remaining allowance; observe response headers/errors and apply stricter local limits.",
+  "local_policy": {"origin_batch": 100, "destinations": 12, "interval_seconds": 2.1, "max_attempts_in_24h": 90, "max_retries": 2, "single_concurrent_request": true, "billing_or_upgrade": false}
+}

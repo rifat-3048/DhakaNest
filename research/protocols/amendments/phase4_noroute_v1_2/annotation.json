@@ -1,0 +1,19 @@
+{
+  "protocol_version": "1.2.0-phase4-noroute",
+  "rubric_version": "NR_dwelling_rubric_v1",
+  "status": "DRAFT - SUPERVISOR / ETHICS APPROVAL PENDING",
+  "collection_authorized": false,
+  "minimum_independent_valid_ratings": 3,
+  "assessors": "Consented adults familiar with Dhaka renting; disclose conflicts. Exclude authors of profiles judged and persons exposed to method outputs. Opaque assessor IDs; participant identity key separate and access controlled.",
+  "scale": {"0": "Unsuitable: clear mandatory dwelling conflict or clearly unacceptable overall", "1": "Weak suitability: substantial compromises", "2": "Reasonable suitability: acceptable compromises", "3": "Strong suitability: compelling overall dwelling match"},
+  "instruction": "Judge holistically from disclosed facts. Ignore commute feasibility, travel spending and supposed neighborhood travel access. Do not compute weighted components. Rent value is a human opinion, not model calibration truth.",
+  "shown": ["Raw dwelling requirements without numerical priorities", "Household size as descriptive context", "Neutral predeclared neighborhood preferences", "Dwelling rent, type, rooms, size, furnishing, amenities, availability and area labels", "Synthetic-data disclosure"],
+  "hidden": ["Destinations and commute constraints", "Coordinates", "Routes and travel spending", "Weights, similarities and scores", "Predictions and stored rent assessment", "Algorithm identity and rank", "Sampling/nomination source", "Other assessors' judgments"],
+  "presentation": "Independently seeded permutation per opaque assessor ID; retain presentation digest internally. No invented assessor IDs or completed judgments in preparation exports.",
+  "response": {"fields": ["pair_id", "assessor_id", "rating", "cannot_judge", "rationale", "missing_information", "submitted_at", "rubric_version", "source_type"], "rating": "integer 0..3 or null only if cannot_judge", "cannot_judge": "Boolean; missing-information explanation required if true. Never converted to zero.", "source_type": "human only after approval; synthetic_fixture reserved for tests; EMPTY_TEMPLATE_NOT_A_JUDGMENT is never imported as a response."},
+  "agreement": "Compute ordinal Krippendorff alpha on original independent ratings before adjudication; disclose missingness, distribution and uncertainty. No-variation alpha is undefined, not perfect agreement.",
+  "pilot_gate": "Supervisor must prospectively approve agreement/quality thresholds and workload. Below approved gate, revise guide on development data and repeat pilot; do not tune rubric against method effectiveness.",
+  "quality": ["Separate practice tasks excluded from analysis", "Prespecified repeated-item and comprehension checks", "Completion-time flags are review prompts, not automatic exclusions", "Session-level exclusions documented before method unblinding"],
+  "consensus": "At least three valid independent ratings; median initial label. Preserve all initial responses; rating range >=2 or mandatory-rule disagreement triggers blinded senior adjudication. Even-count noninteger medians require adjudication, not rounding.",
+  "audit": "Append-only versioned imports with file/source checksums; corrections are new versions, not overwrites. Rationale/conflict and QC/adjudication logs retained separately from ranks. No real import CLI in Phase 4A."
+}

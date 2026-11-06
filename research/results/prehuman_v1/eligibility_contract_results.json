@@ -1,0 +1,224 @@
+{
+  "cases": [
+    {
+      "actual": null,
+      "case": "valid",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "max_inclusive",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "budget",
+      "case": "above_max",
+      "expected": "budget",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "min_inclusive",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "budget",
+      "case": "below_min",
+      "expected": "budget",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "flex_inclusive",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "budget",
+      "case": "flex_exceeded",
+      "expected": "budget",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "property_type",
+      "case": "wrong_type",
+      "expected": "property_type",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "bed_min",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "bedrooms",
+      "case": "bed_below",
+      "expected": "bedrooms",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "bath_min",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "bathrooms",
+      "case": "bath_below",
+      "expected": "bathrooms",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "area_min",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "area",
+      "case": "area_below",
+      "expected": "area",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "area_max",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "area",
+      "case": "area_above",
+      "expected": "area",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "preferred_not_hard",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "furnish_match",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "furnishing",
+      "case": "furnish_wrong",
+      "expected": "furnishing",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "move_equal",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "move_in",
+      "case": "move_late",
+      "expected": "move_in",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "must_have_amenities",
+      "case": "missing_must",
+      "expected": "must_have_amenities",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "nice_not_hard",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "household_descriptive",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "base",
+      "case": "unavailable",
+      "expected": "base",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "base",
+      "case": "unapproved",
+      "expected": "base",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": null,
+      "case": "no_coordinates_needed",
+      "expected": null,
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "INVALID_DATA",
+      "case": "boolean_rent",
+      "expected": "INVALID_DATA",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "INVALID_DATA",
+      "case": "nonfinite_area",
+      "expected": "INVALID_DATA",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "INVALID_DATA",
+      "case": "missing_area",
+      "expected": "INVALID_DATA",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    },
+    {
+      "actual": "INVALID_DATA",
+      "case": "missing_assessment",
+      "expected": "INVALID_DATA",
+      "pass": true,
+      "source_type": "independent_rule_contract_fixture_not_human_relevance"
+    }
+  ],
+  "passed": 31,
+  "scope": "Correctness on prespecified cases, not empirical rental suitability",
+  "total": 31
+}

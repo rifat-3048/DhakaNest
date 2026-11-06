@@ -1,0 +1,1764 @@
+{
+  "derived_separation_summary_m": {
+    "count": 19,
+    "max": 203.16259642225197,
+    "median": 176.8808856357192,
+    "min": 152.4629623589133
+  },
+  "origins": [
+    {
+      "derived_coordinate_to_snap_m": 174.31464740442127,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-efa50b8a02b06050a824669d",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-efa50b8a02b06050a824669d",
+      "original": {
+        "latitude": 23.8228576,
+        "longitude": 90.426008
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 174.42,
+      "route_evidence": [
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-bcce67567e3eeffd88dabd3ce13f9e79aa63aeb81b153329285824f3d95ca635",
+          "physical_key": "physical-7bbe9f02dbc28b81d8c8a9952eb6d7adece0a9a55c8858240d2e4f558a4e9538"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-6d0e7dc478e8f0c6469d54079746a182f84b9d8340f4e6706a63bf726daa70d5",
+          "physical_key": "physical-1cc1e30ab93a585fb4541ce3d760986fa3901729f14b66ce73b1eeb9fd86c8aa"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-c970e242c86ee2f86f4311720323c2cb269d81c4ac86ac2b9f81a7b65598bf38",
+          "physical_key": "physical-7027968bfd0ea8bef4491eea00a228f129d2f2cdbea554cffaba57905001cc18"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-3233274f24a07b5078419fefb7f0e9e9baa3120f1939682bbce1ef4159144fe3",
+          "physical_key": "physical-c182f5239e29c049a79561c71a7d37a58142706abfa4f772e65f8c1e08071454"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-5fed8f89eed8c8bf9858dd2f76a4a024feb2adf15f772831890513f6306b78c4",
+          "physical_key": "physical-a36ecd02ee9f5f70ce56141145cd217af5b9375f0306b9648501da04703d9390"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-79b515364b4bb0fc959544ac370c005edaeb73fa38f03db82c99f4fa866b9fdc",
+          "physical_key": "physical-c8ddca808e37e6182d317373f17398eb830299ae22f6759490da7abf208d077b"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-1797bef42bc3b83e27cc3ce3ba989411ac272da74979ce9c3d7ad3cb1493aceb",
+          "physical_key": "physical-a4c1cf65ae693317695061d0a2dc3805b4d77da55d5de69453b5ccb0a0eef180"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-be8d37530eceee9cfcd18da1203d676deeb9b157b798638aa6c8c5609ebf9d19",
+          "physical_key": "physical-b802aae2b3bd5c5ec4eb1ff298833e779d351e18468443f18b28b698b88fca26"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-6291423da1f1a9bfae858acde64b60eec27f9d6c288886a28f352b6f6adfe344",
+          "physical_key": "physical-c999c85d299f3e12dccbbfc40c807b066e23220f610c1d8102674d1d6f8bdbcc"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-cc196acc7c22fd317db65ae2700d214c3a4df2a3d3904555633b11af7e3a2380",
+          "physical_key": "physical-08bccb57bc1ec4b4c8b35ef8b1eafafb49be777d40478d0789bd78928bc62288"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-d06ea2bb5bb635efef693ea996b34070c03774c3a50a7c580a057a8bbd799c01",
+          "physical_key": "physical-dd976d9fdb98a11803e6b83316012f90df1162858ddaf0af1ce108ad68e76f5d"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-5c047c2bda75b5233c3cc700233d9860e2c06204ad051b0f9cf706b187ae1ea0",
+          "physical_key": "physical-f7c51c60c15c76d54111c6d5981557022ffb64f4639cb211030508146bdfb8cd"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.821862,
+        "longitude": 90.427333
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 172.13652871314585,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-5af8e9f70be691d709555b78",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-5af8e9f70be691d709555b78",
+      "original": {
+        "latitude": 23.8234489,
+        "longitude": 90.4265386
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 172.29,
+      "route_evidence": [
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-c10ee37cb69fb463970a8aba1f2e14dedfc0718df05e10eacec462661cc2a43b",
+          "physical_key": "physical-47834ec7d7b250335a1711c1cfd0796c635e70460e20b12414dc1c011af93953"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-e74194a6785e45a3b31aaa1e11bee3521af4a2e06b1ae3d6a3d2464c2c69bd88",
+          "physical_key": "physical-a7a76696dfc8c8dbd5b3a8a5f6a615956f33a13e5b6701ab121761b54b39363d"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-b55fd1c7c45a299d59a341264115862dd98e3ea8dcce5e715c41a70775a2b925",
+          "physical_key": "physical-e442658e9f9ed6fceb854f658114db192a113e3d83e3e00458b52dc0cc7e17a2"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-f00ad86a49b4fa34eab36a9869c3bdaef9ddc676ca33fc9af49a0e24bdfdd0b1",
+          "physical_key": "physical-792c3f45ee5ad0a664a9f132669e6d9813eb1b7f9f8db943b6e80cb5508535a3"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-ac31a7c6950ef271ee33453f0bac4e4ed74b0ce5fe37bb8c9574bb87a176c0a0",
+          "physical_key": "physical-d9c557e3d593dc7d54f5b83be847968ace8aa104796dbae8e3e28f4b400947ee"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-e0e88e1d12c610cc6ed6bc956864668482a3fe853f7cd19f2dff225075e6e1f2",
+          "physical_key": "physical-4bd2874e98d80a0af4bc93abee4d0a2681a90644750f3161f1fe4369a9c85d62"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-fbb7b19e8240a2b12a086f2d2f39d6048c7ba85344817912fa5a1c839a9654ff",
+          "physical_key": "physical-56372c2a057b93b51923202bf29ec768310e00a044774123f2342bb907da4acc"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-3bf3e1d5a141c4f0c2d3ec4b5b21a9de49fec4794ce095a1dfaa41557ffdfce4",
+          "physical_key": "physical-91646c703c804fe86c8b9271105fc1c75e783e0fb52b060381e2cfe06da4d62d"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-dfa7ff3abec393fefab0764bac2b30356ef6714938c89aa65f51a8f4f42b6fd2",
+          "physical_key": "physical-65edab18a7ea10010ac143665b785f09950afc72aa18cee06bd475d1c24b17d8"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-71ce637b980ae434408619984323894601782680b3c0eb1317c373c064abbfd8",
+          "physical_key": "physical-193679a5581364b0401f8a78b30c9cd4402040fcf37af3bafba35ff3b438bc01"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-10f0a53fbb6de46f719f58bfda335dfac985a7101d8192404dc21a62b0ae6ec7",
+          "physical_key": "physical-216e99d6d9733e303ad1170ccd22f469736c9d824dbb30588aa29ebff0acd5b8"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-0a1a120c6698e8d739a8e1cc9c0e494f237574df81359b6389aa56304d2fbdab",
+          "physical_key": "physical-5f7b990af333ea20e4e1b0144189c835a21598dfa7ec61c2b61f09a73298f569"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 189.63311308218704,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-2d20df81a32961753afed7d9",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-2d20df81a32961753afed7d9",
+      "original": {
+        "latitude": 23.8230437,
+        "longitude": 90.4259862
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 189.83,
+      "route_evidence": [
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-b70d422670c04172dd34a36d9ed834a7f6cada19f47721c1dbaf46daad785da4",
+          "physical_key": "physical-a6ba7219df7df35251867280131c271176f0eb227a3b08c8e116d4176ecf39d3"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-656cd47840d05e61c54770ce177f45f9eca53247291c7b2bf43fe1271db39570",
+          "physical_key": "physical-c6d03099ca0727493106d51782f2285cb7ed72f37f6c885bd3edefa2be8708f2"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-aa62be6a39f67b657f6567344d745935b059811c92839c5e75a33cd32dce6d4e",
+          "physical_key": "physical-806585bbd3e863a14a2b8a5b017940e061ff5778eb22bdd3b7309730141672a9"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-32911ad406c602472cb7527c9f146278cd4542596889b2f7f8228fc17729ed16",
+          "physical_key": "physical-97288d81bfc9c515da3997d0dfc0d91adea0ca069c96235de09a9b215d6d8d83"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-79ea23520a36919e790bdb8bfe32a8dae8f659f79c8bfe382b4dc391e166b67a",
+          "physical_key": "physical-61151b63c7a2c88d5deff563fd32136f15d5715719877f5e909baca3e03fb4eb"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-8c7cc73f7782c8f6808e5469403ba28485e3b32738b87f7c4fddea68927be83c",
+          "physical_key": "physical-702eb6b0ffd931bffa55e4858c5dc34d95057747580edecbc732342e265fca41"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-0c073cdee5605c86ac45f24f018b6c90044aa73f14f8d363cc9caf09732a768f",
+          "physical_key": "physical-bcc48ea6fa608eb077214c09a1d2dfbb22f601f984fef6ab5d2f27a779396f4b"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-66ad6450f050a787f96802b50c711d24938584692feb3efb1ee6a83aed06ffd8",
+          "physical_key": "physical-2a7c9ba8e92ef4be7b9fa8c9c8eb7c029b4997bbdbde2b6434f83a27b21442dd"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-6d9a3f07c255573069b7a2840c7d0a3c766cd5a8f376a149b10fc881bd4905ce",
+          "physical_key": "physical-31a4e16b70b9dcc4afa1d07d85155b967709aee3276666ac258946127dfa4608"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-5344b7be347083028042d2e87b4c4b3766313d03423cbb2131e59eba89622381",
+          "physical_key": "physical-af0775956fd3ffd942ed600f788d1c577d7eeca3c8238cb9238f092ab60eeed7"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-573b657ff7718e2143039e959c76d4fabfe3477863f8d5cab55ab08f1e417ed0",
+          "physical_key": "physical-1071d846f1e563d73176f9a34b6853c5fb5186f309c2f41485ea86556bf6e365"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-e1449dc13e68f2b8fc971a7a2a60cb4d05d4a664ffa3d40b7bb5d1ac9f1cbec7",
+          "physical_key": "physical-c1f9790debd5136ec5b84eb1ddc01fbea8dd63b01dbdfae3ea80d6b355cd3b72"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.821862,
+        "longitude": 90.427333
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 166.9780713280849,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-b48bb2ea33f90cc4692137e6",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-b48bb2ea33f90cc4692137e6",
+      "original": {
+        "latitude": 23.8233697,
+        "longitude": 90.426527
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 167.09,
+      "route_evidence": [
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-93ff9308a1c9fef4e2ff95fedb1c592684ac439e2c38dd8eb84612a97acebe46",
+          "physical_key": "physical-d0dda6289045c47dd29d40c54741f3c5e3c3bdb133db319c67470c25c3de8a00"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-0f3425bd202eeef1f941a741552e53dadb1c5abe997411e4a7d5f4a651279b73",
+          "physical_key": "physical-7e65bc93bf55f7cfdae7970745e0a8af5d9262824601eae6b7d1a14d869444ec"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-2ebfcfe323c6badfebc30f74435ae7ca29c2536824eafe864710ee8e07b6a81b",
+          "physical_key": "physical-712d54d8ddc86450abd76e4258639ee19bff584b883397814897883248bcbaea"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-fcdbf45de19ebf2fe4b9e06eab287f143232159b62a6c1e98187fdf6a2b76028",
+          "physical_key": "physical-4306f2346763bf0872e1f18e474be1de550915621856262a7a8b63ecd81fabf3"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-cf270a25df8293d6d3030f8932c8ad148ac6d8ed7e228ff2a75b5a15a9fc0435",
+          "physical_key": "physical-8fe47db6db8aa356babbc19e63aeb3967fb21617a55f04369fb4340cdc36da2d"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-7848c77c41794efde4d13531c971deff0946d3e98a915c0297aa65262c5c539e",
+          "physical_key": "physical-77edd8eb215dd78f0519f7d8a90151cc7f73bcc8238bdf5924c075c826f1e967"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-1a6be6bc2ed4dd306fbe691b686250080b0372b0bd72e9f4fab62e6eb1c3dec1",
+          "physical_key": "physical-fc8fccd5396078a6db1987e2615f3189abb25e4242b6aa15c35c4a5f181ea9b6"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-3525f9213097f88ffe8b837b64f5089d229c8aac027a4658bbb8d824544ff28a",
+          "physical_key": "physical-eadc6cb926146080f647631dea7dfac8033225c5a4ed6d0836678736742efe51"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-cc7f5e506a032d7e72efd7fa04be83782aca24ed48497c3d965b515709bc49ff",
+          "physical_key": "physical-95f89e53aab63eb0d0f5a072386ee2fa8b32991e34e33b434c4d7c3ce717ec84"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-e4c8669a6a687368793f33849d8f31e5d054c6e86cedc8d82623d4e214a092bb",
+          "physical_key": "physical-7a2bd7fada202ecbe1b2ec25d5fd4911bbfd60dbdecab3cf4c280802f31a7ff9"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-b534d7c7910ca722f8256754d5cc9f933df96bef87c61d65cb1c12530c0f11e8",
+          "physical_key": "physical-4be585bddf07e7a8ae6b0c4c92d125f9ce2fb473d300c13c70804bf9a4fe3f77"
+        },
+        {
+          "batch_id": "3374b990f080961fd7b525159a779bd8e73c6b6e0d6d61a240289abe0d70a3c0",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-b891c9fa67fee12c1a254e86707b37015595ad8fe5627d7455593d77ee8c5d14",
+          "physical_key": "physical-f5c824760a884cb57672f9d79263768087984d123bd73d2d9f07f1b12da77deb"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 193.7712269049069,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-4784c821746f9ce9faac00d4",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-4784c821746f9ce9faac00d4",
+      "original": {
+        "latitude": 23.8233884,
+        "longitude": 90.4261837
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 194.48,
+      "route_evidence": [
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-948e6005c83ed4ab03ad420ea1fcc8a5783555b2329440eba705b4ee94e68664",
+          "physical_key": "physical-66ef6e18f4eddae9262686e9565c79a6cf0e45800539b9d28ef9f38c753005d6"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-6b496b802234e83a16d05001aa1c16e85963bd6b39857e15984a12b064795239",
+          "physical_key": "physical-bd54ea43b5b0015d8babf5f13c6e9cb5725125e564bc14d633931f16e6af2f73"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-ff6d19659c612899d09139fab8ec6209ff2b5fd3614b41869738af5be6b49f00",
+          "physical_key": "physical-f92e2b481c81acb5f71b6c5a08d86f40354b34da8b301ca87d46bbed2b2a7ffe"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-0374c3e05e9cb22a215d4f22cf871a3b27834b33cdb48d432c5e2db836d21683",
+          "physical_key": "physical-2ee3eeaf24a468ce6a33e4db5908e0bad95a5f0755c095ecac06a3628304dd99"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-280de0a94bd1f4e1d87e4d325a49e91da9b56af4712f0c4d5b1c4f3ca878e760",
+          "physical_key": "physical-f248303ac9688650aa2b5724257079f288d72e8c720169f11747e2682f51a7d7"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-2ee3a55a2d245c06054f52ef87b2deb6534fdb0db6b562d224c107c23e55c99c",
+          "physical_key": "physical-fffecaa2f3a8304a10f43d07561c95a349b914b9e50bb520735e2c9f89cab671"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-24fccd8f24d750f73315b42f619e8faa27adc54372d705219c1bf96c41e88e5b",
+          "physical_key": "physical-0b27d4490754ae0c83b5c5a3acd6d844ff83a09752ae7bd0f90b3501662d95a8"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-f460931f940aac1b4313315e84afaf04f2239f40d4194f685a1eb7de80f7b157",
+          "physical_key": "physical-db760c223f1b71e574193e52bf2d804aeec12bdd7e1872fed49abcca7ddeeef8"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-5ee1ba373e2941a812449a0979b5a1a16972d4d092fcfba12d60bc365a632563",
+          "physical_key": "physical-f1ade55d15c967a8fbf059c61f2855130c83016b803c7fd1ca4489ab99ef67b0"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-ccb4a3afebbe035852c4823adb5e8cb94d9504d6a68f3595bfd06c9692ae4941",
+          "physical_key": "physical-9b3938d84fd0ae43096316328fef82fa37ce949f9ffaa2c537893200af06267e"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-daff402ba20e2c07bc9cc14fa8b159302270ac0efa5cee73516db8d84aa4cb8b",
+          "physical_key": "physical-0f7deae35d55e819e381ac556c87d14152ab79536c726e1899109d5246b34fb7"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-0fbdd984ed95a5823bdf842826c7dbde5bfa8d089ab6638d32359743b9599513",
+          "physical_key": "physical-7fa8b9944b1b765f9880dc33be738f28e6df1640e7cd338596651d51d91d85f2"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.82506,
+        "longitude": 90.426745
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 171.07139250301267,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-df895497b26bf3c070ebbb17",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-df895497b26bf3c070ebbb17",
+      "original": {
+        "latitude": 23.8234836,
+        "longitude": 90.4265921
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 171.26,
+      "route_evidence": [
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-8541986b7ba186ce004a575b9d2027fbad1f731581e0ae0c30ccb4ebdcd37eb5",
+          "physical_key": "physical-df710aa6c3c4f9a72acb1a4b269ad9b8a0b24889c7ca284275a88f4399f93340"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-f7bef600bf7c88f3b7fb148d629129b1841052c3ae0127927e73324852d58709",
+          "physical_key": "physical-3f0cc575922728b319c1bd9f81aa3259c2ce50c9762393ab0e214b516cfe4921"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-1d3c403d47b458c0ffa7f0bdb35bdaa7a83a4fcbcd09cec1b73c8ba5f04e4d24",
+          "physical_key": "physical-59ae88ac9cbd06a2788f72f3afa8d90aa95f8949d852455b9226dce500d45e7c"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-f532d3c93afb0cfde25904e0b3ebeb08348327992459bdc4b720c81c56ccdead",
+          "physical_key": "physical-1d48a42062de2006440ed0d6461dd3597dca4709b4bb61efc19a49ad1e063869"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-f5dcddbacaa658a769b78a5a6bb46fa71086ce7364c006e083d87bf2bf7d4872",
+          "physical_key": "physical-c12ccaeae530bf84d77b0df6b614928e7df725df0efa5a8dffff82c2a94376a6"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-29c083ee6858164dad3b962413f07fc376f7140342da7a48736864f9154e69cb",
+          "physical_key": "physical-b144ff645581356462133f63966b36f42f8dcfcce3b24c1230b87a19c04eb306"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-1a35e34250747c71b5827a83ec8ab78bcf9ff5a2b318c3d33d0c25e6c1fc0168",
+          "physical_key": "physical-d9d564bf4ee1df4d1bb66cedd3d8864a520c5c8573769d27662b6d3036c2a9b1"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-dece605079ededd6de3757f7cf6050dbbe5e5cde4afba65f256a2f77460db399",
+          "physical_key": "physical-b4f1dc533c7567c3b05cf1ca326348600a597a162400cec763914260ad9cbaeb"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-48f7b6f88b35aa0799b525eac04736fc758d6378cff12a46ceffdb868e667f85",
+          "physical_key": "physical-4561adef9426f37a5b9154a9e476c3caad512d490f7d4688fd83f6c95cfbcdcd"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-becc2530d4d4911d54067c0203f3262842505ed0cfc92cd97c0adbf9263dcb20",
+          "physical_key": "physical-ebb477e4f598e3e3a62d3367e32b953c3f5e109a6a0de6c75a39f2d2354ac50e"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-3e19af8590d9fc4d4f45df5736321ead1b76d05d0d9da2de25a3bdcb4712f117",
+          "physical_key": "physical-984294d736fe01b1a70ddd00e32caebcabaaab700fbeb89d34e5ad2ef57dd711"
+        },
+        {
+          "batch_id": "1bd7635a4e7372b2f3427a5ae4ba511bad57150947855a7a4ea7213dae16e5dc",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-e7e6ed2d77ed4c7d6e5a8f55a473e47aa468d83d9339a52179aafed4bb25eeb5",
+          "physical_key": "physical-2976e2eab1e19338278acf0db3fd50d4b2c8b7d846b27ed7cee90a1ea116dce2"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 155.8273463090657,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-6f7f3dacbe961695c693e478",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-6f7f3dacbe961695c693e478",
+      "original": {
+        "latitude": 23.8235196,
+        "longitude": 90.4268785
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 156.13,
+      "route_evidence": [
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-0902a921ecde88fbd2289a82e8917c873ad7798a48b4dec99c247755310bccbf",
+          "physical_key": "physical-7123e1d7c62f2a435df0b177aed25c0f86165273c1920cbee9e2b79487b89a85"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-257dccb014d6f1d7d87da4f139c9b8c34a25184fb07b66a2fc965a56d8694d3a",
+          "physical_key": "physical-398831146d2fe5ae9566e8229eae4deec409b1622bca78ddc365ce10d39a7bda"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-2b84c0c0398a031a52157bd2dc501801ada8d11bac54431b847f60f4521b6aa8",
+          "physical_key": "physical-06d1b3ee19acd3759a035a08551f2cdb7065dac05e0cde86be5b74c56b76eeba"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-dfc984a9b84ee9fb4e46f1ed16935af3ee282bc3e1c52552cb3f7b50d6d7e68a",
+          "physical_key": "physical-a56b463d916ef549421498526a2f710eab209894dba03e665c92fa021a178b1a"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-4149b996d91eafd6a4cf38d395c01341b5041eeaf2520615bca0fb7810f3ccf1",
+          "physical_key": "physical-6cbcc5c5a45c25a74f0eee37403966b3333c696a0efee2e6f82561873a6ec541"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-2087c31a18ef47ca038b771af9da57264660210e8ab296469ca380b4090b9eb3",
+          "physical_key": "physical-ede65289e1d60279b88905faaf07c91988165bcb26ea5f8992ffd05b51f2e954"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-97fa9a1b247d89fc1d32b66f05af34b61252252f65c3abc30e33dee22b32b10c",
+          "physical_key": "physical-76ed90d34e812af0799bcbce299845295715e3a8ce419ae74261a1183bac1372"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-0e3504da4e8ffee2d101a16d5941cad71720ba0944ce70a6f14ae2731ec72124",
+          "physical_key": "physical-29d3c1a473b4f01ebbb8e46831152645df95c058acd607b9abd6faa140a7a6d8"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-aa286b8c6ab138e47094cae40357166309de7a5486106b0783e054fd2c07b28d",
+          "physical_key": "physical-22f9d49b6ed157550e47bb670e59275f86e34509cb0b5ebd21f64fd14dfb6fb0"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-cbf25fd1d1facae895b39447c02dd7939a628fbae26676fb15d0e089aa94f456",
+          "physical_key": "physical-a1c66b023df3225a06dfa50cf4ed73ef4c87cc6269d43c7f1af7f8aa01db88c5"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-3b32a4f27adbdd6a42994938248e7ba0709402f22a4cf1208480054fc584db92",
+          "physical_key": "physical-6349923740ef3977f6fc8fbd8ff110272933cc65fbbb0312f021e3725157909e"
+        },
+        {
+          "batch_id": "a8636a3fc403ffd88b13a86ecf85a849a7bcb0efca8b6d78afa97ade6664623a",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-d24fc85244972e9d50d3f13238c808b47780dd353721fe6496c2bcc4f6fda8ec",
+          "physical_key": "physical-f5abdbca8f734c9c9b14a067ebf01dc3a174db9a4e51635eaca833aab56c496c"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 176.8808856357192,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-0650abc43d61f3a7866f97ae",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-0650abc43d61f3a7866f97ae",
+      "original": {
+        "latitude": 23.8233469,
+        "longitude": 90.426379
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 176.93,
+      "route_evidence": [
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-f07fa4b833230f193831c859eafd0e39a0f787995abd099d4320f7f39ca976ab",
+          "physical_key": "physical-215d8c2819ed151b61f9ce44a321df50fd00505d34a20498018629d9854f25fc"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-c7fa2535771d40cd3b30307d54a1dc629631357d8d576917d1abdb4c6a618458",
+          "physical_key": "physical-084011094db082331bb7456cfddc513624a126c15c9319d1cde27aca69654ff9"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-1dc9d72c05e6db972447f49d7d813752a22efe03d9dba7e54931a4d7782f4d98",
+          "physical_key": "physical-ac9aa86769449c45f49a500abcff9be0fae256fde35ba2a0d488579ace2479bb"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-5e1fd434e87ea8bf9f0ffebed686633174d14137656866dc1eef03cd17784d84",
+          "physical_key": "physical-98e701b6e61538b092e26f2a931d4692ccb17c1b66e994503a10c0d5e3cc6a25"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-2732acb8b145624a02bd43563065892cb313b57ac3a91c59f9681af8e0375d2a",
+          "physical_key": "physical-90ccb67d5a10483c8f041f66b20f1d9cafb1b10d093535c681b939549d7b4b66"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-be783f453d220b50c7b878a4e1939d6e29f70f55f1f17f4cb3201a7feef8a269",
+          "physical_key": "physical-fa9ecb78211bcddea88a738d9c50ea65f982f816a10ad41384980b9963ca3117"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-b7302a76f8192aca43c44fa171bd3508c76dfbc4dd6274a83d4d7362c47f4409",
+          "physical_key": "physical-7d4a3fbb028c0af2cd12dbf6bd8abfefe5077aafbe41a3f997f465f77edf421f"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-2dc278532f6d9d28c049bb606183d053609785f84e7b8b1c6fc048db2016033a",
+          "physical_key": "physical-acdd496f568183920c1d48e933668907b21151b41fced582392c22670e77885c"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-5b4943054732d672bfa09afdf6baf9b835640091971abd96da3122f94a54f7d8",
+          "physical_key": "physical-6793eb390e26eee6cbe000b367782ac10aa01cd3616d4717815bc347b80a83c6"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-7ffa65308412fd184bded2a252084401621d4e7e5590b594d9329c37b6595a81",
+          "physical_key": "physical-2bd78c424355bc2bede8158de7d19e59187a78cc55c031d4d551611847e7378e"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-17cfae622c50f60c09ce04238979f48126ea59129f25345b399d84574e8062ed",
+          "physical_key": "physical-9598a3875c0ee8b779302d27cde711851380b269adfa67e7eb14877ad13e21ef"
+        },
+        {
+          "batch_id": "28d41d8773bd5c67e34cd752c87fc1359ed188fb7c1ed8f834b88b217c9eb772",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-56582d89874c819d681043f2fb7211b58e3d560b52895e9a6db8c48d93b048ac",
+          "physical_key": "physical-968d69946ee77bc2d7b5c7328cc856bb5197b0ec69be5c721ddb593be07260fb"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 152.4629623589133,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-a5e8fae7374cfa0a50af3b52",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-a5e8fae7374cfa0a50af3b52",
+      "original": {
+        "latitude": 23.823543,
+        "longitude": 90.4269797
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 152.81,
+      "route_evidence": [
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-4bf59dee057250339fdbcf1f52ee9e4e5a90e051a93e3473bc67a476e49bef9d",
+          "physical_key": "physical-c7edae4f053831b47947c751d7d5a0dae731b99efa2232b808728a9c1a83adb2"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-941516062b6a17d0f242b29b2854d00b591c0883a1afb12b4ad84fe5127a0f5a",
+          "physical_key": "physical-6593f068cacdc0064233bed23ab87c9358fd539b45857dd27ee4d45221e34179"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-69e065cf1837399b7cd53af32025ef9d09e0f1582859d9e5ea7bee695b7f51fe",
+          "physical_key": "physical-2d3c391d620b3759e4614898ddd4d0ea146c8d92dbd040b907a255ff16c1ac34"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-7aff7fd08cf6009109de9fea88320f636cdd3bdbb6e16f6bdec19544d314452e",
+          "physical_key": "physical-a2e2e4d9c5620f7322ed161f15d8a3632d7b9253125a643accbc9b6dc7eccb1e"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-578c14803c8a28dea9bd8816bb03aa2c233e6c20795349eec648980c29e9ab93",
+          "physical_key": "physical-ee9206299055edebf3ae72321c502864cc8e047fc085de97d721a4934c12106b"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-049ccb8671b3f7a33bf49d9e9346b6d8dacaff8a202795dba72259844593f342",
+          "physical_key": "physical-bc3d8456ebdaca7a4e3af58ed201273234477abf1670b33295d3e22e5da3c755"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-25fba0c8c75270ac04f1bdc715c092e970b8e4420a39d79f973665e3ef80a525",
+          "physical_key": "physical-dbc6209787f36fc970e578e6f06f9dd258f14b104fdf36e367868e20c10e0799"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-242d92867afba774a3d53dd52c47b109d7b02c23baa3e6687ad985445ea22c80",
+          "physical_key": "physical-10c953b4724389b1153e7a117a45df766d95317c2fd017a3267d23ee37ec1a36"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-82b503f66eeb41c2fd712621a7c8b8ae3c48ebd03d1bc2d0b8434af2fe69edf6",
+          "physical_key": "physical-a79c7c9dbbaddc3ea949161b582fe32942861626b30b0413ec20ca56dc7ebb15"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-68b36b23a1988cd7553bc734aa4dd4791d9d613a73bb75518777e76b27bf859d",
+          "physical_key": "physical-dfcdafdfbd32f35f749ca1ba5078574f16750fbc1a2063ce6a35d4f9a936d45f"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-36c147cd1f78d928c917027602b19c744b1ca15dde15d5b1b334abd117a5229e",
+          "physical_key": "physical-1e5e8f8ad91971bc9b513794a3a73180fc503388a57596d09b4785e00c5c4f64"
+        },
+        {
+          "batch_id": "95b734ce91299658715d494bd0e5228bf8af148637ed4037f13974b8131767d5",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-a3c0083dbe36dde173cd29d4f1335f432914cc9a05d8c9e4579479e7138db4c9",
+          "physical_key": "physical-7c4fd9f7eafaa012445b9340d229fb6a55ce0951c59c223b7e29d1e117b35e1a"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 174.39688301108438,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-169e85ccf78c607b352b7de1",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-169e85ccf78c607b352b7de1",
+      "original": {
+        "latitude": 23.8235193,
+        "longitude": 90.4263917
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 175.08,
+      "route_evidence": [
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-e513ca2c754a0bb915f039807e3afeaedd0103064e3c244b018022a13d5cc242",
+          "physical_key": "physical-7c4c452d0bf05ab24a35ccfddb46d38e16f51e946b1e1d11bd1ee2e817c80544"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-282f48243c2859ee4939a1cc7a3e147c35de60c509ae8c8cfbe52b31bda09f74",
+          "physical_key": "physical-ee1273376445d7099db52226b9f1bddbdbb6a3bb8665654889b424ef04a3dcd2"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-b7bd0543bbbe79ec4e166c7a8d7f237bdc155ef60e8763645d05a579a8ae51a5",
+          "physical_key": "physical-147251cb8ebedd586fe05832742ab061dc11a7484aab90bc6ccb01916a8b855e"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-09b6c17ed2af2ed68c6e870fdd6051b3e7489788057c2b8882f79cb5ed3c2f41",
+          "physical_key": "physical-5048e55b88bf6a42efbc47243a8db20f5ffade58b89166eb970fe798aafa5afb"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-7234941958c3e9124a7d17b453e1f99b9569e2deae28c90d0fa8a4d56dea1405",
+          "physical_key": "physical-9481bc5d1ee20b442542b86b7cc7a8f9cd9aa31f2aae6f2382a1a4c428d63bc1"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-c8a2121b633307f6f11d5a38531850ee6276059f9e4b2d0e377c5cfe42c1f2e4",
+          "physical_key": "physical-23892b62df484c68e651485de4ad85d155d538b8477296465ba2b659f22c483d"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-8fa748a6e07461e4eb5808a398e2920989b17843ddf79ab98019f9c07c889bad",
+          "physical_key": "physical-073820cee06f75a1d4da0037b7b22b103cfbff133905f452daa857d392641fe4"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-a7310619501cb1bfc720274db990d2ba2b87ce68f53a28fb287fa9d28fb96d02",
+          "physical_key": "physical-529f4983123fc3ec4e7fc793c439f776303c72c5a40b857f808791a6c18928ea"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-95191ea2a17f4d486ba4c735eaec9e6bc966b5f05aca02bbc2255dffa4a914ba",
+          "physical_key": "physical-42fdd5316e447ce432c1728c0dc3aad36d14fa567070d4521138b886999382d9"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-f6cd2b62415b1f0cddf80de6144e1148ad3b5e7b71aea3f4a789f5d70b204afd",
+          "physical_key": "physical-41e7cf02a180fc0c8ab5dbe7cf39d758db97789c2bc6f088d7f0df3deeb74093"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-aba563f929461f245e8a24a97bc0c0286468ffc3582aedbfa6579ca9f30e32a6",
+          "physical_key": "physical-4820e8dc0e79f8fe527d025fee62d28175287713d2d13b305ccce5c164e907d6"
+        },
+        {
+          "batch_id": "5cf76f744a4a5430ddb1f4c0cd9983bb17120e2aa508356ddcc1f872632bd92c",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-90deb946be6bc09984725e715016cce0b39c4dfb394f3267bec620021930fb78",
+          "physical_key": "physical-e9a6dadd3bcb268e0627e604939b0be0642636eb3915c879dcaf40506c0fa2d2"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.82506,
+        "longitude": 90.426745
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 155.4236492446105,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-5017b5fc24aad6aa438ef28e",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-5017b5fc24aad6aa438ef28e",
+      "original": {
+        "latitude": 23.822586,
+        "longitude": 90.4260263
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 155.4,
+      "route_evidence": [
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-cf5f29dc5efe188eb943073e10819effdfcf77af1b1ca520c8f0d336fe02cd90",
+          "physical_key": "physical-8375feda069be530709ed8fd895565e335837864eb547ccd8a1c547b90ad7984"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-a33d80db1885940da8ddae43214ac223cc1a7905c53b88d9dfff475f451b0767",
+          "physical_key": "physical-40c93c82c4fafb93e6402d843daec4342d815743a697c5e3a89181b30f05f64c"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-c14c18525a49851420bf9bd5a03a00eefe69e80323989d4f6e34f49c54c5e832",
+          "physical_key": "physical-5c705fedd8c37263ef569adf151ed52ff697f7b3f77b67094ba7e70f2d0b9f06"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-5de83438c082432eae96064bbe555e0136e3dc8a691ef3cf4154a3da70629ec6",
+          "physical_key": "physical-de7d7c3f4b11f6053a5e0c16fb80f3ccab3534421ae6e889b119d465be603cde"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-066bdfcff5a3a6a7a12b3ec9fe70a1a6adb57ca971bb2054abf126c1f4346b80",
+          "physical_key": "physical-f9090cb518c3ea1a48e83f30df5f0406c1d0470c3b9ec6bc51dabbc78a491d26"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-bc1c1b04ca9b7e01744bd187a0a5a624882d98cab779e96bb167dbea1fc54d8a",
+          "physical_key": "physical-92c3282fabe9a52632cecebfa31a3e6c9c201c4780af6295c84185b608700c7c"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-bea4d38bdc7ffd26200c92ebdd6e756c36a17b4ab26c5948e740c44e52703462",
+          "physical_key": "physical-a6995eabe6e1776665bf7e678471c3b3df3d3d319fb79c3091cdd5a11ae6b7ea"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-09b379771a07ee26e0be5c235675d1a052fdccaef47b1780b552895c06d5956d",
+          "physical_key": "physical-d5334f41481e66ba0584924be14d16933600f75d706c1a90baad2e8014e06a76"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-863592cf1757da81b1bc1d8781885df46d1f3458fe0584a09ff66357a54ea98b",
+          "physical_key": "physical-2e4a90cc8eced3bf0fd0e2e2ff3159af3d7192f857353dbae9937162aee143fb"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-4b435c62378bea6e87602aa400866a1051a5bf47953fee4bcbab316396ef55bd",
+          "physical_key": "physical-3101e967b25f4b4b943563ee05d8ff6a8b72dc5455b0ef64723921d48d5c7e51"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-ccdd6ccd215ca948cf7849cfcb0da47db6b78d94fee1c7f612e052bcd23c0fc4",
+          "physical_key": "physical-15a16e0e6c63c7e985238cd9e988f0c30aa0094eb9b59b429a3bc92b279aec2e"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-b0597c15de2b117fb7a3c76734dcef1304eb1413c3d4b6715057b8a747b04b48",
+          "physical_key": "physical-3fd2ef53d2e8924823efbbd5bc75325bd3b798aa4a8cd10fc92910cd6ea5faf8"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.821862,
+        "longitude": 90.427333
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 203.16259642225197,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-5a28f844b3c27dba12f55d00",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-5a28f844b3c27dba12f55d00",
+      "original": {
+        "latitude": 23.8232728,
+        "longitude": 90.4260141
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 203.07,
+      "route_evidence": [
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-d79dd08ca71e45abf6843aca38a3e5889dc3103ba9acc7b564cfb8f467a563a4",
+          "physical_key": "physical-9f5dc7298334ec4f32b1cc087f54a8b60865614ed390cfc1093106a5c2cd85c0"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-19d5970cbb2521de57c3aeb12299671ad5ee86db572340b65b53718c80dab099",
+          "physical_key": "physical-682b67494ab2f54b6f0ab53245d06798cd5f80acde866c7765f20268565c8522"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-e3ca55ccf667655ebaacea4038fdc032f173c965fab7ec9ab1b31385e6744bb8",
+          "physical_key": "physical-9ee75dabf058a6ebcfb7e63bb5879861fbbd15ca3959cdb0f51e89460a98c235"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-eb856751980c35e9a99a511fc308b4e1e4ae825f0a64f3319506ea7d04b8ff82",
+          "physical_key": "physical-78c9abf8d8e8c29a4f4afef84ff8e68af576eca0a4ac2df30f61193ad9028b79"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-3e0bb03b47e02112293de0aad1460ffd19136ce19e72ce5953300bf318424986",
+          "physical_key": "physical-5d96b8184fe134f9750c67c0616c37994fb056cbefe7f38f8cdaceb5bed9dff3"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-b7f3bd7f4eff4acd7d0326c6db792f99215e09c6dee877e177af5ed01948ec59",
+          "physical_key": "physical-811853a498710231d9b83bf076471d134efdf96c9b5e2e2be54ad5b8af3f05a7"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-783dc816cb1917f297874c604671a571468f6aa353e7bf185e592481b601d23c",
+          "physical_key": "physical-68bc2f4cacfe0004aba524605e663e7103ce1471007a8c1a25cdab66afc7abdf"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-a279e787c0f1fcbdf668ec319dcfdbcc112c248e1f28dec048a3099e0df16a10",
+          "physical_key": "physical-50fb1ed548acbde0ceaa10016541f2ba32b3f4f90d8654cc5c1a96e47bf07cc2"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-1da36cf751ab1b69bfcd308aa2eb047cbfeb3ff8a39030a0e53358e1b5f54f6b",
+          "physical_key": "physical-226a2a1d342989827b5f53bd08393b9c2536ba54b21a1e99420ecdbe83caf0cb"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-5057ea89fa8b8c12aa536d82ba3be694a465affd3896475a35d459c2b94eff64",
+          "physical_key": "physical-8b22120d22cd5f72c12132c1ba8ea8992aae77b1981dad3968981816d09767f5"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-548b9be8f9529edf66c6e8c91a3c1c21c4c3011892834bf44495faa3f18dad9a",
+          "physical_key": "physical-96ea684d0659fbfa3bee10f74b762fd7d660eaf64167c87980c6dae5a22be48a"
+        },
+        {
+          "batch_id": "b6140ce2dbbaa857bb65b54d7f7bcab83a80ce7c80f8a150f4c8ec8f45c98631",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-7b98c5fe3983fa9c481d029858298423d934b14d695793fb93a1bf4999e0cf55",
+          "physical_key": "physical-8339ee84af120d0c1494cf0189241c73006080087d60f3e205ffda531d256707"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 185.0118397341441,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-016018d37479ee8f5bdfa0d8",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-016018d37479ee8f5bdfa0d8",
+      "original": {
+        "latitude": 23.8231075,
+        "longitude": 90.4261197
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 184.87,
+      "route_evidence": [
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-981be46b4abfefaa74d661452ce75b0cdfa113fd4329a08dbe62953ad1a9edf2",
+          "physical_key": "physical-588090ddc153098c54f0e5c758d7b1ddd9fe0ba1ce4591a2027c2d2ea5b3a4ec"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-84091cffec1cb52574756c01df0329720f793b1932371fbd7e04871b214ea6a6",
+          "physical_key": "physical-fe4757103cefdf536bfd6377bcbb2af9afe358e93ce8f73aa18b6dce8573a3a5"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-96c27c4c2d5d747ef73e1c9504853636c6a3b9f9a5d0245019ba0b42d9ccbbdf",
+          "physical_key": "physical-66d97a567a855535da0fe39316b837421b34d7192bb76d061dc0bdbeb49c3584"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-645c3c855827f62575f831e953d1682b78f96005d1cb289fda6d6ea872978e28",
+          "physical_key": "physical-1f804f51110bf488865442e843618d20cb9d66fbfa33cac6229006f077c4ad4b"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-1b667db15249d0843d30fbe25fc45c256c5925e700719c05840d3b3b39acaae5",
+          "physical_key": "physical-d82d23bdfdc9bbc5637dd6726585a825e134f14d56562eb1d6c3c887c33faa45"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-62e3a10bd9a647079e0db5780f789aa0880e3253dbe6c77a0d8f985c6aeb7e5a",
+          "physical_key": "physical-cab0e59722faa31286eba28046bb50ba83769568605ec9956b6b849450b3c005"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-771dd320cc51727a6ab8df01bf9773d95c11a08994a07949e62316159d9847d3",
+          "physical_key": "physical-c8d359b0e306c69e7ffe21ba262aee555b1a9aa7092dc7294fe66ee331722bcb"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-208500d8b818e47514c0c7b8246b9d2a6947cbc9b2c333d25f947ebfaf5cdb0f",
+          "physical_key": "physical-2d8c3fd1c9b040d56a4f464fd5be16b44030e1a406359b494d352f48b65665cb"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-1ef7a73d195e26ed6ef376877260d9681506b5737068d3acfb683c0d66f95b5f",
+          "physical_key": "physical-ccedcb4f07bd81ad6a93220f15494fb85cb913972504243a8f08b064da19c567"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-e60052455a7b4d8465ac399f0ead41e543302e53ea31eabcefac86bbe7391248",
+          "physical_key": "physical-8bce6b8aa22a0c384ae4f14129bed89db3bc2446c2f29f54a809a681823fdef1"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-f01b7c16c7d7b16e9b652588985985747bffbd669525e7d4fe0d97ea5ca0c8a6",
+          "physical_key": "physical-f110d285bae3740f554f6a3352438393408ed5c10f6c526d315262e5abb8fbf3"
+        },
+        {
+          "batch_id": "cf9bb794a09b0818a26bf8dfdd9e9f79aa7aa1d61531e896cbb5efc61484b888",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-1a69e4d517afb15f6f57043bfb7a95541f526774d6d5cda99feefc914a6e856c",
+          "physical_key": "physical-76c9cc943aadbb5638d7b594f6a71d2b75530d2104b6021e1e78995771742a7f"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 202.31960220244292,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-95792fc39941db7d760cef23",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-95792fc39941db7d760cef23",
+      "original": {
+        "latitude": 23.8232584,
+        "longitude": 90.4260147
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 202.22,
+      "route_evidence": [
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-a4941c2ff437c70d2604f8dc58d33dedc59de374f05f36be3221549347c922a5",
+          "physical_key": "physical-17d0bd06f4725d58d1c0fa843a455e5f2f22a751cdd51de67c7c4a105c43d9d1"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-fe28b580da4165896b00635f6f061f9a511ff4201874bafe7eed58dd2e8492a2",
+          "physical_key": "physical-fccf8d370270fbe570bab537166441122437b3ac0f6136af7522eeca65ab24d7"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-ec2fd77cc577c9094d724429b804199284f02ba78df1733da261c824b75d93c5",
+          "physical_key": "physical-462bf64a04cbd9fb216a1372cf4863cd623e4375dc4b5536e9aa7e0efc7a20bd"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-efc09453ec1d58720efe39534c24e8b4502bb6cb13b8cf3ef6affcfd20414059",
+          "physical_key": "physical-774d5542d3590a68ef19f4e352fb1ba3533f262f2482dc45514874b24d189a48"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-d34ac1469ba49476ccd525d44c411ecf86d2b0718a4b07bbb3ea935307eacfe4",
+          "physical_key": "physical-c177f638765f1b83cb400bad0043daa16200f58bee98cfaecad5d7ea7a396a63"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-4e5459df69a0790c8ca6c249a5e7c37252a66f8fa3aae90ea3f4056b4f00be52",
+          "physical_key": "physical-27fdf0878f3e0a719f923d079e0fecd112af34f57ca6d85670562236e4d6c2b1"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-8f1e13a8598b14b562978b91e241ae5f54e4985c2c9caf559d8354f1687b107d",
+          "physical_key": "physical-ddc14ad7bc1b0715351aa9195c6163ee14088dbf844e240b2282a620745b4ee3"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-3082dda09d84e0847e4b1f75ab4985d9e6cd9493b3564dda5733ec4b96236829",
+          "physical_key": "physical-e808d78e27e9bd0570c155a3dbba5863979cc4cbbec336a102e6522eb94394f2"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-e145aa522939f0833c7f998b75bd44860920f117e895b97b883130b9abe56f94",
+          "physical_key": "physical-02e4a2195f41e429276e3574cac6a954818ef1f3cd5e2ffded2edfbfd681e2eb"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-c50b352f9eb38b158d4d60cb69be3a4ae6f963bc220241e57c5527e8c52b75e4",
+          "physical_key": "physical-e4b3071b787a7956c927a2780c57279caa1193a1884e4f3e649158f7ea575afc"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-04af8fd5d0a3ad7bc2b8aa9a042cd9043ada42a9d88a12c8b88dbde49519f335",
+          "physical_key": "physical-f82e651416574cedd847f1870c9bd972a866b69cb17c7086dd76fb79ebe0753b"
+        },
+        {
+          "batch_id": "35b1d1cec276b03c4f62972d9ce43a7b330a4d318ce4ae615db685aeaaf79d97",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-52ac0431629dd78e0d7000006c86c65b4ea98ee10f2ae5cc415e1a53822a3521",
+          "physical_key": "physical-4a623134f120aa22bccf24e340e291fdbd5a59842447a0b87348136baf614426"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 199.05318204057914,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-c95ea80fb2a25c8a553dad27",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-c95ea80fb2a25c8a553dad27",
+      "original": {
+        "latitude": 23.8233693,
+        "longitude": 90.4260824
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 199.75,
+      "route_evidence": [
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-5da2338e803b98c326793d952f62c89cdd1ef74d5b627c76c6cc8f2b627b8563",
+          "physical_key": "physical-5402437e7f8bdab906b3436c4a52a54408736683d773595722c4a0eac69da413"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-d143e0c5fed1a6327109388d715e8e0c8ded7f979dafde6532aa348a21335d1c",
+          "physical_key": "physical-fbce249105d9ca4dcfb4821ed0e11557c99e04a620543625b119e4bbe7eaa59f"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-c45d06c2eb74668d0e4be908aab5a7b43963dc3600d105dc8ee1c42ab35fd4f4",
+          "physical_key": "physical-049ebcb452e9ea0292cf6d23c318b98181ce7133c5e16a4f1a96d7cf83862c2b"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-6e3da66ae2406c37ba59d2f5ddef819742890faacfa77a478aebfdf25e6b2794",
+          "physical_key": "physical-f9b07725fba4c15c44f92cc5ddf2eb66a06fbdd2139a57f7ad8dc71eb9f715a9"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-c7aa750ea728584f202fdac82b2b5e7d20a3710a568a5de18487af165bc5d477",
+          "physical_key": "physical-a83406d4dcbde7e37a33e04d7c8d3c5d80982bb9ad3b17dfea770a85e145282a"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-3bf9c595bb34ea1c95358299ad1c741a5eed5c9acbe5d494226d27940bcc84ec",
+          "physical_key": "physical-fdf326a9c0addede0e775ba2f10750b5bfaafc8d82c908cf239f6ec72bf0bc12"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-a814efb16143a63eebeb3705b783029bc3bf1867a1e5f30b12aac786a5c16c63",
+          "physical_key": "physical-fe90f7aa7baf48afb25df029c4fcf4e7a7894b166bf331923262fa13faa2fea6"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-00df64f5b7f4555590fc952c9a05c3aade9bc32b0996a9833d48677be0d7d4cd",
+          "physical_key": "physical-573eb3f0f4ac116a81a6f9082f6f6662de1b64afd1828e9132b22b4075d33d87"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-81ff3ae83e0dfa47bb6ea11b0893a12f47127e163ac1a9f62bab05c44603c424",
+          "physical_key": "physical-53a3b26b3b8bbca79af23ca2222dc69cb04241f74024c87034137a3fa9ab2c65"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-df50d497216b6f7e491f64dc64bd81ec97286bb18a7ef07cf8bd739ce3761414",
+          "physical_key": "physical-0008e2ce4cb0757bd12d2a1d5fd77b61531b72d16fa085a780d07b3e7a3ae497"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-c2b856048b382c39e24d8fb7d181c006bfb81e06d505a47a53028be832b76599",
+          "physical_key": "physical-65917f07edfe92a50c42fd1af87aba095cd5cba7be3c1b5e693161b7076efffd"
+        },
+        {
+          "batch_id": "eba03ee477f2bc41536950641b57d16721cc56a068d595e0e83420d2773fa6f5",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-7b5000b34239cfcea02dcac61903e6c39458a7aced71a4f960088060de2526b8",
+          "physical_key": "physical-95217aefe15ef3c1ea975e2e77bc8c37777f87ca5b82bb7fb08b58d439de9732"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.82506,
+        "longitude": 90.426745
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 192.5786912484661,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-7ad73e40f17d0319b5227ae2",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-7ad73e40f17d0319b5227ae2",
+      "original": {
+        "latitude": 23.8233423,
+        "longitude": 90.4261842
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 192.57,
+      "route_evidence": [
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-100a99e425a87583a954b8553ba32dc4ab6c7d01537d8db4d34d7a8f9e1ff079",
+          "physical_key": "physical-3912061696e0f77369f8debe3284501d2473abe7479f866f83bbb0976deb64f9"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-555c55fa04496d6587deeca2831bebb1be1c738cc5f702ba1ad25dff51bb87bd",
+          "physical_key": "physical-6557f1f1f0b2d47306de79365a1744707de33defdb0f37303a96892845ef492b"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-fc71206d73531defba834ec49dd7d53141ee38240a6a040aa650d6f9ab5bde74",
+          "physical_key": "physical-c480df8cf671c0b50289fdd9b8144b414752f83853e7d86880fb191855045569"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-297ee1146fc12f973706f24a93906e152ecc6f27c9427af28294db445f923b78",
+          "physical_key": "physical-bdab301723b7e210918c24c0320ef8c75b994578c33be967612f7bc7f5252a08"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-67983208808ccdf4f97a5934719d267c266ee3f380603fe7a6d60f4feb82953c",
+          "physical_key": "physical-9b95775cd56e8b42934129efbaf3f948978d6360b44d06cd3c48fc0c51b09d42"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-7b5d1291d9873f54dafa73f0e1ba7ff4655e352fbbbcb6a2bdea37036b912f89",
+          "physical_key": "physical-38c3d645227b8dbf586b486d7a06554626d9b9e67ea8d99b77eb87dce40b6840"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-6455253db1351710c6d3e3ece2b15adb836bee5e942981b958264bae385b012e",
+          "physical_key": "physical-f7b399774c6086c3229f2b1e7061cc92a2a0197da730cf9372663d4386b9dbf1"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-7250cc2caaf9d13d2416df22fd54d397bb5cd952119d130630727ff49f605034",
+          "physical_key": "physical-43da95c7234e5aac0ffec820fc19c9c5f96560891a66a0fb431bac309e70b663"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-cc15639e6d772a62a8a4d2eb1ec3bbef6895343f0249c0d57f2b9ecd20ca5290",
+          "physical_key": "physical-2efb4eae09c88284b95ff09d6077e6f61505ab42d250d4d57b2c086ec01f7301"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-5cafda64c99b6276be67382b2ef81e00458f15a7e6cf208e2ef3362b8c46cd0d",
+          "physical_key": "physical-33da11867a4d64110665c2787c2f97b8388a0d36dbdd46a8cc55f4e0efd09cda"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-d8ddbb6d3b3a954a3bc77d14ecee992ebfa360db11fb97ffabf8c22a593d1aab",
+          "physical_key": "physical-9af799276a9a6ad738e3da7e343474c3b79db09a61a1064af27566da2a4f9821"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-1c2cc9a795b788f4b0c5acf96c9e20f338c5f2205cc30f84ea0ba51b2f04e54f",
+          "physical_key": "physical-e0a46c065f14ffebbffb89604f2d0ab498ea28a474dfb99f639ef148b42e43db"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 174.4187261320968,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-c3bfb5af52348cb7dab0ea39",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-c3bfb5af52348cb7dab0ea39",
+      "original": {
+        "latitude": 23.8231356,
+        "longitude": 90.4262538
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 174.33,
+      "route_evidence": [
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-5b6341c41729214e90111187ea31d5c63da816cd1aac48b950bdcf97750b7ddc",
+          "physical_key": "physical-52ea7fcaffa014330b8b3997eb383d4f463c4c306d34b045d0d757e2b018c25d"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-6c694038a2dc3766681d934540345b7f233d48919f6a81a4f671468d7ccfd424",
+          "physical_key": "physical-0d5fc3b849a1529d556d87d5260b35ff589da59ce502c0bdbd7cd607967577ab"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-3298481c47878374f58b257bd6ad3c8b9b571f8110df24850b0929024b175a28",
+          "physical_key": "physical-81f9b0378c0a5c0e0dbcdb0b514a2018be77518ddd45edeee3633fde21199e29"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-5975d78e04de6db0e4751ce7b1fdefe344c6d6831a2d78b7eee70d6b625d57de",
+          "physical_key": "physical-f34a80305d609127b29f1bbbddd7ef06b439fd08ee4e65855692e9798e1b4284"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-6e1cd12d63899e307a857fd13eb4f69b9f1690546fea550d31d84c209c5151e3",
+          "physical_key": "physical-b0afec81ba74da13e4c482bedb8d7935f8a12de22396723ddb032a1a8f7bebc0"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-981efdc8d82c5e0553683281c48d011a7b6eb77f7bc144467173a7f353707a0f",
+          "physical_key": "physical-6741804109d926d80b08093397321eea802fe6975229a29ec9b3bef8e2955f78"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-99070552fbe7870e244bc9dc82b994866dbbc80fa179317d13987537ab2ba4de",
+          "physical_key": "physical-bfd88076fd69f9a644a18d48ba2937857ae2bdf2d767dd2a761746ace925c867"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-e4f1594a9ac97fd66e2f38c129b884c8dfd1ee9222961f7f9184274508f14bf1",
+          "physical_key": "physical-4af2a432cbbcfb72c825c4630a6025dab10756d4eb8e4c755153bd3b9f2920ae"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-d7cba78c6e06c7d20ab04e781417cee721346267c22b9ce46553b656d4eb9d68",
+          "physical_key": "physical-8daf4c9f2c82e01ba01173ae31f7d5f95a0970287fc240dffac65a6f5e14335a"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-72bd039e99e63303d27b5c4936e48d72f17c83fc4eeaaea4a13574af12ef0e52",
+          "physical_key": "physical-3a36291552a28339717a6fc18730e419b811384be954a251a1e013749a5bda13"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-a06a83f4005897f632100a82ce4a5599cf81b95e6f844b1d090c3d17932187f5",
+          "physical_key": "physical-a1d812e7391e605b86869002ebd341f27f1ba122268501f14652ca7ccd179949"
+        },
+        {
+          "batch_id": "8781959c3a759fae050bdcd4d14f1378f82190ae69f4761d8661524d8c46d1b5",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-831dbfec177cf997adb9822a2955ca3db75d09a6f4df7fce5b10542b76708d43",
+          "physical_key": "physical-379a24dbbed0319b9033974dd532746a5a5bbb789369367876b1152e2e001a58"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.822359,
+        "longitude": 90.427743
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 190.00701594241474,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-1f6db1c9352cb0183fcbaedb",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-1f6db1c9352cb0183fcbaedb",
+      "original": {
+        "latitude": 23.8229936,
+        "longitude": 90.4259314
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 190.16,
+      "route_evidence": [
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-8dd8d51dbaa4b6b0e75f321454444d16388657788a73e63e5db5861db9d378a4",
+          "physical_key": "physical-677c7030cb9cd45fb34300f327992338542b3ee51e2691e3d2776f63586ed741"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-67f046d2e64e6618f54ec4c8f2590a9f3996836e8b452ed4f70892c309482da8",
+          "physical_key": "physical-49c71a1b2598aecfef4a835cfe1ec667e40fcb0921741c0262d5fab46634c452"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-9cc48b09a74305075c70e81ddf5829a19f7c0885f32abd660c5917ddcc9bb1c4",
+          "physical_key": "physical-fd90d40f231c86505c9f5767c34f647e43f9db95314d337d9cf9a5f4ef2bfd2e"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-443cc9e42427ca4c4086b7468219a64ea7099ab14e63a1808ccf0bee0e9b9a9e",
+          "physical_key": "physical-7924ca927b875e5f79e3059890909b1a725dc3b7ffd9347928e9c6869afef47c"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-7175df55be6ddf0cf905e348b0ba1b0d6ac3860e303e23ac6e313046e4831299",
+          "physical_key": "physical-6421ef23ae65b3236d23d189403e439211507d123244711b7c5e463d81f57974"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-3ecdbd565c0c0f17f475ca1d8d3118aded13f77482d3fe9963543c271d9e7250",
+          "physical_key": "physical-389dbdb005c0be0c5066d205b42c490b01e1593f9ecc23971cef8d7dcb03dd1f"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-9e68ecf940f2d62de720024efb17cf8b4c8f54088f65471f171602bd91d11d8c",
+          "physical_key": "physical-7a22734c8e816bcd4cd1fa66ed69ced431d718a80304f4badc9eb64258ad90f9"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-fac2fff5a67a4eea298acd7627595dbd76807ffb24159692ded488687ccd72b1",
+          "physical_key": "physical-f6dc87ad1aa8523b906e6b2ebdf1c933e298c8bab5217c8f9ed3941009702b54"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-abfd4ce327469ab3ab0222aca7824e7ecb0691530103d87f78c32fbc96b0ad0c",
+          "physical_key": "physical-5629608ab5a6af691948e7f9d561fc7dde4d2790b07ad8376af060eae9b1c23f"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-72a1a8f2e96ccbbdde1bcc14db7d637e9eee0fdbef58b0e1e0cbf817dfd32708",
+          "physical_key": "physical-9d28252b73cf1787af27714aa5dbc761f45ff71add3acd3d28edb0b4d1131243"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-1343978faf3311882742ba91e4eba5b78e20539ac13b08796b0236871f2459f0",
+          "physical_key": "physical-b5191fe8a0229c370d48f90b82654e3f75acf3b8a8d639da731b4a56a67b660b"
+        },
+        {
+          "batch_id": "39ce30a455c9d5a1e7a160a155f9aede08ebd050ec3840e5cc3d2bf2d58c811f",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-4d2b275be4c8bf5c56d6a8464caa287353771fbb59dcefe1db33dbdd29c1802c",
+          "physical_key": "physical-74a2559298672776bb6b3095e8e8bbb90b89ec319384d9ff4fb43e7c7d6f835f"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.821862,
+        "longitude": 90.427333
+      }
+    },
+    {
+      "derived_coordinate_to_snap_m": 180.49808035459978,
+      "derived_method": "Vincenty inverse WGS84; NOT ORS-reported offset",
+      "id": "listing-f16ec191e985139d641b93bf",
+      "interpretation": "Technically valid provider snap; synthetic off-road displacement and actual access remain geographically uncertain",
+      "listing_id": "listing-f16ec191e985139d641b93bf",
+      "original": {
+        "latitude": 23.8230465,
+        "longitude": 90.4261163
+      },
+      "provider_offset_field_present": true,
+      "provider_reported_offset_m": 180.74,
+      "route_evidence": [
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-01",
+          "logical_pair_id": "logical-65b256caceb55223f51afe6bd31f4f9bd1431fc91d8cd354c3f835e701a7db82",
+          "physical_key": "physical-45ab676a31cc645ff7d7ea0b7ad7c0a480350a4755794f7416d1e0f660ebc44d"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-02",
+          "logical_pair_id": "logical-9d2b1e832565e23fdd8e61c181f4da497448402d149163213ed8ce63a0e7729a",
+          "physical_key": "physical-d2d1067968c223259706786e858aec35b20afe901e0db1f126084541bfd599fa"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-03",
+          "logical_pair_id": "logical-f8154fa1b65a0e9c5232acfbfcc22fffcc1027d44b4255d55f0e2e190397a327",
+          "physical_key": "physical-2a57af0aab8cb9153232b26bc6d149227dbfdbdf20bfccbe9ee5746d0553c057"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-04",
+          "logical_pair_id": "logical-7236cb566a1f03573253799717da1e5ae2f89edf4887ab8b915d31a20679af20",
+          "physical_key": "physical-34897b3efc8aa4ddd8920ed7c2673cc12cf5418ba8838e8eeb1213773ae99749"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-05",
+          "logical_pair_id": "logical-0cff11f44af3a99026e1a8ea0710ec02f53f748afc007faf8f6179a153fd7cc5",
+          "physical_key": "physical-b62aa9e1a0aac00f9a5ad2178bf479381320e1d48be8a6e5e8ab03f69392ad2d"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-06",
+          "logical_pair_id": "logical-8ec5658db8bbfde6dac8804668c422ee881eb4cd67ab417f88bff33ef019497c",
+          "physical_key": "physical-e8baffd4ff0a91f6fd9b03eff68a7004b76ac1df35dbf786642c7d0f66eb6431"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-07",
+          "logical_pair_id": "logical-4cf4f27a80c439b0f541b6bc1a092fa645065dd8e17a4950dea3840c540588e2",
+          "physical_key": "physical-2bdd44056b07141e2aeaaf6767c4a732f987893f49784030e57bf1c33c579599"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-08",
+          "logical_pair_id": "logical-a2e4181552da02327a3cd776f10e51a313aff47f6fd09d500615eb615860f1e9",
+          "physical_key": "physical-79f0c298bc8c144a8742807e0ae4d1270bd928bb95dc8fa4e9353a150cf8ed82"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-09",
+          "logical_pair_id": "logical-f81ff3973d5a695a94db5dc695ab99b1239beb1df64f62aeb96ecd7a3edfd44a",
+          "physical_key": "physical-f860d2e079be3991259dcac9a0f11beb9dc0f0a194ac3977aa6600cc00785c3d"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-10",
+          "logical_pair_id": "logical-af438fd416f836d44f27bf28dd7b319e2931e89d4e2d1525dccefce7ac5aff96",
+          "physical_key": "physical-0d115ee186755fb637f2f039f363e4292f4f96eecb96ffcee0b12f5fec07ba11"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-11",
+          "logical_pair_id": "logical-d49c4204684e3e265ff58565edefd292007c84084a306d6cbcf292014755a517",
+          "physical_key": "physical-ae52e1350b1852d789724a3e7d8e25be0b720087d0becdbd0f91def14ba9d05f"
+        },
+        {
+          "batch_id": "bb4fed59afe45e827379b7f6443f3a54bdce4639e4abae6d9ed3dbdf53667f1c",
+          "destination_id": "destination-12",
+          "logical_pair_id": "logical-598a2be53b3334c9fbcd65283fc1abf690e619251cb420476650c32ed20aa105",
+          "physical_key": "physical-73368545003a8f4de256802a9810650b06bd2c1f1330bde55322311d9ed98622"
+        }
+      ],
+      "side": "source",
+      "snapped": {
+        "latitude": 23.821862,
+        "longitude": 90.427333
+      }
+    }
+  ],
+  "provider_offset_summary_m": {
+    "count": 19,
+    "max": 203.07,
+    "median": 176.93,
+    "min": 152.81
+  }
+}

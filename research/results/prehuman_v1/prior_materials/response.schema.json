@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NR_dwelling_rubric_v1 completed independent response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pair_id", "assessor_id", "rating", "cannot_judge", "rationale", "missing_information", "submitted_at", "rubric_version", "source_type"],
+  "properties": {
+    "pair_id": {"type": "string", "minLength": 1},
+    "assessor_id": {"type": "string", "pattern": "^assessor-[A-Za-z0-9_-]+$"},
+    "rating": {"type": ["integer", "null"], "minimum": 0, "maximum": 3},
+    "cannot_judge": {"type": "boolean"},
+    "rationale": {"type": "string", "minLength": 1},
+    "missing_information": {"type": "string"},
+    "submitted_at": {"type": "string", "format": "date-time"},
+    "rubric_version": {"const": "NR_dwelling_rubric_v1"},
+    "source_type": {"enum": ["human", "synthetic_fixture"]}
+  },
+  "allOf": [
+    {"if": {"properties": {"cannot_judge": {"const": true}}},
+     "then": {"properties": {"rating": {"type": "null"}, "missing_information": {"minLength": 1}}},
+     "else": {"properties": {"rating": {"type": "integer"}}}}
+  ],
+  "$comment": "Runtime validator additionally enforces allowed pairs, distinct opaque assessors, timezone, source approval and no imported empty templates. Phase 4A accepts synthetic fixtures only."
+}

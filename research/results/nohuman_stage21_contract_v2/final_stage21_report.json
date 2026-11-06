@@ -1,0 +1,150 @@
+{
+  "development_findings_changed": false,
+  "final_documents": 0,
+  "heldout": {
+    "freeze_hashes": {
+      "contract_sha256": "8d13d2a7bc1553910b1865c373442f805d6f7145e3d8fb3a7f18bb50ee6101aa",
+      "experiment_sha256": "807ddec29d9bd66f672ad94ed000e6b4955bf55a9057b235f36f0c00652e6e0a",
+      "policy_sha256": "a989a04526ec1083ddb6fe35a57d7bf9cfd806fd89395b98c562bea387c43e6c",
+      "split_sha256": "436db467c704f0d605af162057cc8a240888c457f0d4e3864dc48a0cd2d67aac"
+    },
+    "gate_without_approval": "Explicit subsequent user authorization missing",
+    "held_out_rankings": 0,
+    "heldout_enabled": false,
+    "no_substitution": true,
+    "required_approvals": [
+      "Supervisor approval of no-human ORS/provider amendment, exact PolicyB and exact experimental candidate",
+      "Explicit subsequent user authorization bound to contract, experiment, policy and preserved split hashes"
+    ],
+    "status": "TECHNICALLY_READY_APPROVAL_PENDING",
+    "subsequent_user_authorization": "NOT_GRANTED_FOR_HELDOUT",
+    "supervisor_protocol_approval": "PENDING_SEPARATE_RECORDED_APPROVAL",
+    "technical_ready": true
+  },
+  "historical_stage2_verdict": "PARTIAL_PRESERVED",
+  "memory": {
+    "available_bytes": 1099677696,
+    "peak_working_bytes": 401580032,
+    "total_bytes": 8344559616,
+    "working_bytes": 362373120
+  },
+  "memory_failures": 0,
+  "memory_scope": "Main-process peak for validation/evidence; child suite peaks recorded separately in test_summary. First attempt replay memory recorded in frozen_input_validation; no concurrent child suites.",
+  "model_inference": 0,
+  "new_api_calls": 0,
+  "protected_files": 1711,
+  "raw_counterexamples_rejected": 5,
+  "runtime_seconds": 47.48499999998603,
+  "scope": "Stage2.1 technical repair; NOT supervisor approval or research completion",
+  "tests": {
+    "executed": 388,
+    "failed": 0,
+    "scope": "New contract + Stage2 207-test baseline + additional ORS/noncommute/preassessment/consolidation regressions; unrelated Colab/native-build tests not rerun",
+    "suites": [
+      {
+        "child_memory": {
+          "available_bytes": 1008185344,
+          "peak_working_bytes": 214220800,
+          "total_bytes": 8344559616,
+          "working_bytes": 190988288
+        },
+        "modules": [
+          "research.nohuman_stage21.tests",
+          "research.nohuman_stage2.tests",
+          "research.nohuman_stage1.tests",
+          "research.ors_qc_resolution.tests",
+          "research.ors_integration.comparator_tests"
+        ],
+        "returncode": 0,
+        "seconds": 4.891000000061467,
+        "tests": 89
+      },
+      {
+        "child_memory": {
+          "available_bytes": 1023279104,
+          "peak_working_bytes": 176885760,
+          "total_bytes": 8344559616,
+          "working_bytes": 165580800
+        },
+        "modules": [
+          "research.tests.test_candidate_construction",
+          "research.tests.test_protocol_validation",
+          "research.tests.test_offline_fixture"
+        ],
+        "returncode": 0,
+        "seconds": 3.780999999959022,
+        "tests": 26
+      },
+      {
+        "child_memory": {
+          "available_bytes": 942510080,
+          "peak_working_bytes": 384471040,
+          "total_bytes": 8344559616,
+          "working_bytes": 241274880
+        },
+        "modules": [
+          "research.ors_integration.tests",
+          "research.noncommute.tests",
+          "research.consolidation.tests",
+          "research.preassessment.tests",
+          "research.noncommute.pilot_review.tests"
+        ],
+        "returncode": 0,
+        "seconds": 17.625,
+        "tests": 145
+      },
+      {
+        "child_memory": {
+          "available_bytes": 1020137472,
+          "peak_working_bytes": 175009792,
+          "total_bytes": 8344559616,
+          "working_bytes": 175009792
+        },
+        "modules": [
+          "tests.test_recommendation_part1",
+          "tests.test_recommendation_part2",
+          "tests.test_recommendation_part3",
+          "tests.test_recommendation_part4",
+          "tests.test_recommendation_part5",
+          "tests.test_recommendation_part7"
+        ],
+        "returncode": 0,
+        "seconds": 3.375,
+        "tests": 128
+      }
+    ]
+  },
+  "valid_filter_passed": 27,
+  "validation": {
+    "destinations": 12,
+    "duplicate_identifiers": 0,
+    "frozen_assessments": 2500,
+    "held_out_rankings": 0,
+    "input_canonical_sha256": {
+      "anchors": "3ecf6f17f8dbf825db104a6e7c9bed0251a63792cad5700bb9602230e26f5067",
+      "homes": "f2e9c079260a58ba7440768734182e1ae27143550e6abcc2c11b17583ad51356",
+      "profiles": "6adf378fd5174e27bc5ef0a8b567c469d879ef8905e81d08ba53cfe1a057b1b8",
+      "splits": "436db467c704f0d605af162057cc8a240888c457f0d4e3864dc48a0cd2d67aac"
+    },
+    "invalid_records": 0,
+    "limitation": "Bounds/reference validation is not independent address verification; synthetic homes are not real-market evidence",
+    "logical_mappings": 30000,
+    "memory": {
+      "available_bytes": 1137246208,
+      "peak_working_bytes": 401580032,
+      "total_bytes": 8344559616,
+      "working_bytes": 386187264
+    },
+    "missing_required_fields": 0,
+    "partitions": {
+      "development": 60,
+      "final_held_out": 140
+    },
+    "physical_routes": 30000,
+    "profiles": 200,
+    "properties": 2500,
+    "unsupported_values": 0,
+    "validation_seconds": 10.23499999998603
+  },
+  "verdict": "PASS"
+}

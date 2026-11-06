@@ -1,0 +1,39 @@
+{
+  "batch_size": 100,
+  "billing": false,
+  "concurrent_requests": 1,
+  "destinations": 12,
+  "endpoint": "https://api.heigit.org/openrouteservice/v2/matrix/driving-car",
+  "input_integrity": {
+    "coordinates": 2512,
+    "destinations": 12,
+    "logical_pairs": 30000,
+    "origins": 2500,
+    "physical_routes": 30000,
+    "read_only": true,
+    "source_sha256": {
+      "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+      "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+    },
+    "statuses": {
+      "missing": 30000
+    }
+  },
+  "interval_seconds": 2.1,
+  "max_attempts_24h": 90,
+  "max_response_bytes": 8388608,
+  "max_retries": 2,
+  "profile": "driving-car",
+  "provider": "openrouteservice",
+  "source_checksums": {
+    "METHODOLOGY_AND_INTEGRATION.md": "2499313f75ff3488816e3f18f4fb90474c3fbfd2d097f31aebd51d3679faee39",
+    "README.md": "54de389a90eb59d8c7d373fb8ba7915f5ccb8ff65d54a756b5310be20a36ea2b",
+    "__init__.py": "90582f6667965067797fc37efe65b3686ee69cbd9ad797506ef30bd8090d7361",
+    "acquire.py": "042d4758222ee7b8d428a6e8e680de8bfc01a8e5d0a0df1a2ac7ae73b6655ae4",
+    "matrix.py": "9f305ae5542fa384cf1352a313279a820fec47ce11586d74800bf2f2a05920a5",
+    "official_evidence.json": "818eac8310db0a0af8931e8da48ca4c44ea90f7f54477c18309e66aa92e08dc3",
+    "run.py": "1044cf10746f6cb04601e81d47bc705d571abacaffdbda1936b7618319d393f4",
+    "security.py": "5f06b222495e5ab439e6426500df607bd51c09a8a78e7c3ef1493a863635850c",
+    "tests.py": "ac816d565b11b13418d7368bd5611cdde60585b3fe6d2c70bc47b2bb058662f5"
+  }
+}

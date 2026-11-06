@@ -1,0 +1,398 @@
+[
+  {
+    "algorithms": "CB, CF, knowledge-based, MCDM, hybrid",
+    "approach": "Survey",
+    "authors": [
+      "Alireza Gharahighehi",
+      "Konstantinos Pliakos",
+      "Celine Vens"
+    ],
+    "authors_future_work": "Benchmarking and richer preference/evaluation directions",
+    "baselines": "Not applicable",
+    "categories": [
+      "A",
+      "C",
+      "E"
+    ],
+    "comparison_ids": [
+      "B_AREA_FIRST",
+      "B_FULL"
+    ],
+    "contributions": "Domain-specific method and evaluation taxonomy",
+    "critical_analysis": "The review separates knowledge-based, collaborative, content, multi-criteria, and hybrid approaches rather than treating property search as one algorithmic task. Its tables connect inputs and evaluation choices to primary studies. In particular, its journey-aware references undermine a claim that destination-sensitive housing choice is unprecedented. The corpus is useful for finding comparators, but secondary descriptions cannot replace reading each primary study, and its 2021 coverage cannot establish absence of later methods. DhakaNest should use this taxonomy to describe its design and evaluation limits.",
+    "dataset_location": "Literature corpus",
+    "dataset_size": "26 papers",
+    "dhakanest_relevance": "Domain framing and citation tracing",
+    "difference_from_dhakanest": "Synthesizes systems instead of evaluating one",
+    "doi": "10.3390/app11167502",
+    "evidence_access": "full_text_examined",
+    "features": "Property attributes and user preferences",
+    "hypothesis_ids": [
+      "H1",
+      "H2",
+      "H4B"
+    ],
+    "id": "P02",
+    "limitations": "Our assessment: time-bounded corpus is not a census of current systems",
+    "metadata_url": "https://www.mdpi.com/2076-3417/11/16/7502",
+    "methodology": "Structured literature classification",
+    "metrics": "Evidence taxonomy",
+    "objective": "Classify property recommenders and evaluation",
+    "peer_review_status": "journal_publication_verified",
+    "problem": "Domain-specific recommendation challenges",
+    "publication_type": "journal_review",
+    "quantitative_results": "13 journal and 13 conference papers",
+    "rq_ids": [
+      "RQ1",
+      "RQ2",
+      "RQ4"
+    ],
+    "source_location": "Sections 3-6; Section 4.4; Appendix A",
+    "strengths": "Traceable primary-study tables",
+    "study_id": "property-survey-2021",
+    "title": "Recommender Systems in the Real Estate Market-A Survey",
+    "url": "https://pdfs.semanticscholar.org/3d6a/e7ee5627f59a1de3abce5dce9230c1d823c2.pdf",
+    "venue": "Applied Sciences 11(16), 7502",
+    "verification_status": "verified",
+    "year": 2021
+  },
+  {
+    "algorithms": "Hybrid recommendation families",
+    "approach": "Systematic review",
+    "authors": [
+      "Erion Cano",
+      "Maurizio Morisio"
+    ],
+    "authors_future_work": "Context and user-oriented evaluations",
+    "baselines": "Not applicable",
+    "categories": [
+      "F",
+      "E"
+    ],
+    "comparison_ids": [
+      "B_KNN_ONLY",
+      "B_WSM_ONLY"
+    ],
+    "contributions": "Hybridization/evaluation taxonomy",
+    "critical_analysis": "The authors screen and classify hybrid methods by problems, algorithms, combination strategy, and evaluation. Their corpus shows that combining recommenders is an established design family. A strength is transparent selection and quality assessment; the authors themselves identify weak user-oriented evidence. Our assessment is that the review supports testing separate retrieval and ranking stages, not asserting that their combination must improve relevance. The 2019 arXiv deposit and 2017 journal article represent one study and one registry entry.",
+    "dataset_location": "Literature corpus",
+    "dataset_size": "76 primary studies",
+    "dhakanest_relevance": "Hybrid combinations already established",
+    "difference_from_dhakanest": "Cross-domain survey",
+    "doi": "10.3233/IDA-163209",
+    "evidence_access": "full_text_examined",
+    "features": "Multiple information sources",
+    "hypothesis_ids": [
+      "H1",
+      "H4A",
+      "H4B"
+    ],
+    "id": "P13",
+    "limitations": "Authors: credible user-oriented evaluation remains difficult",
+    "metadata_url": "https://journals.sagepub.com/doi/10.3233/IDA-163209",
+    "methodology": "Structured search and quality assessment",
+    "metrics": "Evaluation-method classification",
+    "objective": "Classify hybrid strategies and evaluations",
+    "peer_review_status": "journal_publication_verified",
+    "problem": "Fragmented hybrid-system evidence",
+    "publication_type": "journal_review",
+    "quantitative_results": "76 included studies",
+    "rq_ids": [
+      "RQ1",
+      "RQ4"
+    ],
+    "source_location": "Sections 2-5; Table 4",
+    "strengths": "Selection and quality tables",
+    "study_id": "hybrid-survey-2017",
+    "title": "Hybrid Recommender Systems: A Systematic Literature Review",
+    "url": "https://arxiv.org/pdf/1901.03888",
+    "venue": "Intelligent Data Analysis 21(6), 1487-1524",
+    "verification_status": "verified",
+    "year": 2017
+  },
+  {
+    "algorithms": "XGBoost",
+    "approach": "Supervised prediction",
+    "authors": [
+      "Tianqi Chen",
+      "Carlos Guestrin"
+    ],
+    "authors_future_work": "Not extracted",
+    "baselines": "Boosting-system comparisons",
+    "categories": [
+      "D"
+    ],
+    "comparison_ids": [],
+    "contributions": "Regularized objective, sparse splits and scalable implementation",
+    "critical_analysis": "XGBoost minimizes prediction loss plus penalties for leaf count and leaf weights, using second-order tree updates, sparse split handling, and efficient data layouts. Benchmark quality and systems results support its practicality. They do not establish rental-market calibration or superiority over every learner. Our assessment is that DhakaNest must report its own preprocessing, depth, shrinkage, sampling, regularization, and validation selection. The original objective explains model complexity, while held-out residuals establish application reliability.",
+    "dataset_location": "Benchmark prediction tasks",
+    "dataset_size": "Multiple benchmark sizes; not transcribed",
+    "dhakanest_relevance": "Explains selected rent model",
+    "difference_from_dhakanest": "Learning system versus rental decision framework",
+    "doi": "10.1145/2939672.2939785",
+    "evidence_access": "full_text_examined",
+    "features": "Tabular/sparse features",
+    "hypothesis_ids": [
+      "H6"
+    ],
+    "id": "P14",
+    "limitations": "Our assessment: no housing-specific or universal superiority guarantee",
+    "metadata_url": "https://github.com/dmlc/xgboost/blob/master/CITATION",
+    "methodology": "Regularized additive trees and second-order optimization",
+    "metrics": "Prediction quality; time; memory",
+    "objective": "Improve learning and systems efficiency",
+    "peer_review_status": "conference_publication_verified",
+    "problem": "Scalable regularized tree boosting",
+    "publication_type": "conference",
+    "quantitative_results": "Not transcribed across incompatible tasks",
+    "rq_ids": [
+      "RQ6"
+    ],
+    "source_location": "Sections 2-5; objective Eq. 2",
+    "strengths": "Algorithmic and systems analysis",
+    "study_id": "xgboost-2016",
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "url": "https://arxiv.org/pdf/1603.02754",
+    "venue": "ACM KDD 2016",
+    "verification_status": "verified",
+    "year": 2016
+  },
+  {
+    "algorithms": "Neural, neighborhood and graph methods",
+    "approach": "Evaluation audit",
+    "authors": [
+      "Maurizio Ferrari Dacrema",
+      "Paolo Cremonesi",
+      "Dietmar Jannach"
+    ],
+    "authors_future_work": "Improved scientific practice",
+    "baselines": "Tuned simple recommenders",
+    "categories": [
+      "E",
+      "F"
+    ],
+    "comparison_ids": [
+      "B_RANDOM",
+      "B_KNN_ONLY",
+      "B_WSM_ONLY"
+    ],
+    "contributions": "Evidence for stronger comparison practice",
+    "critical_analysis": "The authors reproduce available neural recommenders and tune simpler alternatives under comparable evaluation. The resulting reversals show that a complex method's reported gain can depend on weak controls and metric choices. Reproducible code and explicit tuning are strengths. Our assessment is that the findings do not establish universal neural inferiority or prove DhakaNest's simple hybrid wins. They justify equal tuning effort, clear metric conventions, and reporting all prespecified comparisons, including unfavorable outcomes.",
+    "dataset_location": "Published recommendation benchmarks",
+    "dataset_size": "18 methods inspected, 7 reproduced",
+    "dhakanest_relevance": "Operational and tuned baseline justification",
+    "difference_from_dhakanest": "Audits established algorithms",
+    "doi": "10.1145/3298689.3347058",
+    "evidence_access": "full_text_examined",
+    "features": "Historical interactions",
+    "hypothesis_ids": [
+      "H1",
+      "H4A",
+      "H4B"
+    ],
+    "id": "P23",
+    "limitations": "Our assessment: findings apply to studied methods and datasets",
+    "metadata_url": "https://doi.org/10.1145/3298689.3347058",
+    "methodology": "Reproduction and tuned baseline comparison",
+    "metrics": "Top-N quality measures",
+    "objective": "Reevaluate neural top-N methods",
+    "peer_review_status": "conference_publication_verified",
+    "problem": "Weak baselines and irreproducible gains",
+    "publication_type": "conference",
+    "quantitative_results": "6 of 7 reproduced methods often beaten by simple baselines",
+    "rq_ids": [
+      "RQ1",
+      "RQ4"
+    ],
+    "source_location": "Sections 2-4; baseline tuning and reproduction",
+    "strengths": "Public reproduction and tuning details",
+    "study_id": "dacrema-progress-2019",
+    "title": "Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recommendation Approaches",
+    "url": "https://arxiv.org/pdf/1907.06902",
+    "venue": "ACM RecSys 2019",
+    "verification_status": "verified",
+    "year": 2019
+  },
+  {
+    "algorithms": "Recommendation evaluators",
+    "approach": "Evaluation bias analysis",
+    "authors": [
+      "Ngozi Ihemelandu",
+      "Michael D. Ekstrand"
+    ],
+    "authors_future_work": "Not extracted",
+    "baselines": "Full-candidate evaluation and sampling alternatives",
+    "categories": [
+      "E"
+    ],
+    "comparison_ids": [
+      "B_RANDOM",
+      "B_FULL"
+    ],
+    "contributions": "Sampling/popularity interaction",
+    "critical_analysis": "The study varies candidate-selection distributions and uses simulation to examine popularity-related bias relative to more complete evidence. It shows why choosing distractors is part of the evaluation method rather than a harmless speed optimization. Its strength is testing interactions between observed data and sampling. Our assessment is that rental annotation pools need source accounting and sensitivity checks because their bias cannot be inferred directly from movie or music datasets. This supports recording method-pooled, random, and hard-negative contributions separately.",
+    "dataset_location": "Recommendation datasets including Yahoo!R3",
+    "dataset_size": "Not extracted",
+    "dhakanest_relevance": "Annotation-pool sensitivity",
+    "difference_from_dhakanest": "Logged-feedback setting",
+    "doi": "10.1109/WI-IAT59888.2023.00018",
+    "evidence_access": "full_text_examined",
+    "features": "Exposure and item popularity",
+    "hypothesis_ids": [
+      "H1",
+      "H5"
+    ],
+    "id": "P25",
+    "limitations": "Our assessment: simulated exposure assumptions affect transfer",
+    "metadata_url": "https://arxiv.org/abs/2309.11723",
+    "methodology": "Alternative decoy distributions and simulations",
+    "metrics": "Ranking estimates and bias",
+    "objective": "Evaluate sampling behavior under incomplete data",
+    "peer_review_status": "conference_publication_verified",
+    "problem": "Candidate sampling and popularity bias",
+    "publication_type": "conference",
+    "quantitative_results": "Not transcribed",
+    "rq_ids": [
+      "RQ1",
+      "RQ5"
+    ],
+    "source_location": "Sections II-IV; candidate sampling and simulation",
+    "strengths": "Known-ground-truth simulation",
+    "study_id": "candidate-sampling-2023",
+    "title": "Candidate Set Sampling for Evaluating Top-N Recommendation",
+    "url": "https://arxiv.org/pdf/2309.11723",
+    "venue": "IEEE/WIC WI-IAT 2023",
+    "verification_status": "verified",
+    "year": 2023
+  },
+  {
+    "algorithms": "Predictive models and blocked resampling",
+    "approach": "Validation methodology",
+    "authors": [
+      "David R. Roberts",
+      "Volker Bahn",
+      "Simone Ciuti",
+      "Mark S. Boyce",
+      "Jane Elith",
+      "Gurutzeta Guillera-Arroita",
+      "Severin Hauenstein",
+      "Jose J. Lahoz-Monfort",
+      "Boris Schroder",
+      "Wilfried Thuiller",
+      "David I. Warton",
+      "Brendan A. Wintle",
+      "Florian Hartig",
+      "Carsten F. Dormann"
+    ],
+    "authors_future_work": "Prediction-task-aware validation",
+    "baselines": "Random cross-validation",
+    "categories": [
+      "D",
+      "E"
+    ],
+    "comparison_ids": [],
+    "contributions": "Task-dependent blocking guidance",
+    "critical_analysis": "Simulations and case studies compare random and blocked validation for dependent observations. Blocking can reduce overly optimistic error when predicting new space or time, but can also induce extrapolation and overstate interpolation error. That balanced argument is a strength. Our assessment is that random Dhaka property splits estimate a narrower task than transfer to unseen neighborhoods or future markets. New geographic/temporal analyses should identify the intended deployment task and preserve the official historical split rather than retroactively replacing it.",
+    "dataset_location": "Ecological simulations and cases",
+    "dataset_size": "Spatial simulation includes 50 by 50 grid",
+    "dhakanest_relevance": "Geographic and temporal rent reliability",
+    "difference_from_dhakanest": "Ecological data, transferable validation reasoning",
+    "doi": "10.1111/ecog.02881",
+    "evidence_access": "full_text_examined",
+    "features": "Spatial/temporal/group structure",
+    "hypothesis_ids": [
+      "H5",
+      "H6"
+    ],
+    "id": "P27",
+    "limitations": "Authors: blocking can induce unintended extrapolation",
+    "metadata_url": "https://research.wright.edu/en/publications/cross-validation-strategies-for-data-with-temporal-spatial-hierar/",
+    "methodology": "Random versus structured validation",
+    "metrics": "Prediction error and extrapolation behavior",
+    "objective": "Match validation design to prediction task",
+    "peer_review_status": "journal_publication_verified",
+    "problem": "Dependent data make random-split error optimistic",
+    "publication_type": "journal_review",
+    "quantitative_results": "No housing-specific effect",
+    "rq_ids": [
+      "RQ5",
+      "RQ6"
+    ],
+    "source_location": "Simulation sections; blocking recommendations",
+    "strengths": "Analyzes both optimistic and pessimistic bias",
+    "study_id": "structured-cv-2017",
+    "title": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+    "url": "https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.02881",
+    "venue": "Ecography 40(8), 913-929",
+    "verification_status": "verified",
+    "year": 2017
+  },
+  {
+    "algorithms": "Benchmark estimators",
+    "approach": "Statistical benchmark analysis",
+    "authors": [
+      "Xavier Bouthillier",
+      "Pierre Delaunay",
+      "Mirko Bronzi",
+      "Assya Trofimov",
+      "Brennan Nichyporuk",
+      "Justin Szeto",
+      "Naz Sepah",
+      "Edward Raff",
+      "Kanika Madan",
+      "Vikram Voleti",
+      "Samira Ebrahimi Kahou",
+      "Vincent Michalski",
+      "Dmitriy Serdyuk",
+      "Tal Arbel",
+      "Chris Pal",
+      "Gael Varoquaux",
+      "Pascal Vincent"
+    ],
+    "authors_future_work": "Better budgeted benchmarks",
+    "baselines": "Point and averaged comparison rules",
+    "categories": [
+      "E"
+    ],
+    "comparison_ids": [
+      "B_RANDOM"
+    ],
+    "contributions": "Practical variance-aware comparisons",
+    "critical_analysis": "The paper models data sampling, initialization, and tuning as distinct variation sources and compares practical estimators of algorithm performance. Its strength is showing why a single favorable run or seed can mislead. Our assessment is that bootstrapping DhakaNest's frozen predictions measures conditional test uncertainty, not uncertainty in retraining or hyperparameter selection. These should be labeled separately. The registry follows the PDF author list and records its disagreement with the proceedings landing-page list instead of silently merging names.",
+    "dataset_location": "Five learning tasks",
+    "dataset_size": "Five tasks/architectures",
+    "dhakanest_relevance": "Seeds and confidence intervals",
+    "difference_from_dhakanest": "General benchmarking",
+    "doi": null,
+    "evidence_access": "full_text_examined",
+    "features": "Sampling, initialization, hyperparameter choices",
+    "hypothesis_ids": [
+      "H1",
+      "H5",
+      "H6"
+    ],
+    "id": "P28",
+    "limitations": "Our assessment: fixed output bootstrap cannot measure training-pipeline variance",
+    "metadata_url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/0184b0cd3cfb185989f858a1d9f5c1eb-Abstract.html",
+    "methodology": "Variance decomposition and simulation",
+    "metrics": "Error in detecting improvements",
+    "objective": "Model sources of variation in comparisons",
+    "peer_review_status": "conference_publication_verified",
+    "problem": "Uncontrolled benchmark variance",
+    "publication_type": "conference",
+    "quantitative_results": "No DhakaNest-specific uncertainty estimate",
+    "rq_ids": [
+      "RQ1",
+      "RQ5",
+      "RQ6"
+    ],
+    "source_location": "Sections 2-5; paper author list differs from landing-page list",
+    "strengths": "Includes tuning variance",
+    "study_id": "benchmark-variance-2021",
+    "title": "Accounting for Variance in Machine Learning Benchmarks",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2021/file/0184b0cd3cfb185989f858a1d9f5c1eb-Paper.pdf",
+    "venue": "Proceedings of Machine Learning and Systems 3",
+    "verification_status": "verified_author_list_discrepancy_recorded",
+    "year": 2021
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "families": {
+    "tenant-03-17": "family",
+    "tenant-03-20": "family",
+    "tenant-04-04": "hospital_access",
+    "tenant-04-12": "hospital_access",
+    "tenant-08-02": "strict_commute",
+    "tenant-08-14": "strict_commute"
+  },
+  "final_annotation_pool_frozen": false,
+  "profile_ids": [
+    "tenant-03-17",
+    "tenant-03-20",
+    "tenant-04-04",
+    "tenant-04-12",
+    "tenant-08-02",
+    "tenant-08-14"
+  ],
+  "sample_source": "Original development partition only",
+  "seed": "DhakaNest-NR-pilot-42-v1",
+  "selection_frozen_before_rankings": true
+}

@@ -1,0 +1,98 @@
+{
+  "acquisition_source_files_verified": 9,
+  "all_exported_cells_match_saved_http_200_response": true,
+  "confirmed_http_200_requests": 27,
+  "credential_found": false,
+  "credential_scan_files": 130,
+  "distance_meters_range": [
+    0.0,
+    23021.91
+  ],
+  "duration_seconds_range": [
+    0.0,
+    1459.69
+  ],
+  "elapsed_seconds": 19.844000000040978,
+  "logical_pairs": 30000,
+  "memory": {
+    "available_bytes": 1069043712,
+    "peak_working_bytes": 72028160,
+    "total_bytes": 8344559616,
+    "working_bytes": 70713344
+  },
+  "methodology_approval_pending": true,
+  "physical_pairs": 30000,
+  "preserved_files_verified": 834,
+  "prior_failed_attempt_provider_receipt": "UNKNOWN; no response received",
+  "production_and_historical_evidence_unchanged": true,
+  "provider_cells_by_stage": {
+    "bulk": 29880,
+    "smoke": 4,
+    "validation": 120
+  },
+  "raw_http_body_sha256_is_receipt_provenance_not_recomputed_from_json": true,
+  "reserved_attempts_including_prior_network_failure": 28,
+  "sealed_manifests": {
+    "ors_commute_acquisition_v1": {
+      "manifest_sha256": "4f1d9f9cd2d3cfc665e518c1475da6387b3ab7b37638ae6ec021ba4ea581f061",
+      "members_verified": 15
+    },
+    "ors_commute_acquisition_v2": {
+      "manifest_sha256": "17b9992a3d3255107659e753785f2f5ebeac50f4b7ef370014f1221d4fd80a04",
+      "members_verified": 97
+    }
+  },
+  "status_counts": {
+    "SUCCESS": 30000
+  },
+  "test_suites": [
+    {
+      "exit_code": 0,
+      "modules": [
+        "research.routing.openrouteservice_cloud.tests"
+      ]
+    },
+    {
+      "exit_code": 0,
+      "modules": [
+        "research.tests.test_annotation_pool",
+        "research.tests.test_protocol_validation",
+        "research.tests.test_manifest"
+      ]
+    },
+    {
+      "exit_code": 0,
+      "modules": [
+        "tests.test_recommendation_part1",
+        "tests.test_recommendation_part5",
+        "tests.test_recommendation_part7"
+      ]
+    }
+  ],
+  "unique_snapping": {
+    "destinations": {
+      "max_meters": 20.31,
+      "offset_not_reported": 1,
+      "over_150m": 0,
+      "over_350m": 0,
+      "reported_offsets": 11,
+      "unique_coordinates": 12
+    },
+    "origins": {
+      "max_meters": 203.07,
+      "offset_not_reported": 0,
+      "over_150m": 19,
+      "over_350m": 0,
+      "reported_offsets": 2500,
+      "unique_coordinates": 2500
+    }
+  },
+  "verdict": "PASS",
+  "verification_is_offline": true,
+  "warnings_by_route": {
+    "PROVIDER_ZERO_METRIC_REQUIRES_SNAP_REVIEW": 8,
+    "SNAP_OFFSET_OVER_150M_REVIEW_BEFORE_RESEARCH_USE": 228
+  },
+  "zero_distance_routes": 8,
+  "zero_duration_routes": 8
+}

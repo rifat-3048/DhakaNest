@@ -1,0 +1,140 @@
+{
+  "ORS_manifest_sha256": "17b9992a3d3255107659e753785f2f5ebeac50f4b7ef370014f1221d4fd80a04",
+  "accepted_or_caveated": 29764,
+  "approved": false,
+  "classification": {
+    "approved": false,
+    "calibration_tolerance": "max(1 metre, 1% of provider offset); fixed before comparisons",
+    "derived_coordinate_rounding_guard_m": 1.0,
+    "extra_travel_time": "None invented or added; doorstep access remains unmeasured",
+    "independent_solver_tolerance_m": 0.001,
+    "metadata_aware_preference_basis": "Independently validated coordinate evidence, not recommender performance",
+    "scenarios": [
+      {
+        "derived_missing": false,
+        "id": "A_CONSERVATIVE",
+        "modeled_zero": false,
+        "threshold_m": 150
+      },
+      {
+        "derived_missing": true,
+        "id": "B_METADATA_AWARE",
+        "modeled_zero": false,
+        "threshold_m": 150
+      },
+      {
+        "derived_missing": true,
+        "id": "C_STRICT_100",
+        "modeled_zero": false,
+        "threshold_m": 100
+      },
+      {
+        "derived_missing": true,
+        "id": "C_RELAXED_200",
+        "modeled_zero": false,
+        "threshold_m": 200
+      },
+      {
+        "derived_missing": true,
+        "id": "C_RELAXED_250",
+        "modeled_zero": false,
+        "threshold_m": 250
+      },
+      {
+        "derived_missing": true,
+        "id": "Z_MODELED_ZERO",
+        "modeled_zero": true,
+        "threshold_m": 150
+      }
+    ],
+    "status": "DRAFT - SUPERVISOR APPROVAL PENDING",
+    "threshold_justification": {
+      "100": "Stricter spatial-displacement screen",
+      "150": "Inherited review trigger, not an optimum",
+      "200": "50 m relaxed boundary around inherited trigger",
+      "250": "Outer sensitivity bound, not a justified primary threshold"
+    },
+    "threshold_selection": "No winner chosen from candidate counts or ranks; no held-out outcome access",
+    "zero_sensitivity": "Road-model-only scenario; never claims zero access/door-to-door time"
+  },
+  "counts": {
+    "ACCEPTED": 27283,
+    "ACCEPTED_WITH_CAVEAT": 2481,
+    "REVIEW_REQUIRED": 236
+  },
+  "destination03": {
+    "derived_separation": {
+      "absolute_difference_m": 4.748817936106597e-10,
+      "id": "destination-03",
+      "ode_separation_m": 0.03252442435690359,
+      "side": "destination",
+      "vincenty_separation_m": 0.0325244238820218
+    },
+    "provider_snapped_distance": null,
+    "treatment": "Derived WGS84 point separation with1m rounding guard, NOT a provider field; caveated if calibration passed and derived+1 <=150m"
+  },
+  "exclusions": "Provider errors/unknown measures stop validation; uncertain candidates excluded from primary resolved ranking but reported with counts/IDs separately; modeled violations reported separately",
+  "feasibility": "Any review route -> REVIEW_REQUIRED before commute limit assessment; not infeasible and not silently a success; score/rank only resolved candidates",
+  "id": "dhakanest-ors-policy-B-candidate-v1",
+  "limits": "ORS road-model measurements, NOT OSRM or real-traffic/door-to-door ground truth",
+  "long_snap": "Provider offset >150m means REVIEW_REQUIRED;19 origins/228pairs; no invented access time",
+  "overlays": {
+    "A_CONSERVATIVE": "da3ace9b223dc706cf8df27cc6c61dcda073116479de17a307b29bed58c62b7f",
+    "B_METADATA_AWARE": "423b7a86d5395b572cab6449f593c9a16205fee9a11d50f2050f10e75edc1f4a",
+    "C_RELAXED_200": "3a142be2de8023a008b7b6d4623f21d34049ab29908d3a2a20eff088568e0173",
+    "C_RELAXED_250": "fe8d319c53afeef282a271413a74936da19e88b530eafd3deed73677ccd21f4e",
+    "C_STRICT_100": "13b44db888d25de715a1e97f21ce61b284685626e87de1ff46c2614b9d87f027",
+    "Z_MODELED_ZERO": "96dd8e8f9fbb38a9c48b69aafb31a92703e039298aff82324344313c36e96d93"
+  },
+  "policy": "B_METADATA_AWARE",
+  "review_causes": {
+    "long_snap_pairs": 228,
+    "provider_zero_pairs": 8
+  },
+  "review_required": 236,
+  "scenarios": [
+    {
+      "derived_missing": false,
+      "id": "A_CONSERVATIVE",
+      "modeled_zero": false,
+      "threshold_m": 150
+    },
+    {
+      "derived_missing": true,
+      "id": "B_METADATA_AWARE",
+      "modeled_zero": false,
+      "threshold_m": 150
+    },
+    {
+      "derived_missing": true,
+      "id": "C_STRICT_100",
+      "modeled_zero": false,
+      "threshold_m": 100
+    },
+    {
+      "derived_missing": true,
+      "id": "C_RELAXED_200",
+      "modeled_zero": false,
+      "threshold_m": 200
+    },
+    {
+      "derived_missing": true,
+      "id": "C_RELAXED_250",
+      "modeled_zero": false,
+      "threshold_m": 250
+    },
+    {
+      "derived_missing": true,
+      "id": "Z_MODELED_ZERO",
+      "modeled_zero": true,
+      "threshold_m": 150
+    }
+  ],
+  "sensitivity": "All six sealed alternatives, descriptive only; no selection from held-out outcomes; no substitution without amended approval",
+  "source": {
+    "research/results/ors_qc_resolution_v1/checksums.json": "1dbe3230afc41ad5a9ebd5613c5c8698d04dbcb85b2639535b0133ed4fcc99b9",
+    "research/results/ors_qc_resolution_v1/coordinate_offset_validation.json": "5e1b9eaf666f06e0cbddce67f9b9ba3e00dad80ce5faee1665e9448abf491a1a"
+  },
+  "status": "SUPERVISOR_APPROVAL_PENDING",
+  "zero_routes": "Eight provider-returned coincident snapped endpoints remain review-required, not fabricated positive times or real doorstep zeros"
+}

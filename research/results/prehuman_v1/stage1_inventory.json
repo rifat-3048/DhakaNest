@@ -1,0 +1,44 @@
+{
+  "families": {
+    "development": [
+      "family",
+      "hospital_access",
+      "strict_commute"
+    ],
+    "final_held_out": [
+      "budget_constrained",
+      "flexible_budget",
+      "multi_worker",
+      "professional",
+      "rent_reasonableness",
+      "size_amenities",
+      "student"
+    ]
+  },
+  "frozen_pair_integrity": {
+    "coordinates": 2512,
+    "destinations": 12,
+    "logical_pairs": 30000,
+    "origins": 2500,
+    "physical_routes": 30000,
+    "read_only": true,
+    "source_sha256": {
+      "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+      "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+    },
+    "statuses": {
+      "missing": 30000
+    }
+  },
+  "phase0_2_outputs_verified": 44,
+  "risks": [
+    "Shared inventory is not held-out-property generalization",
+    "Seven held-out families limit inference",
+    "Proposed human workload may be large",
+    "Stored rent model is not relevance truth",
+    "Existing rubric/pools require human approval",
+    "Original commute experiment incomplete"
+  ],
+  "source_booleans_hardened": "New input wrapper rejects boolean numeric measurements; frozen source valid records unchanged",
+  "status": "TECHNICAL_PASS_APPROVAL_PENDING"
+}

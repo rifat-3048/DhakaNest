@@ -1,0 +1,718 @@
+{
+  "all_method_top_ten_coverage_claimed": false,
+  "coverage_of_human_relevance_grades": "UNKNOWN_NO_JUDGMENTS",
+  "effectiveness_comparison_authorized": false,
+  "policy": {
+    "diversity_fields": [
+      "property_type",
+      "furnishing",
+      "bedrooms",
+      "bathrooms",
+      "broad_area",
+      "500sqft_size_band",
+      "rent_as_fraction_of_maximum_band",
+      "preferred_size_side",
+      "nice_amenity_presence"
+    ],
+    "families": 3,
+    "human_judgments_used": false,
+    "id": "NR_usability_sampling_v1",
+    "larger_397_pair_draft_changed": false,
+    "limits": [
+      "Strong/weak relevance is unknown until independent judgments",
+      "Method representation does not cover all top-ten nominations",
+      "Two conflicts need not cover all hard rules or exact numeric boundaries",
+      "Eight pairs are not a full ranking benchmark"
+    ],
+    "methodology_approved": false,
+    "pairs_per_profile": 8,
+    "profiles": 6,
+    "purpose": "Usability, rubric comprehension, disagreement, workload and QC; not recommender superiority",
+    "sample_membership_policy_locked_before_judgments": true,
+    "seed": "DhakaNest-NR-usability-48-42-v1",
+    "source_pairs": 397,
+    "status": "DRAFT - APPROVAL PENDING",
+    "steps": [
+      "Retain the six Phase 4A development profiles, two per family; never resample profiles based on outcomes.",
+      "Select two independently computed mandatory-conflict cases per profile from existing source pairs. Prefer distinct first-failure rules when available; hash resolves ties.",
+      "Add a minimum-cardinality nomination-membership set covering every one of six methods equally, with seeded-hash tie order. Read only set membership, never rank position, scores or similarities.",
+      "If space remains, add the eligible candidate nearest the inclusive effective maximum-rent boundary.",
+      "Fill to eight by greatest new categorical dwelling-feature coverage, then seeded hash. Categories are factual sampling strata, not relevance scores.",
+      "Fail with a conflict report if these quotas require more than eight; never quietly drop a method or conflict case."
+    ]
+  },
+  "profiles": [
+    {
+      "all_six_method_conditions_represented": true,
+      "all_top_ten_nominations_covered": false,
+      "attribute_category_counts": {
+        "area": 7,
+        "bathrooms": 4,
+        "bedrooms": 4,
+        "furnishing": 3,
+        "nice_amenities": 3,
+        "rent_fraction_band_quarters": 4,
+        "size_band_500": 4,
+        "size_preference_side": 3,
+        "type": 2
+      },
+      "eligible_examples": 6,
+      "family": "family",
+      "first_conflict_rules": {
+        "must_have_amenities": 2
+      },
+      "mandatory_conflict_examples": 2,
+      "method_membership_counts": {
+        "NR_AREA_FIRST_v1": 2,
+        "NR_FILTER_v1": 1,
+        "NR_HYBRID_v1": 1,
+        "NR_KNN_v1": 1,
+        "NR_RANDOM_v1": 1,
+        "NR_WSM_v1": 2
+      },
+      "nearest_eligible_rent_boundary_represented": true,
+      "nearest_eligible_rent_gap_bdt": 0.0,
+      "pairs_INTERNAL": [
+        {
+          "mandatory_conflict_rule": "must_have_amenities",
+          "nomination_membership": [],
+          "pair_id": "pair-d8e450cd0088708fa0a84b95",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": "must_have_amenities",
+          "nomination_membership": [],
+          "pair_id": "pair-36f2b0977af49c2cafdfb66c",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_AREA_FIRST_v1",
+            "NR_RANDOM_v1"
+          ],
+          "pair_id": "pair-4f2b32d35d871409b61d455f",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_FILTER_v1"
+          ],
+          "pair_id": "pair-770b7caf3572a884e669fd63",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_HYBRID_v1",
+            "NR_KNN_v1",
+            "NR_WSM_v1"
+          ],
+          "pair_id": "pair-21134f33a0d892eb1b46fb24",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_AREA_FIRST_v1"
+          ],
+          "pair_id": "pair-749688cf616b0bc6a063c86a",
+          "selection_reasons": [
+            "nearest_available_eligible_effective_rent_boundary"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-78a598309e8ac32079fe490c",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_WSM_v1"
+          ],
+          "pair_id": "pair-5746d2cb3c1cfc510193d0ac",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        }
+      ],
+      "profile_id": "tenant-03-17",
+      "selected_pairs": 8
+    },
+    {
+      "all_six_method_conditions_represented": true,
+      "all_top_ten_nominations_covered": false,
+      "attribute_category_counts": {
+        "area": 8,
+        "bathrooms": 4,
+        "bedrooms": 4,
+        "furnishing": 3,
+        "nice_amenities": 3,
+        "rent_fraction_band_quarters": 3,
+        "size_band_500": 4,
+        "size_preference_side": 3,
+        "type": 2
+      },
+      "eligible_examples": 6,
+      "family": "family",
+      "first_conflict_rules": {
+        "must_have_amenities": 2
+      },
+      "mandatory_conflict_examples": 2,
+      "method_membership_counts": {
+        "NR_AREA_FIRST_v1": 1,
+        "NR_FILTER_v1": 1,
+        "NR_HYBRID_v1": 2,
+        "NR_KNN_v1": 2,
+        "NR_RANDOM_v1": 1,
+        "NR_WSM_v1": 1
+      },
+      "nearest_eligible_rent_boundary_represented": true,
+      "nearest_eligible_rent_gap_bdt": 4000.0,
+      "pairs_INTERNAL": [
+        {
+          "mandatory_conflict_rule": "must_have_amenities",
+          "nomination_membership": [],
+          "pair_id": "pair-b0f5893f5a581f34fb73dc0b",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": "must_have_amenities",
+          "nomination_membership": [],
+          "pair_id": "pair-8b31ea8306ebaaf48e965fa8",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_FILTER_v1"
+          ],
+          "pair_id": "pair-9d8cb65622e695b4d9f88bd1",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_HYBRID_v1",
+            "NR_KNN_v1",
+            "NR_WSM_v1"
+          ],
+          "pair_id": "pair-98f3a68be17cc4e3df994b25",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_AREA_FIRST_v1",
+            "NR_RANDOM_v1"
+          ],
+          "pair_id": "pair-1760e38ff08d73166cf84838",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-3fe674b2d1ea870f8eabcb9b",
+          "selection_reasons": [
+            "nearest_available_eligible_effective_rent_boundary"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-45794e9271aae3b6c584a941",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_HYBRID_v1",
+            "NR_KNN_v1"
+          ],
+          "pair_id": "pair-a4a33efd5846e80bf7e5f387",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        }
+      ],
+      "profile_id": "tenant-03-20",
+      "selected_pairs": 8
+    },
+    {
+      "all_six_method_conditions_represented": true,
+      "all_top_ten_nominations_covered": false,
+      "attribute_category_counts": {
+        "area": 8,
+        "bathrooms": 3,
+        "bedrooms": 3,
+        "furnishing": 3,
+        "nice_amenities": 3,
+        "rent_fraction_band_quarters": 4,
+        "size_band_500": 4,
+        "size_preference_side": 2,
+        "type": 3
+      },
+      "eligible_examples": 6,
+      "family": "hospital_access",
+      "first_conflict_rules": {
+        "property_type": 2
+      },
+      "mandatory_conflict_examples": 2,
+      "method_membership_counts": {
+        "NR_AREA_FIRST_v1": 1,
+        "NR_FILTER_v1": 1,
+        "NR_HYBRID_v1": 1,
+        "NR_KNN_v1": 1,
+        "NR_RANDOM_v1": 1,
+        "NR_WSM_v1": 1
+      },
+      "nearest_eligible_rent_boundary_represented": true,
+      "nearest_eligible_rent_gap_bdt": 0.0,
+      "pairs_INTERNAL": [
+        {
+          "mandatory_conflict_rule": "property_type",
+          "nomination_membership": [],
+          "pair_id": "pair-3c16c45e063a5fde65fcaf24",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": "property_type",
+          "nomination_membership": [],
+          "pair_id": "pair-570e131ab8841f80d75698fd",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_AREA_FIRST_v1"
+          ],
+          "pair_id": "pair-dde415f05dcf99cb2ae2fd32",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_HYBRID_v1",
+            "NR_KNN_v1",
+            "NR_WSM_v1"
+          ],
+          "pair_id": "pair-d7db63e98c777e4e3380d1ee",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_FILTER_v1",
+            "NR_RANDOM_v1"
+          ],
+          "pair_id": "pair-79a2a15e9085f22884249b89",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-aa22fad04ee72944bb416f61",
+          "selection_reasons": [
+            "nearest_available_eligible_effective_rent_boundary"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-a9305be0f8b1bd864b778e28",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-44b3cde1421c493db375bbb2",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        }
+      ],
+      "profile_id": "tenant-04-04",
+      "selected_pairs": 8
+    },
+    {
+      "all_six_method_conditions_represented": true,
+      "all_top_ten_nominations_covered": false,
+      "attribute_category_counts": {
+        "area": 6,
+        "bathrooms": 3,
+        "bedrooms": 4,
+        "furnishing": 1,
+        "nice_amenities": 3,
+        "rent_fraction_band_quarters": 3,
+        "size_band_500": 4,
+        "size_preference_side": 3,
+        "type": 3
+      },
+      "eligible_examples": 6,
+      "family": "hospital_access",
+      "first_conflict_rules": {
+        "must_have_amenities": 1,
+        "property_type": 1
+      },
+      "mandatory_conflict_examples": 2,
+      "method_membership_counts": {
+        "NR_AREA_FIRST_v1": 1,
+        "NR_FILTER_v1": 2,
+        "NR_HYBRID_v1": 1,
+        "NR_KNN_v1": 1,
+        "NR_RANDOM_v1": 2,
+        "NR_WSM_v1": 1
+      },
+      "nearest_eligible_rent_boundary_represented": true,
+      "nearest_eligible_rent_gap_bdt": 4500.000000000007,
+      "pairs_INTERNAL": [
+        {
+          "mandatory_conflict_rule": "must_have_amenities",
+          "nomination_membership": [],
+          "pair_id": "pair-3b19d541d7e0ec2e05803b2d",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": "property_type",
+          "nomination_membership": [],
+          "pair_id": "pair-b6fd0b7cc76b59e01639efe6",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_HYBRID_v1",
+            "NR_KNN_v1"
+          ],
+          "pair_id": "pair-796c55a55e2f81b552b100b8",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_RANDOM_v1",
+            "NR_WSM_v1"
+          ],
+          "pair_id": "pair-c5f248d1b69a3a3bb58d2230",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_AREA_FIRST_v1",
+            "NR_FILTER_v1"
+          ],
+          "pair_id": "pair-6f5196c152ec9e31e3a0c07c",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_RANDOM_v1"
+          ],
+          "pair_id": "pair-bc93c19ec35d77b44b63f123",
+          "selection_reasons": [
+            "nearest_available_eligible_effective_rent_boundary"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_FILTER_v1"
+          ],
+          "pair_id": "pair-ea0c801c141299f6384f2222",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-3f9070c045136c6a95a4cce5",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        }
+      ],
+      "profile_id": "tenant-04-12",
+      "selected_pairs": 8
+    },
+    {
+      "all_six_method_conditions_represented": true,
+      "all_top_ten_nominations_covered": false,
+      "attribute_category_counts": {
+        "area": 7,
+        "bathrooms": 5,
+        "bedrooms": 6,
+        "furnishing": 3,
+        "nice_amenities": 3,
+        "rent_fraction_band_quarters": 4,
+        "size_band_500": 4,
+        "size_preference_side": 2,
+        "type": 3
+      },
+      "eligible_examples": 6,
+      "family": "strict_commute",
+      "first_conflict_rules": {
+        "property_type": 2
+      },
+      "mandatory_conflict_examples": 2,
+      "method_membership_counts": {
+        "NR_AREA_FIRST_v1": 2,
+        "NR_FILTER_v1": 2,
+        "NR_HYBRID_v1": 1,
+        "NR_KNN_v1": 1,
+        "NR_RANDOM_v1": 1,
+        "NR_WSM_v1": 1
+      },
+      "nearest_eligible_rent_boundary_represented": true,
+      "nearest_eligible_rent_gap_bdt": 0.0,
+      "pairs_INTERNAL": [
+        {
+          "mandatory_conflict_rule": "property_type",
+          "nomination_membership": [],
+          "pair_id": "pair-f70525925a3ec329a2b1c828",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": "property_type",
+          "nomination_membership": [],
+          "pair_id": "pair-c7bc08d7205539e8b1622c8e",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_RANDOM_v1"
+          ],
+          "pair_id": "pair-f5b3cd4b44265f60859b0af3",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_HYBRID_v1",
+            "NR_KNN_v1",
+            "NR_WSM_v1"
+          ],
+          "pair_id": "pair-8f94c40ee45e56428923cc13",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_AREA_FIRST_v1",
+            "NR_FILTER_v1"
+          ],
+          "pair_id": "pair-4fb81d20f2692b0077801871",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_AREA_FIRST_v1"
+          ],
+          "pair_id": "pair-f12f17e619a2b09818f75a85",
+          "selection_reasons": [
+            "nearest_available_eligible_effective_rent_boundary"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-9e13df8d5a17fec41219a599",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_FILTER_v1"
+          ],
+          "pair_id": "pair-3f2abcd6e21ce1a5aec30196",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        }
+      ],
+      "profile_id": "tenant-08-02",
+      "selected_pairs": 8
+    },
+    {
+      "all_six_method_conditions_represented": true,
+      "all_top_ten_nominations_covered": false,
+      "attribute_category_counts": {
+        "area": 6,
+        "bathrooms": 4,
+        "bedrooms": 4,
+        "furnishing": 2,
+        "nice_amenities": 3,
+        "rent_fraction_band_quarters": 4,
+        "size_band_500": 5,
+        "size_preference_side": 3,
+        "type": 4
+      },
+      "eligible_examples": 6,
+      "family": "strict_commute",
+      "first_conflict_rules": {
+        "furnishing": 1,
+        "property_type": 1
+      },
+      "mandatory_conflict_examples": 2,
+      "method_membership_counts": {
+        "NR_AREA_FIRST_v1": 1,
+        "NR_FILTER_v1": 2,
+        "NR_HYBRID_v1": 1,
+        "NR_KNN_v1": 1,
+        "NR_RANDOM_v1": 1,
+        "NR_WSM_v1": 2
+      },
+      "nearest_eligible_rent_boundary_represented": true,
+      "nearest_eligible_rent_gap_bdt": 0.0,
+      "pairs_INTERNAL": [
+        {
+          "mandatory_conflict_rule": "furnishing",
+          "nomination_membership": [],
+          "pair_id": "pair-c8fe1b3727fc42c5a5ea8d0b",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": "property_type",
+          "nomination_membership": [],
+          "pair_id": "pair-96a2f67173e6cba38e424837",
+          "selection_reasons": [
+            "mandatory_conflict_fact_not_a_relevance_label"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_RANDOM_v1"
+          ],
+          "pair_id": "pair-7174ae4c1fdef69808236f03",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_HYBRID_v1",
+            "NR_KNN_v1",
+            "NR_WSM_v1"
+          ],
+          "pair_id": "pair-7c9202a4a0b60aee520ff426",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_AREA_FIRST_v1",
+            "NR_FILTER_v1"
+          ],
+          "pair_id": "pair-1f176743fefdb50c06341b18",
+          "selection_reasons": [
+            "equal_method_nomination_membership_cover"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [],
+          "pair_id": "pair-f6a97db4501119885283d881",
+          "selection_reasons": [
+            "nearest_available_eligible_effective_rent_boundary"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_FILTER_v1"
+          ],
+          "pair_id": "pair-4d13ca17d708a031a7ff294e",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        },
+        {
+          "mandatory_conflict_rule": null,
+          "nomination_membership": [
+            "NR_WSM_v1"
+          ],
+          "pair_id": "pair-3c303176ee1e47339ef19452",
+          "selection_reasons": [
+            "categorical_dwelling_diversity_not_relevance"
+          ]
+        }
+      ],
+      "profile_id": "tenant-08-14",
+      "selected_pairs": 8
+    }
+  ],
+  "selected_pairs": 48,
+  "selected_unique_listings": 44,
+  "source_pairs": 397
+}

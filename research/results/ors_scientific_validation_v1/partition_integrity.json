@@ -1,0 +1,41 @@
+{
+  "development_profiles": 60,
+  "families": {
+    "budget_constrained": [
+      "final_held_out"
+    ],
+    "family": [
+      "development"
+    ],
+    "flexible_budget": [
+      "final_held_out"
+    ],
+    "hospital_access": [
+      "development"
+    ],
+    "multi_worker": [
+      "final_held_out"
+    ],
+    "professional": [
+      "final_held_out"
+    ],
+    "rent_reasonableness": [
+      "final_held_out"
+    ],
+    "size_amenities": [
+      "final_held_out"
+    ],
+    "strict_commute": [
+      "development"
+    ],
+    "student": [
+      "final_held_out"
+    ]
+  },
+  "held_out_profiles": 140,
+  "held_out_rankings_generated": 0,
+  "original_splits_sha256": "436db467c704f0d605af162057cc8a240888c457f0d4e3864dc48a0cd2d67aac",
+  "policy_fixed_before_profile_processing": true,
+  "technical_readiness_counts_only": true,
+  "tuning_using_held_out": false
+}

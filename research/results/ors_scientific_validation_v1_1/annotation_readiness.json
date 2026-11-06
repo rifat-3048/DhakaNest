@@ -1,0 +1,688 @@
+{
+  "blinding": "No methods, ranks, KNN similarity, WSM components/final scores, explanations or ratings in draft export",
+  "by_partition": {
+    "development": {
+      "COMMUTE_FEASIBLE": 1004,
+      "COMMUTE_VIOLATION": 42,
+      "NON_ROUTE_INELIGIBLE": 180,
+      "REVIEW_REQUIRED": 214
+    },
+    "final_held_out": {
+      "COMMUTE_FEASIBLE": 2451,
+      "NON_ROUTE_INELIGIBLE": 420,
+      "REVIEW_REQUIRED": 489
+    }
+  },
+  "comparator_revision_additions": [
+    {
+      "draft_item_id": "ors-draft-cd0d2e10bc0883a66e6c357a",
+      "listing_id": "listing-0eaedc733447a4e3469c68c9",
+      "profile_id": "tenant-03-02"
+    },
+    {
+      "draft_item_id": "ors-draft-3e37e5560411cbf64e650598",
+      "listing_id": "listing-25e5c78f1f84e338e818b4f4",
+      "profile_id": "tenant-03-02"
+    },
+    {
+      "draft_item_id": "ors-draft-4b5e1debf9048181c2c40bee",
+      "listing_id": "listing-ab564a191cbf7bebeef48bc4",
+      "profile_id": "tenant-03-02"
+    },
+    {
+      "draft_item_id": "ors-draft-a770a30d5db8433331f44a24",
+      "listing_id": "listing-25e5c78f1f84e338e818b4f4",
+      "profile_id": "tenant-03-03"
+    },
+    {
+      "draft_item_id": "ors-draft-6ca8b83f1f9071bcd89bbe58",
+      "listing_id": "listing-ab564a191cbf7bebeef48bc4",
+      "profile_id": "tenant-03-03"
+    },
+    {
+      "draft_item_id": "ors-draft-2572cfeb128014dd65b62c2f",
+      "listing_id": "listing-0eaedc733447a4e3469c68c9",
+      "profile_id": "tenant-03-04"
+    },
+    {
+      "draft_item_id": "ors-draft-07f55572afe6ecf379fc3ce6",
+      "listing_id": "listing-25e5c78f1f84e338e818b4f4",
+      "profile_id": "tenant-03-04"
+    },
+    {
+      "draft_item_id": "ors-draft-7c48e4dd4b6f425cf6ad86ed",
+      "listing_id": "listing-ab564a191cbf7bebeef48bc4",
+      "profile_id": "tenant-03-04"
+    },
+    {
+      "draft_item_id": "ors-draft-57f408b73c06e5844c0c8c5b",
+      "listing_id": "listing-19774a2799874e6956042e73",
+      "profile_id": "tenant-03-06"
+    },
+    {
+      "draft_item_id": "ors-draft-b152716872e42a76bb9682d6",
+      "listing_id": "listing-302bc5188cef527c21eb86e8",
+      "profile_id": "tenant-03-06"
+    },
+    {
+      "draft_item_id": "ors-draft-745fcd165c273a3e07c5f005",
+      "listing_id": "listing-1721b63eff3750d81ea6dd1e",
+      "profile_id": "tenant-03-07"
+    },
+    {
+      "draft_item_id": "ors-draft-94fef51ea2c8a3d4ce2ca2eb",
+      "listing_id": "listing-19774a2799874e6956042e73",
+      "profile_id": "tenant-03-07"
+    },
+    {
+      "draft_item_id": "ors-draft-13497fd9867a06c06c32c4fb",
+      "listing_id": "listing-302bc5188cef527c21eb86e8",
+      "profile_id": "tenant-03-07"
+    },
+    {
+      "draft_item_id": "ors-draft-f88547b81a1c210823fd7473",
+      "listing_id": "listing-1721b63eff3750d81ea6dd1e",
+      "profile_id": "tenant-03-08"
+    },
+    {
+      "draft_item_id": "ors-draft-495efbd327112a9ea62214b2",
+      "listing_id": "listing-302bc5188cef527c21eb86e8",
+      "profile_id": "tenant-03-08"
+    },
+    {
+      "draft_item_id": "ors-draft-918db33f61102aac1f64c902",
+      "listing_id": "listing-25a4d7fab6ab1f57e90f1866",
+      "profile_id": "tenant-03-10"
+    },
+    {
+      "draft_item_id": "ors-draft-d737d3fed9e12c3200164eb8",
+      "listing_id": "listing-26bb3e6fbffe0dc53af951f9",
+      "profile_id": "tenant-03-10"
+    },
+    {
+      "draft_item_id": "ors-draft-83d47fc82dd8f97dcaf8a1ca",
+      "listing_id": "listing-4a281be877c6529545c46c64",
+      "profile_id": "tenant-03-10"
+    },
+    {
+      "draft_item_id": "ors-draft-256310152979839bd21fab4e",
+      "listing_id": "listing-5cba75aa3dad8fb811c98b35",
+      "profile_id": "tenant-03-10"
+    },
+    {
+      "draft_item_id": "ors-draft-af4e5dc29826d90c7fcef5c4",
+      "listing_id": "listing-25a4d7fab6ab1f57e90f1866",
+      "profile_id": "tenant-03-11"
+    },
+    {
+      "draft_item_id": "ors-draft-8a22a7a80d3e607fd22f2436",
+      "listing_id": "listing-5cba75aa3dad8fb811c98b35",
+      "profile_id": "tenant-03-11"
+    },
+    {
+      "draft_item_id": "ors-draft-23ef4410ebd8943bf3050a6a",
+      "listing_id": "listing-25a4d7fab6ab1f57e90f1866",
+      "profile_id": "tenant-03-12"
+    },
+    {
+      "draft_item_id": "ors-draft-c74e3d7f4a35f2bfe3bb2932",
+      "listing_id": "listing-26bb3e6fbffe0dc53af951f9",
+      "profile_id": "tenant-03-12"
+    },
+    {
+      "draft_item_id": "ors-draft-a6f1832777897b4aff1139bf",
+      "listing_id": "listing-4a281be877c6529545c46c64",
+      "profile_id": "tenant-03-12"
+    },
+    {
+      "draft_item_id": "ors-draft-a6e462c1bc747dc8a1581b13",
+      "listing_id": "listing-5cba75aa3dad8fb811c98b35",
+      "profile_id": "tenant-03-12"
+    },
+    {
+      "draft_item_id": "ors-draft-d5bafc402031b5e1b1dc3aac",
+      "listing_id": "listing-186e8121cef4f06a678f0e5b",
+      "profile_id": "tenant-03-14"
+    },
+    {
+      "draft_item_id": "ors-draft-81d3d3074738a37423e7f456",
+      "listing_id": "listing-54ff772fd1ab59aca895c92f",
+      "profile_id": "tenant-03-14"
+    },
+    {
+      "draft_item_id": "ors-draft-68115cac01eae7f2ff9962b6",
+      "listing_id": "listing-186e8121cef4f06a678f0e5b",
+      "profile_id": "tenant-03-15"
+    },
+    {
+      "draft_item_id": "ors-draft-dbbae24d18c14f96c3fecfe9",
+      "listing_id": "listing-3c40886be1969ec9b51904ac",
+      "profile_id": "tenant-03-15"
+    },
+    {
+      "draft_item_id": "ors-draft-7dee5da7b6d48c7eb88b480d",
+      "listing_id": "listing-54ff772fd1ab59aca895c92f",
+      "profile_id": "tenant-03-15"
+    },
+    {
+      "draft_item_id": "ors-draft-adb965f7a911a1af55c067da",
+      "listing_id": "listing-186e8121cef4f06a678f0e5b",
+      "profile_id": "tenant-03-16"
+    },
+    {
+      "draft_item_id": "ors-draft-a6fe0f3c40f56f967b7cae0c",
+      "listing_id": "listing-3c40886be1969ec9b51904ac",
+      "profile_id": "tenant-03-16"
+    },
+    {
+      "draft_item_id": "ors-draft-0f90e14fd17ee71c15999682",
+      "listing_id": "listing-54ff772fd1ab59aca895c92f",
+      "profile_id": "tenant-03-16"
+    },
+    {
+      "draft_item_id": "ors-draft-f2aaa94f9ee28fc9c64c4dfc",
+      "listing_id": "listing-1721b63eff3750d81ea6dd1e",
+      "profile_id": "tenant-03-18"
+    },
+    {
+      "draft_item_id": "ors-draft-5a181c2a60a0483dbaf87f16",
+      "listing_id": "listing-302bc5188cef527c21eb86e8",
+      "profile_id": "tenant-03-18"
+    },
+    {
+      "draft_item_id": "ors-draft-69c76c9d95d0e4522f7f4621",
+      "listing_id": "listing-318bd127a66d6b5396fb867a",
+      "profile_id": "tenant-03-18"
+    },
+    {
+      "draft_item_id": "ors-draft-386230650621430d1aa84dcc",
+      "listing_id": "listing-1721b63eff3750d81ea6dd1e",
+      "profile_id": "tenant-03-19"
+    },
+    {
+      "draft_item_id": "ors-draft-617cb35b6e8e3e63deaefb01",
+      "listing_id": "listing-302bc5188cef527c21eb86e8",
+      "profile_id": "tenant-03-19"
+    },
+    {
+      "draft_item_id": "ors-draft-cd87d68912849e1df70455e1",
+      "listing_id": "listing-1721b63eff3750d81ea6dd1e",
+      "profile_id": "tenant-03-20"
+    },
+    {
+      "draft_item_id": "ors-draft-5d641b9f48bb15e4bf214502",
+      "listing_id": "listing-302bc5188cef527c21eb86e8",
+      "profile_id": "tenant-03-20"
+    },
+    {
+      "draft_item_id": "ors-draft-a4a33efd5846e80bf7e5f387",
+      "listing_id": "listing-318bd127a66d6b5396fb867a",
+      "profile_id": "tenant-03-20"
+    },
+    {
+      "draft_item_id": "ors-draft-e40c3f979f93f92ad8e21058",
+      "listing_id": "listing-d29ddfb0e9b6dbf89dcbf386",
+      "profile_id": "tenant-04-01"
+    },
+    {
+      "draft_item_id": "ors-draft-0b02c11947540d2e1b7818e7",
+      "listing_id": "listing-d29ddfb0e9b6dbf89dcbf386",
+      "profile_id": "tenant-04-04"
+    },
+    {
+      "draft_item_id": "ors-draft-ef9de889ad771b1346f8dc22",
+      "listing_id": "listing-165af1e04d4d170eba4b8b0c",
+      "profile_id": "tenant-04-05"
+    },
+    {
+      "draft_item_id": "ors-draft-79420d47fba09b392bb2039d",
+      "listing_id": "listing-2a3a7da95b6e06b96d44f0d3",
+      "profile_id": "tenant-04-05"
+    },
+    {
+      "draft_item_id": "ors-draft-eb3ea328120422886a479e70",
+      "listing_id": "listing-2e97f1dae4ec71dcefa93a90",
+      "profile_id": "tenant-04-05"
+    },
+    {
+      "draft_item_id": "ors-draft-23a9477eafbf6147aeb3f6ef",
+      "listing_id": "listing-7752781903ffdc0d658128de",
+      "profile_id": "tenant-04-05"
+    },
+    {
+      "draft_item_id": "ors-draft-3d3dce46115af8a46cac0462",
+      "listing_id": "listing-165af1e04d4d170eba4b8b0c",
+      "profile_id": "tenant-04-06"
+    },
+    {
+      "draft_item_id": "ors-draft-10e5c194b9bdeea646789e66",
+      "listing_id": "listing-2a3a7da95b6e06b96d44f0d3",
+      "profile_id": "tenant-04-06"
+    },
+    {
+      "draft_item_id": "ors-draft-eb107e5f267a50ef17d078f8",
+      "listing_id": "listing-165af1e04d4d170eba4b8b0c",
+      "profile_id": "tenant-04-07"
+    },
+    {
+      "draft_item_id": "ors-draft-d8b51c58d5b6f9f58954956a",
+      "listing_id": "listing-2e97f1dae4ec71dcefa93a90",
+      "profile_id": "tenant-04-07"
+    },
+    {
+      "draft_item_id": "ors-draft-7e400ed8a7addf3a9f9b1a9a",
+      "listing_id": "listing-7752781903ffdc0d658128de",
+      "profile_id": "tenant-04-07"
+    },
+    {
+      "draft_item_id": "ors-draft-69a4dabd8510200fb22c45c0",
+      "listing_id": "listing-165af1e04d4d170eba4b8b0c",
+      "profile_id": "tenant-04-08"
+    },
+    {
+      "draft_item_id": "ors-draft-0c41fd943f8810e0be3a2067",
+      "listing_id": "listing-2a3a7da95b6e06b96d44f0d3",
+      "profile_id": "tenant-04-08"
+    },
+    {
+      "draft_item_id": "ors-draft-0cf4588d5501ff89a36b55c4",
+      "listing_id": "listing-2e97f1dae4ec71dcefa93a90",
+      "profile_id": "tenant-04-08"
+    },
+    {
+      "draft_item_id": "ors-draft-2b359cea7d85ddfd024e450d",
+      "listing_id": "listing-7752781903ffdc0d658128de",
+      "profile_id": "tenant-04-08"
+    },
+    {
+      "draft_item_id": "ors-draft-17d08988e01ca51d9afccba6",
+      "listing_id": "listing-113386cad3831ec37ce2876e",
+      "profile_id": "tenant-04-09"
+    },
+    {
+      "draft_item_id": "ors-draft-efe94b86d3b6dc5c40912dc5",
+      "listing_id": "listing-2dc7488fdf29535f922405c2",
+      "profile_id": "tenant-04-09"
+    },
+    {
+      "draft_item_id": "ors-draft-c70fdc1d23b9d8e3ae061558",
+      "listing_id": "listing-3942eb04a878f3862a6d9fe6",
+      "profile_id": "tenant-04-09"
+    },
+    {
+      "draft_item_id": "ors-draft-2f5513f0b878f44d9a0a3567",
+      "listing_id": "listing-113386cad3831ec37ce2876e",
+      "profile_id": "tenant-04-10"
+    },
+    {
+      "draft_item_id": "ors-draft-b34af273f7a90b9a2a4174de",
+      "listing_id": "listing-2dc7488fdf29535f922405c2",
+      "profile_id": "tenant-04-10"
+    },
+    {
+      "draft_item_id": "ors-draft-2eedd9695e0b8c67a784224a",
+      "listing_id": "listing-3942eb04a878f3862a6d9fe6",
+      "profile_id": "tenant-04-10"
+    },
+    {
+      "draft_item_id": "ors-draft-15954b6dc7963c2bfbb9536a",
+      "listing_id": "listing-113386cad3831ec37ce2876e",
+      "profile_id": "tenant-04-12"
+    },
+    {
+      "draft_item_id": "ors-draft-4633a41908dda2dbbac27883",
+      "listing_id": "listing-2dc7488fdf29535f922405c2",
+      "profile_id": "tenant-04-12"
+    },
+    {
+      "draft_item_id": "ors-draft-cc528086ef45aa819eff26a7",
+      "listing_id": "listing-3942eb04a878f3862a6d9fe6",
+      "profile_id": "tenant-04-12"
+    },
+    {
+      "draft_item_id": "ors-draft-3289b41528660db48511c307",
+      "listing_id": "listing-bbb255be9403c725df5bff7b",
+      "profile_id": "tenant-04-13"
+    },
+    {
+      "draft_item_id": "ors-draft-16191841bd2ed9b6074e3616",
+      "listing_id": "listing-732aa1594a33e533306ec0c8",
+      "profile_id": "tenant-04-14"
+    },
+    {
+      "draft_item_id": "ors-draft-952e9f7fdf9c04a2869e07ab",
+      "listing_id": "listing-bbb255be9403c725df5bff7b",
+      "profile_id": "tenant-04-14"
+    },
+    {
+      "draft_item_id": "ors-draft-84b14ed01705f289cff6850e",
+      "listing_id": "listing-732aa1594a33e533306ec0c8",
+      "profile_id": "tenant-04-16"
+    },
+    {
+      "draft_item_id": "ors-draft-e9d647d15255c89a26f086ce",
+      "listing_id": "listing-bbb255be9403c725df5bff7b",
+      "profile_id": "tenant-04-16"
+    },
+    {
+      "draft_item_id": "ors-draft-a09b170e752ba7e1e97312be",
+      "listing_id": "listing-165af1e04d4d170eba4b8b0c",
+      "profile_id": "tenant-04-17"
+    },
+    {
+      "draft_item_id": "ors-draft-d64cb63b544e35f511ef9739",
+      "listing_id": "listing-2a3a7da95b6e06b96d44f0d3",
+      "profile_id": "tenant-04-17"
+    },
+    {
+      "draft_item_id": "ors-draft-698db3fb5c37c0543c09eea5",
+      "listing_id": "listing-2e97f1dae4ec71dcefa93a90",
+      "profile_id": "tenant-04-17"
+    },
+    {
+      "draft_item_id": "ors-draft-717178bcb5e6d8427e6e4a1f",
+      "listing_id": "listing-51e2c1f15ccaa648766076a6",
+      "profile_id": "tenant-04-17"
+    },
+    {
+      "draft_item_id": "ors-draft-8c4d10004cbe9775c5be7ed4",
+      "listing_id": "listing-709968ac716a3eddeefeeea1",
+      "profile_id": "tenant-04-17"
+    },
+    {
+      "draft_item_id": "ors-draft-2adfc608b0bcf53273585be7",
+      "listing_id": "listing-7569bba3c06f62710510b5ac",
+      "profile_id": "tenant-04-17"
+    },
+    {
+      "draft_item_id": "ors-draft-445e1f0d4c50c1a583ca4f56",
+      "listing_id": "listing-165af1e04d4d170eba4b8b0c",
+      "profile_id": "tenant-04-18"
+    },
+    {
+      "draft_item_id": "ors-draft-bf2900249ebdcdedcb7858f6",
+      "listing_id": "listing-2a3a7da95b6e06b96d44f0d3",
+      "profile_id": "tenant-04-18"
+    },
+    {
+      "draft_item_id": "ors-draft-4d6ba4601c284fcf4d2c5533",
+      "listing_id": "listing-2e97f1dae4ec71dcefa93a90",
+      "profile_id": "tenant-04-18"
+    },
+    {
+      "draft_item_id": "ors-draft-0ce0f9810d1c5ab4f42500b3",
+      "listing_id": "listing-51e2c1f15ccaa648766076a6",
+      "profile_id": "tenant-04-18"
+    },
+    {
+      "draft_item_id": "ors-draft-d053b7127c62cea75d2de65d",
+      "listing_id": "listing-709968ac716a3eddeefeeea1",
+      "profile_id": "tenant-04-18"
+    },
+    {
+      "draft_item_id": "ors-draft-1c82dd6c44a9662a6d48a17a",
+      "listing_id": "listing-7569bba3c06f62710510b5ac",
+      "profile_id": "tenant-04-18"
+    },
+    {
+      "draft_item_id": "ors-draft-411f1bd5a0935cfa6ac94094",
+      "listing_id": "listing-165af1e04d4d170eba4b8b0c",
+      "profile_id": "tenant-04-19"
+    },
+    {
+      "draft_item_id": "ors-draft-b73db915fc74546862943638",
+      "listing_id": "listing-2a3a7da95b6e06b96d44f0d3",
+      "profile_id": "tenant-04-19"
+    },
+    {
+      "draft_item_id": "ors-draft-af4ef3fadd143f2a31dd07fb",
+      "listing_id": "listing-2e97f1dae4ec71dcefa93a90",
+      "profile_id": "tenant-04-19"
+    },
+    {
+      "draft_item_id": "ors-draft-08d68e9238684c1a9f020fe0",
+      "listing_id": "listing-709968ac716a3eddeefeeea1",
+      "profile_id": "tenant-04-19"
+    },
+    {
+      "draft_item_id": "ors-draft-0352f54eda5286390ee22dcf",
+      "listing_id": "listing-7569bba3c06f62710510b5ac",
+      "profile_id": "tenant-04-19"
+    },
+    {
+      "draft_item_id": "ors-draft-c9418d2d2762fdf63788de12",
+      "listing_id": "listing-165af1e04d4d170eba4b8b0c",
+      "profile_id": "tenant-04-20"
+    },
+    {
+      "draft_item_id": "ors-draft-63065efc1cb3e6149f255162",
+      "listing_id": "listing-2a3a7da95b6e06b96d44f0d3",
+      "profile_id": "tenant-04-20"
+    },
+    {
+      "draft_item_id": "ors-draft-614c38ffbb44cb4834a1a26e",
+      "listing_id": "listing-2e97f1dae4ec71dcefa93a90",
+      "profile_id": "tenant-04-20"
+    },
+    {
+      "draft_item_id": "ors-draft-e6c2eb46da23ea23c5b530de",
+      "listing_id": "listing-51e2c1f15ccaa648766076a6",
+      "profile_id": "tenant-04-20"
+    },
+    {
+      "draft_item_id": "ors-draft-4239b336999d54655c74e763",
+      "listing_id": "listing-709968ac716a3eddeefeeea1",
+      "profile_id": "tenant-04-20"
+    },
+    {
+      "draft_item_id": "ors-draft-bc438bd044bbe149ef2ec8db",
+      "listing_id": "listing-7569bba3c06f62710510b5ac",
+      "profile_id": "tenant-04-20"
+    },
+    {
+      "draft_item_id": "ors-draft-5c5f13cee0aec1e3dcdb8559",
+      "listing_id": "listing-2794ae4ff302fe07ab1a6c26",
+      "profile_id": "tenant-08-01"
+    },
+    {
+      "draft_item_id": "ors-draft-6a50cad8b356002f3c348697",
+      "listing_id": "listing-5e5b8894b2f8b39e0b38cd38",
+      "profile_id": "tenant-08-01"
+    },
+    {
+      "draft_item_id": "ors-draft-8db9641f7fc6bb08cf499fda",
+      "listing_id": "listing-78f6b8fe0ec9d412d361693f",
+      "profile_id": "tenant-08-01"
+    },
+    {
+      "draft_item_id": "ors-draft-bde85c203a430d482d2b008f",
+      "listing_id": "listing-2c750d5009b0e06f6aef760d",
+      "profile_id": "tenant-08-02"
+    },
+    {
+      "draft_item_id": "ors-draft-7925ed6c8116e1b4287ef5b9",
+      "listing_id": "listing-3540b1d8344e6728f79318e4",
+      "profile_id": "tenant-08-02"
+    },
+    {
+      "draft_item_id": "ors-draft-a4bd03c97d800d34cdb94834",
+      "listing_id": "listing-36265b77e1da7be7b1ab6864",
+      "profile_id": "tenant-08-02"
+    },
+    {
+      "draft_item_id": "ors-draft-fc841656f820af1bc382fab8",
+      "listing_id": "listing-2794ae4ff302fe07ab1a6c26",
+      "profile_id": "tenant-08-03"
+    },
+    {
+      "draft_item_id": "ors-draft-a6793ef7b5ec8e6ac8ab02e4",
+      "listing_id": "listing-3f9c63d8e1bf6be3e422840c",
+      "profile_id": "tenant-08-03"
+    },
+    {
+      "draft_item_id": "ors-draft-0077c361ca0e650250edd1ac",
+      "listing_id": "listing-3f9c63d8e1bf6be3e422840c",
+      "profile_id": "tenant-08-04"
+    },
+    {
+      "draft_item_id": "ors-draft-a86067d91ec20dbac39f4551",
+      "listing_id": "listing-94032cea271eb225cdd953a5",
+      "profile_id": "tenant-08-04"
+    },
+    {
+      "draft_item_id": "ors-draft-be434516b412e7f2a91bb48f",
+      "listing_id": "listing-a316d7b4628c3bcbee1201fa",
+      "profile_id": "tenant-08-04"
+    },
+    {
+      "draft_item_id": "ors-draft-82909f131705a19245e700dc",
+      "listing_id": "listing-aba7dd47bd153fbbb6d03b50",
+      "profile_id": "tenant-08-04"
+    },
+    {
+      "draft_item_id": "ors-draft-7613430ffa687008af142ee3",
+      "listing_id": "listing-5ead837d1bb813f8969cd99a",
+      "profile_id": "tenant-08-05"
+    },
+    {
+      "draft_item_id": "ors-draft-d4c226cb9cbc963c0ec79373",
+      "listing_id": "listing-8f67907c4034a5a3a313b059",
+      "profile_id": "tenant-08-07"
+    },
+    {
+      "draft_item_id": "ors-draft-f9339c03e9301e8ea0a3c911",
+      "listing_id": "listing-9f819ea912dc9e96ddafc770",
+      "profile_id": "tenant-08-07"
+    },
+    {
+      "draft_item_id": "ors-draft-71da85f46ea8d4519d354a7a",
+      "listing_id": "listing-076a653bbb7fdc31adef58c4",
+      "profile_id": "tenant-08-09"
+    },
+    {
+      "draft_item_id": "ors-draft-b3493782d1505a0d636e03a4",
+      "listing_id": "listing-1f8b2b94d05d424efcde364e",
+      "profile_id": "tenant-08-09"
+    },
+    {
+      "draft_item_id": "ors-draft-7982829d8eac810b2c2dd873",
+      "listing_id": "listing-2189acf5a5affed1eaaaad83",
+      "profile_id": "tenant-08-09"
+    },
+    {
+      "draft_item_id": "ors-draft-6dca3c10b61d0d309a5bf82f",
+      "listing_id": "listing-076a653bbb7fdc31adef58c4",
+      "profile_id": "tenant-08-10"
+    },
+    {
+      "draft_item_id": "ors-draft-dd38f889e36fb6290da19f12",
+      "listing_id": "listing-1f8b2b94d05d424efcde364e",
+      "profile_id": "tenant-08-10"
+    },
+    {
+      "draft_item_id": "ors-draft-8bf3446e7c8f44059c53bb2d",
+      "listing_id": "listing-2189acf5a5affed1eaaaad83",
+      "profile_id": "tenant-08-10"
+    },
+    {
+      "draft_item_id": "ors-draft-221b1d860b1bed2c206313b5",
+      "listing_id": "listing-076a653bbb7fdc31adef58c4",
+      "profile_id": "tenant-08-11"
+    },
+    {
+      "draft_item_id": "ors-draft-3cc30e91a9e0c19bfc0198c6",
+      "listing_id": "listing-1f8b2b94d05d424efcde364e",
+      "profile_id": "tenant-08-11"
+    },
+    {
+      "draft_item_id": "ors-draft-3f748e7694abfcfa86244cbf",
+      "listing_id": "listing-2189acf5a5affed1eaaaad83",
+      "profile_id": "tenant-08-11"
+    },
+    {
+      "draft_item_id": "ors-draft-9c68d6f9ff835ba6d92dee68",
+      "listing_id": "listing-076a653bbb7fdc31adef58c4",
+      "profile_id": "tenant-08-12"
+    },
+    {
+      "draft_item_id": "ors-draft-45386fca2e8ee01670910d45",
+      "listing_id": "listing-2189acf5a5affed1eaaaad83",
+      "profile_id": "tenant-08-12"
+    },
+    {
+      "draft_item_id": "ors-draft-afecd3c49dfafb56ac230078",
+      "listing_id": "listing-5e5b8894b2f8b39e0b38cd38",
+      "profile_id": "tenant-08-13"
+    },
+    {
+      "draft_item_id": "ors-draft-95ddf0cbe074ac80b3e748ec",
+      "listing_id": "listing-5e5b8894b2f8b39e0b38cd38",
+      "profile_id": "tenant-08-14"
+    },
+    {
+      "draft_item_id": "ors-draft-7b79c15beecec8561ca8ad54",
+      "listing_id": "listing-5e5b8894b2f8b39e0b38cd38",
+      "profile_id": "tenant-08-15"
+    },
+    {
+      "draft_item_id": "ors-draft-4e5fdd7e72361153fdc698f9",
+      "listing_id": "listing-5e5b8894b2f8b39e0b38cd38",
+      "profile_id": "tenant-08-16"
+    },
+    {
+      "draft_item_id": "ors-draft-4318db61bfce2363969b5e6e",
+      "listing_id": "listing-1e1350194bc47c956b2dca06",
+      "profile_id": "tenant-08-17"
+    },
+    {
+      "draft_item_id": "ors-draft-ad10367bb1f62e8823bff43f",
+      "listing_id": "listing-21235bf3b6d3b355016137f9",
+      "profile_id": "tenant-08-17"
+    },
+    {
+      "draft_item_id": "ors-draft-8cc71eef5c8076bd2450caf3",
+      "listing_id": "listing-1e1350194bc47c956b2dca06",
+      "profile_id": "tenant-08-18"
+    },
+    {
+      "draft_item_id": "ors-draft-b1b1485dfe7139f053f8bad9",
+      "listing_id": "listing-21235bf3b6d3b355016137f9",
+      "profile_id": "tenant-08-18"
+    },
+    {
+      "draft_item_id": "ors-draft-e998ec15db96324b2fc60e9a",
+      "listing_id": "listing-1e1350194bc47c956b2dca06",
+      "profile_id": "tenant-08-19"
+    },
+    {
+      "draft_item_id": "ors-draft-3b0d231f0210bb3937daf801",
+      "listing_id": "listing-21235bf3b6d3b355016137f9",
+      "profile_id": "tenant-08-19"
+    }
+  ],
+  "draft_development_items": 3419,
+  "draft_development_judgments_at_three_raters": 10257,
+  "final_full_workload": "Undetermined until approved held-out nomination union and pilot",
+  "final_pool_frozen": false,
+  "held_out_export": "LOCKED pending approved methods/quality/exclusions",
+  "labels_created": 0,
+  "new_nomination_items_development": 2227,
+  "noncommute_package": "Separate, unchanged",
+  "original_4800_pair_three_rater_workload": 14400,
+  "original_pairs": 4800,
+  "overall_counts": {
+    "COMMUTE_FEASIBLE": 3455,
+    "COMMUTE_VIOLATION": 42,
+    "NON_ROUTE_INELIGIBLE": 600,
+    "REVIEW_REQUIRED": 703
+  },
+  "pool_change": "Audit all original pairs; withhold uncertain routes, retain explicit hard negatives, supplement development method-union nominations; held-out nominations await approval",
+  "readiness": "DRAFT only; approval, ethics and independent-assessor pilot required",
+  "route_only_counts_including_nonroute_negatives": {
+    "COMMUTE_FEASIBLE": 3943,
+    "COMMUTE_VIOLATION": 48,
+    "REVIEW_REQUIRED": 809
+  },
+  "supersedes_development_draft": "research\\results\\ors_scientific_validation_v1",
+  "unjudged_not_relevance_zero": true
+}

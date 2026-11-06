@@ -1,0 +1,45 @@
+{
+  "id": "dhakanest-nohuman-computational-protocol-stage1-v1",
+  "status": "DRAFT - SUPERVISOR APPROVAL PENDING",
+  "approved": false,
+  "stage": "AUDIT_AND_PROTOCOL_ONLY",
+  "final_two_documents_generated": false,
+  "human_collection_enabled": false,
+  "held_out_ranking_execution_enabled": false,
+  "new_routing_requests": 0,
+  "no_human_decision": "No real-user feedback or independent relevance assessment before supervisor review; historical annotation materials remain archived inactive proposals",
+  "objectives": [
+    {"id": "NH_T01", "name": "Hard-constraint correctness", "test": "Independently tabulated budget/flexibility, type, rooms, size, furnishing, move-in, amenities, approved/available and coordinate/assessment validity boundaries; exercise equality and just-outside cases, missing/invalid inputs and zero survivors", "evidence_type": "Rule correctness, not recommendation relevance", "expected": "Exact invariant pass/fail and first-exclusion accounting, with software fixtures labeled TEST_ONLY"},
+    {"id": "NH_T02", "name": "Route and accessibility integrity", "test": "Replay all 30000 original keys; use frozen ORS cells only; proposed B preserves 236 uncertain routes; independently check all destination limits in seconds, weighting, min-max ranges, constant ranges and unknown propagation", "evidence_type": "Provider provenance and score arithmetic, not traffic accuracy"},
+    {"id": "NH_T03", "name": "KNN behavior", "test": "Report pre-KNN/effective-K counts, exact feature/cosine consistency, deterministic boundary ties and shared-shortlist retention; structural sensitivity via request preferred-area +/-5% and named feature-block ablations, all ephemeral", "evidence_type": "Content geometry and candidate reduction, not relevance retention"},
+    {"id": "NH_T04", "name": "WSM correctness and sensitivity", "test": "Recompute five scalar components, priority normalization and exact order before display rounding; one priority at a time +/-1 within 1..5, equal-priority scenario, zero/invalid denominator guards, travel-cost invariance; name four-criterion ablations separately", "evidence_type": "Arithmetic, component contribution and ordering sensitivity, not independent utility"},
+    {"id": "NH_T05", "name": "Baseline algorithm properties", "test": "Same snapshot/candidate policy; compare constraint violations, returned-count coverage, candidate reduction, rank overlap/order, measured timing and memory, deterministic seeds/ties; define matched-shortlist KNN control separately from ID-tie end-to-end KNN", "evidence_type": "Engineering comparisons only, never accuracy or user preference"},
+    {"id": "NH_T06", "name": "Frozen rent-prediction evidence", "test": "Recompute metrics from existing official-test targets and frozen candidate predictions only, with record-ID and target/hash alignment; no retraining/inference or tuning; keep production-refit distinction", "evidence_type": "Historical asking-rent predictive error only; not current market-rent truth"}
+  ],
+  "inputs": {"entities": "research/datasets/benchmark_v1_1", "physical_and_logical_keys": "research/datasets/benchmark_v1_2/routing", "ORS": "research/results/ors_commute_acquisition_v2", "QC": "research/results/ors_qc_resolution_v1", "proposed_policy": "B_METADATA_AWARE", "properties": 2500, "profiles": 200, "destinations": 12},
+  "methods": {
+    "existing_eight": ["ORS_HYBRID_v1", "ORS_KNN_ONLY_v1", "ORS_WSM_ONLY_v1", "ORS_FILTER_v1", "ORS_AREA_FIRST_v1", "ORS_RANDOM_TRIAL0_v1", "ORS_NO_FAIRNESS_v1", "ORS_EQUAL_DESTINATIONS_v1"],
+    "future_computational_controls": ["EXACT_PRODUCTION_SHORTLIST_KNN_CONTROL", "NO_MAX_COMMUTE with unchanged route scoring", "NO_DESTINATION four-criterion variant", "NO_SOFT_AMENITIES while retaining must-have constraints", "NO_PREFERRED_SIZE while retaining hard size constraints"],
+    "implementation": "Separate versioned research-only adapter, reuse unchanged pure production functions; implement/test missing controls on development first",
+    "ties": "Production full reference score/similarity/stable-input; end-to-end KNN exact cosine/ID correction; controlled reranking uses identical shortlist; record the distinction",
+    "knn_k": 10,
+    "comparisons": "No truth label from a model's own rank, WSM value, synthetic asking-rent multiplier or random pseudo-relevance"
+  },
+  "experiment_parameters_to_freeze_before_heldout": {
+    "seed": 42,
+    "timing": "One warmup plus three measured runs per declared baseline; counterbalanced deterministic order; report environment, per-profile timings and raw run counts, not universal speed claims",
+    "bounded_development_only_perturbations": ["maximum budget multipliers 0.95 and 1.05", "preferred-area multipliers 0.95 and 1.05 when supplied", "K values 5,10,15 for computational sensitivity", "single criterion priority +/-1 clipped to valid 1..5", "equal destination preferences and separately named constraint/criterion ablations"],
+    "coordinate_perturbation": "NOT permitted with current fixed matrix: changed coordinates require new routing evidence, not nearest-cell substitution",
+    "QC_sensitivity": "Reuse the six frozen QC scenarios on development; do not select threshold for higher score or prettier rankings",
+    "chance_reference_H5": "Needs a separately frozen chance-reference distribution and family-aware analysis; no H5 support asserted from existing overlap",
+    "XGBoost_H6": "Freeze segment definitions from original protocol or training/validation evidence before subgroup error comparisons; aggregate replay is not an H6 test"
+  },
+  "metrics_allowed_without_humans": ["Exact invariant failures", "Verified/uncertain/known-violating candidate counts", "Per-destination normalized-score arithmetic", "Candidate reduction", "Fraction of returned output satisfying specified constraints", "Jaccard/overlap and positional changes labeled descriptive", "Component/weight sensitivity", "Runtime and peak process RAM", "Historical independent-target error replay with stated model/split scope"],
+  "metrics_not_valid_without_judgments": ["Recommendation NDCG/Precision/Recall/MAP relevance scores", "Human agreement", "User satisfaction or preference accuracy", "Superior rental suitability", "Real-traffic duration accuracy", "Market-fairness accuracy from synthetic model-derived rents"],
+  "scope_recommendation": "Combined: all 200 profiles computationally after authorization, plus a fixed input-selected family-balanced detailed case study; do not inherit annotation-driven 20-profile cap",
+  "capacity": {"data": "30000 fixed cells, 2500 homes, one profile at a time; existing data fit laptop; prior all-200 readiness and 360 development policy runs establish technical plausibility, not a measured future run", "numeric_threads": 1, "concurrency": 1, "working_memory_stop_mib": 600, "available_memory_stop_mib": 256, "future_stage_budget_minutes": 45, "policy": "Bound allocations and checkpoint; stop rather than load maps, launch unbounded grids or silently truncate profiles"},
+  "held_out_proposal": {"status": "NOT_AUTHORIZED", "split": "60 development/three families; 140 held-out/seven families unchanged", "permitted_now": "Input, hash and existing non-outcome integrity checks only; no new held-out ranks or policy selection", "requires": ["Supervisor-reviewed no-human/provider amendment and chosen QC requirement", "Frozen versioned methods, ties, seeds, controls, perturbations, metrics and exclusions", "Development implementation/tests complete; no further tuning after unlock", "Explicit separate user authorization for final annotation-independent held-out run", "Append-only manifests and report every profile including empty/uncertain/adverse results"], "allowed_after_authorization": "Only the approved computational measurements; no human metrics or relevance ground truth invented", "analysis": "Family-stratified descriptive distributions first; no IID-profile significance. Any confirmatory H5/H6 inference requires a separately approved exact hypothesis/ground truth/chance model and dependence assumptions"},
+  "no_supervisor_decisions_inferred": true,
+  "original_hypotheses_redefined": false,
+  "final_report_and_paper_authorization": "Separate later authorization after feasible experiments; neither final supervisor document is generated in Stage 1"
+}

@@ -1,0 +1,20 @@
+{
+  "freeze_hashes": {
+    "contract_sha256": "8d13d2a7bc1553910b1865c373442f805d6f7145e3d8fb3a7f18bb50ee6101aa",
+    "experiment_sha256": "807ddec29d9bd66f672ad94ed000e6b4955bf55a9057b235f36f0c00652e6e0a",
+    "policy_sha256": "a989a04526ec1083ddb6fe35a57d7bf9cfd806fd89395b98c562bea387c43e6c",
+    "split_sha256": "436db467c704f0d605af162057cc8a240888c457f0d4e3864dc48a0cd2d67aac"
+  },
+  "gate_without_approval": "Explicit subsequent user authorization missing",
+  "held_out_rankings": 0,
+  "heldout_enabled": false,
+  "no_substitution": true,
+  "required_approvals": [
+    "Supervisor approval of no-human ORS/provider amendment, exact PolicyB and exact experimental candidate",
+    "Explicit subsequent user authorization bound to contract, experiment, policy and preserved split hashes"
+  ],
+  "status": "TECHNICALLY_READY_APPROVAL_PENDING",
+  "subsequent_user_authorization": "NOT_GRANTED_FOR_HELDOUT",
+  "supervisor_protocol_approval": "PENDING_SEPARATE_RECORDED_APPROVAL",
+  "technical_ready": true
+}

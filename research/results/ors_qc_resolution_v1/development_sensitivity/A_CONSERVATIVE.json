@@ -1,0 +1,4922 @@
+[
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 0,
+    "hard_candidates": 865,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0779999999795109,
+    "profile_id": "tenant-03-01",
+    "uncertain_candidates": 865
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 858,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 858,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 858,
+    "hard_candidates": 865,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.40600000007543713,
+    "profile_id": "tenant-03-02",
+    "uncertain_candidates": 7
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 855,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 855,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 855,
+    "hard_candidates": 865,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.39099999994505197,
+    "profile_id": "tenant-03-03",
+    "uncertain_candidates": 10
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 858,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 858,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 858,
+    "hard_candidates": 865,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.5779999999795109,
+    "profile_id": "tenant-03-04",
+    "uncertain_candidates": 7
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 0,
+    "hard_candidates": 150,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.03100000007543713,
+    "profile_id": "tenant-03-05",
+    "uncertain_candidates": 150
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 148,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 148,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 148,
+    "hard_candidates": 150,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.09399999992456287,
+    "profile_id": "tenant-03-06",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 148,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 148,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 148,
+    "hard_candidates": 150,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0940000000409782,
+    "profile_id": "tenant-03-07",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 148,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 148,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 148,
+    "hard_candidates": 150,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0779999999795109,
+    "profile_id": "tenant-03-08",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 0,
+    "hard_candidates": 143,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.03100000007543713,
+    "profile_id": "tenant-03-09",
+    "uncertain_candidates": 143
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 143,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 143,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 143,
+    "hard_candidates": 143,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0779999999795109,
+    "profile_id": "tenant-03-10",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 143,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 143,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 143,
+    "hard_candidates": 143,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0470000000204891,
+    "profile_id": "tenant-03-11",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 143,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 143,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 143,
+    "hard_candidates": 143,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0779999999795109,
+    "profile_id": "tenant-03-12",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 0,
+    "hard_candidates": 328,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.030999999959021807,
+    "profile_id": "tenant-03-13",
+    "uncertain_candidates": 328
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 326,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 326,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 326,
+    "hard_candidates": 328,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.18799999996554106,
+    "profile_id": "tenant-03-14",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 323,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 323,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 323,
+    "hard_candidates": 328,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.20300000009592623,
+    "profile_id": "tenant-03-15",
+    "uncertain_candidates": 5
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 326,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 326,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 326,
+    "hard_candidates": 328,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.4219999999040738,
+    "profile_id": "tenant-03-16",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 0,
+    "hard_candidates": 458,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.03200000000651926,
+    "profile_id": "tenant-03-17",
+    "uncertain_candidates": 458
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 454,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 454,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 454,
+    "hard_candidates": 458,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.23400000005494803,
+    "profile_id": "tenant-03-18",
+    "uncertain_candidates": 4
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 451,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 451,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 451,
+    "hard_candidates": 458,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.2339999999385327,
+    "profile_id": "tenant-03-19",
+    "uncertain_candidates": 7
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 454,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 454,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "family",
+    "feasible_candidates": 454,
+    "hard_candidates": 458,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.2190000000409782,
+    "profile_id": "tenant-03-20",
+    "uncertain_candidates": 4
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 1159,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 1159,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 1159,
+    "hard_candidates": 1167,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.4529999999795109,
+    "profile_id": "tenant-04-01",
+    "uncertain_candidates": 8
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 1159,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 1159,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 1159,
+    "hard_candidates": 1167,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.9849999999860302,
+    "profile_id": "tenant-04-02",
+    "uncertain_candidates": 8
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 0,
+    "hard_candidates": 1167,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0779999999795109,
+    "profile_id": "tenant-04-03",
+    "uncertain_candidates": 1167
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 1159,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 1159,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 1159,
+    "hard_candidates": 1167,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.5470000000204891,
+    "profile_id": "tenant-04-04",
+    "uncertain_candidates": 8
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 172,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 172,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 172,
+    "hard_candidates": 172,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.39000000001396984,
+    "profile_id": "tenant-04-05",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 172,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 172,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 172,
+    "hard_candidates": 172,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.1410000000614673,
+    "profile_id": "tenant-04-06",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 172,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 172,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 172,
+    "hard_candidates": 172,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.10899999993853271,
+    "profile_id": "tenant-04-07",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 172,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 172,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 172,
+    "hard_candidates": 172,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.10999999998603016,
+    "profile_id": "tenant-04-08",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 207,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 207,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 207,
+    "hard_candidates": 207,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.14000000001396984,
+    "profile_id": "tenant-04-09",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 207,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 207,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 207,
+    "hard_candidates": 207,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.125,
+    "profile_id": "tenant-04-10",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 0,
+    "hard_candidates": 207,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.03200000000651926,
+    "profile_id": "tenant-04-11",
+    "uncertain_candidates": 207
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 207,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 207,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 207,
+    "hard_candidates": 207,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.125,
+    "profile_id": "tenant-04-12",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 424,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 424,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 424,
+    "hard_candidates": 430,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.18700000003445894,
+    "profile_id": "tenant-04-13",
+    "uncertain_candidates": 6
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 424,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 424,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 424,
+    "hard_candidates": 430,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.18799999996554106,
+    "profile_id": "tenant-04-14",
+    "uncertain_candidates": 6
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 0,
+    "hard_candidates": 430,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.030999999959021807,
+    "profile_id": "tenant-04-15",
+    "uncertain_candidates": 430
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 424,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 424,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 424,
+    "hard_candidates": 430,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.1720000000204891,
+    "profile_id": "tenant-04-16",
+    "uncertain_candidates": 6
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 582,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 582,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 582,
+    "hard_candidates": 586,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.43700000003445894,
+    "profile_id": "tenant-04-17",
+    "uncertain_candidates": 4
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 583,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 583,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 583,
+    "hard_candidates": 586,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.18799999996554106,
+    "profile_id": "tenant-04-18",
+    "uncertain_candidates": 3
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 583,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 583,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 583,
+    "hard_candidates": 586,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.18700000003445894,
+    "profile_id": "tenant-04-19",
+    "uncertain_candidates": 3
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 583,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 583,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "hospital_access",
+    "feasible_candidates": 583,
+    "hard_candidates": 586,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.2029999999795109,
+    "profile_id": "tenant-04-20",
+    "uncertain_candidates": 3
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 842,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 842,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 842,
+    "hard_candidates": 1512,
+    "infeasible_candidates": 660,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.48499999998603016,
+    "profile_id": "tenant-08-01",
+    "uncertain_candidates": 10
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 222,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 222,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 222,
+    "hard_candidates": 1512,
+    "infeasible_candidates": 1278,
+    "known_violation_among_uncertain": 2,
+    "partition": "development",
+    "processing_seconds": 0.125,
+    "profile_id": "tenant-08-02",
+    "uncertain_candidates": 12
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 1249,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 1249,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 1249,
+    "hard_candidates": 1512,
+    "infeasible_candidates": 253,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.46799999999348074,
+    "profile_id": "tenant-08-03",
+    "uncertain_candidates": 10
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 1166,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 1166,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 1166,
+    "hard_candidates": 1512,
+    "infeasible_candidates": 336,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.5790000000270084,
+    "profile_id": "tenant-08-04",
+    "uncertain_candidates": 10
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 221,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 221,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 221,
+    "hard_candidates": 241,
+    "infeasible_candidates": 20,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.09299999999348074,
+    "profile_id": "tenant-08-05",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 229,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 229,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 229,
+    "hard_candidates": 241,
+    "infeasible_candidates": 12,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0779999999795109,
+    "profile_id": "tenant-08-06",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 241,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 241,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 241,
+    "hard_candidates": 241,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.0940000000409782,
+    "profile_id": "tenant-08-07",
+    "uncertain_candidates": 0
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 0,
+    "hard_candidates": 241,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 1,
+    "partition": "development",
+    "processing_seconds": 0.030999999959021807,
+    "profile_id": "tenant-08-08",
+    "uncertain_candidates": 241
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 277,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 277,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 277,
+    "hard_candidates": 279,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.125,
+    "profile_id": "tenant-08-09",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 277,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 277,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 277,
+    "hard_candidates": 279,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.15700000000651926,
+    "profile_id": "tenant-08-10",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 277,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 277,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 277,
+    "hard_candidates": 279,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.125,
+    "profile_id": "tenant-08-11",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 277,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 277,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 277,
+    "hard_candidates": 279,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.125,
+    "profile_id": "tenant-08-12",
+    "uncertain_candidates": 2
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 548,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 548,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 548,
+    "hard_candidates": 553,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.4220000000204891,
+    "profile_id": "tenant-08-13",
+    "uncertain_candidates": 5
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 545,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 545,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 545,
+    "hard_candidates": 553,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.21799999999348074,
+    "profile_id": "tenant-08-14",
+    "uncertain_candidates": 8
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 548,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 548,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 548,
+    "hard_candidates": 553,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.18799999996554106,
+    "profile_id": "tenant-08-15",
+    "uncertain_candidates": 5
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 548,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 548,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 548,
+    "hard_candidates": 553,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.18700000003445894,
+    "profile_id": "tenant-08-16",
+    "uncertain_candidates": 5
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 738,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 738,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 738,
+    "hard_candidates": 741,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.4529999999795109,
+    "profile_id": "tenant-08-17",
+    "uncertain_candidates": 3
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 738,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 738,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 738,
+    "hard_candidates": 741,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.2190000000409782,
+    "profile_id": "tenant-08-18",
+    "uncertain_candidates": 3
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 738,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 738,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 738,
+    "hard_candidates": 741,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.26500000001396984,
+    "profile_id": "tenant-08-19",
+    "uncertain_candidates": 3
+  },
+  {
+    "comparison": {
+      "common_candidate_count": 0,
+      "common_locations_changed": 0,
+      "gained_feasible_ids": [],
+      "interpretation": "Algorithm-input/output sensitivity only; no relevance or superiority finding",
+      "location_score_absolute_changes": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null
+      },
+      "lost_feasible_ids": [],
+      "methods": {
+        "ORS_AREA_FIRST_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_EQUAL_DESTINATIONS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_FILTER_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_HYBRID_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_KNN_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_NO_FAIRNESS_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_RANDOM_TRIAL0_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        },
+        "ORS_WSM_ONLY_v1": {
+          "gained_ids": [],
+          "lost_ids": [],
+          "top10_jaccard_descriptive_only": 1.0,
+          "top10_same_members": true,
+          "top10_same_order": true
+        }
+      }
+    },
+    "family": "strict_commute",
+    "feasible_candidates": 0,
+    "hard_candidates": 741,
+    "infeasible_candidates": 0,
+    "known_violation_among_uncertain": 0,
+    "partition": "development",
+    "processing_seconds": 0.03200000000651926,
+    "profile_id": "tenant-08-20",
+    "uncertain_candidates": 741
+  }
+]

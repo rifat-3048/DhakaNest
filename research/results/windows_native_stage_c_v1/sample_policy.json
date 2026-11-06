@@ -1,0 +1,9 @@
+{
+  "coordinate_precision": "original JSON numeric values, no coordinate regeneration",
+  "destinations_per_origin": 12,
+  "method": "Sort origins by latitude/id; split into five equal-count latitude bands; within each band sort longitude/id and split west/east halves. Select the minimum SHA256(seed + newline + origin_id) in each of ten strata. Use all twelve frozen destinations for each selected origin.",
+  "origins": 10,
+  "seed": "DhakaNest-stage-c-spatial-120-v1",
+  "selection_uses_routing_outcomes": false,
+  "version": 1
+}

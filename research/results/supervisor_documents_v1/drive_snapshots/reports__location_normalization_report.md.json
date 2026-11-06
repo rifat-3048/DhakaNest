@@ -1,0 +1,8 @@
+{
+  "source_url": "https://drive.google.com/file/d/1PlsJELltZPjaieU_Zg56ezWHiJxN7TEX/view?usp=drivesdk",
+  "title": "location_normalization_report.md",
+  "mime_type": "text/markdown",
+  "modified_time": "2026-07-30T18:58:51.144Z",
+  "content": "# DhakaNest Location Normalization Report\n\n## Purpose\n\nThe original location strings were converted into broad-area, micro-area,\nand optional sub-area components.\n\n## Results\n\n- Unique raw locations: 730\n- Normalized broad areas: 68\n- Normalized micro-areas: 353\n- Model micro-area categories: 198\n- Support threshold: 30\n- Unresolved/conflicting reference rows before manual review:\n  1\n\n## Example\n\nRaw location:\n\n`Block C, Section 10, Mirpur, Dhaka`\n\nNormalized values:\n\n- broad area: `Mirpur`\n- micro-area: `Section 10`\n- sub-area detail: `Block C`\n\n## Fallback Preparation\n\nA micro-area with fewer than 30 valid records is\nmapped to `OTHER_<BROAD_AREA>` for the primary model. The original\nmicro-area remains stored for reporting and future normalization.\n",
+  "payload_base64": null
+}

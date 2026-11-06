@@ -1,0 +1,19 @@
+{
+  "protocol_version": "1.2.0-phase4-noroute",
+  "status": "DRAFT - SUPERVISOR / ETHICS APPROVAL PENDING",
+  "source_dataset": "datasets/benchmark_v1_1",
+  "source_pairs": 4800,
+  "profiles": 200,
+  "properties": 2500,
+  "data_types": {"profiles": "synthetic_scenario", "properties": "academic_synthetic"},
+  "partition": {"development_profiles": 60, "development_families": 3, "held_out_profiles": 140, "held_out_families": 7, "preserve_original_splits": true},
+  "base_eligibility": "Approved and available, complete finite canonical dwelling fields and stored assessment; no coordinate-validity gate in this separately defined non-route experiment.",
+  "hard_rules": ["minimum/maximum rent with original 0/5/10 percent flexibility", "property type", "minimum bedrooms/bathrooms", "explicit floor-size bounds", "furnishing", "move-in availability", "must-have amenities"],
+  "household_size": "Descriptive only; never an invented occupancy restriction.",
+  "missing_values": "Stop on malformed scoring data; no silent imputations, method-specific eligibility or model calls.",
+  "candidate_design": {"end_to_end": "Same frozen non-route eligible inventory for each method; KNN restricts only KNN/hybrid methods.", "controlled": "Exactly the same eligible judged pool for all methods; separate same-KNN-shortlist ordering contrast.", "scaling": "Production KNN features scale on the declared input pool including the tenant target. Save pool fingerprint; do not mix controlled and inventory experiments."},
+  "pool": {"starting_pairs": "Preserve original pair/profile/listing IDs; nominations use the same pair hash rule", "final_frozen": false, "nominations": "Union top ten from all six methods; random nominates only prespecified trial zero. Never annotate a 1000-trial random union.", "held_out_nominations": "Not generated in Phase 4A; require method/nomination approval before final pool freeze.", "coverage": "Draft pilot nominations can be completely covered; original 4800 are not asserted to cover full-inventory top results.", "sampling_labels": "Boundary-negative and eligibility tags stay internal, never relevance truth."},
+  "pilot": {"profiles": 6, "families": 3, "per_family": 2, "seed": "DhakaNest-NR-pilot-42-v1", "selection": "Within each original development family choose two lowest SHA256(seed + newline + profile_id), before ranking or labels.", "starting_pairs": 144, "starting_assessments": 432, "pool_can_expand": true, "selection_frozen": true, "annotation_pool_final_frozen": false},
+  "resources": {"inventory_cap": 3000, "batch": "one profile", "process_working_budget_mib": 512, "available_memory_floor_mib": 256, "policy": "Monitor Windows physical availability and process memory; fail closed between bounded allocations. Polling is not a hard cap; no large jobs are authorized."},
+  "frozen_history": "All original datasets, registered protocols and unfinished routing measurements remain unchanged. This draft does not replace OSRM."
+}

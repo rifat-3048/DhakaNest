@@ -1,0 +1,201 @@
+{
+  "formulas": [
+    {
+      "id": "eligibility",
+      "implementation": "backend/app/services/recommendation_service.py:filter_recommendation_candidates; research/nohuman_stage21/adapter.py",
+      "implementation_sha256": {
+        "backend/app/services/recommendation_service.py": "ede6f566808a7e04ead6622d220bc388bc950cebf68504af4c9f81327c87062d",
+        "research/nohuman_stage21/adapter.py": "6ac13c765bf1bf8e4d4068595d4fdd3455e30993468ad5b90dad7f53adf598dd"
+      },
+      "latex_lines": [
+        "r_{\\min}\\leq r_i\\leq B(1+f/100),\\qquad b_i\\geq b_{\\min},\\quad c_i\\geq c_{\\min}"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>r</ns0:mi><ns0:mi>min</ns0:mi></ns0:msub><ns0:mo>\u2264</ns0:mo><ns0:msub><ns0:mi>r</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>\u2264</ns0:mo><ns0:mi>B</ns0:mi><ns0:mrow><ns0:mo>(</ns0:mo><ns0:mn>1</ns0:mn><ns0:mo>+</ns0:mo><ns0:mfrac><ns0:mi>f</ns0:mi><ns0:mn>100</ns0:mn></ns0:mfrac><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>,</ns0:mo><ns0:msub><ns0:mi>b</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>\u2265</ns0:mo><ns0:msub><ns0:mi>b</ns0:mi><ns0:mi>min</ns0:mi></ns0:msub><ns0:mo>,</ns0:mo><ns0:msub><ns0:mi>c</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>\u2265</ns0:mo><ns0:msub><ns0:mi>c</ns0:mi><ns0:mi>min</ns0:mi></ns0:msub></ns0:mrow>"
+      ],
+      "meaning": "Advertised monthly rents and B are BDT; f is percent. Omit an absent lower bound. Additional canonical, date, amenity and optional area constraints remain mandatory as described in the text.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>r</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>min</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2264</m:t></m:r><m:sSub><m:e><m:r><m:t>r</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2264B</m:t></m:r><m:r><m:t>(1+</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:r><m:t>f</m:t></m:r></m:num><m:den><m:r><m:t>100</m:t></m:r></m:den></m:f><m:r><m:t>)</m:t></m:r><m:r><m:t>,</m:t></m:r><m:sSub><m:e><m:r><m:t>b</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2265</m:t></m:r><m:sSub><m:e><m:r><m:t>b</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>min</m:t></m:r></m:sub></m:sSub><m:r><m:t>,</m:t></m:r><m:sSub><m:e><m:r><m:t>c</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2265</m:t></m:r><m:sSub><m:e><m:r><m:t>c</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>min</m:t></m:r></m:sub></m:sSub></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "commute",
+      "implementation": "research/ors_integration/adapter.py:feasibility; backend/app/services/recommendation_service.py:apply_commute_routes",
+      "implementation_sha256": {
+        "backend/app/services/recommendation_service.py": "ede6f566808a7e04ead6622d220bc388bc950cebf68504af4c9f81327c87062d",
+        "research/ors_integration/adapter.py": "1a01d2d33cde83277d5ba8bc3a22596d3c123fb31a8eae7bc09c9594a545dc7e"
+      },
+      "latex_lines": [
+        "\\operatorname{Feasible}(i,q)\\ \\Longleftrightarrow\\ t_{id}\\leq 60M_d\\quad\\forall d\\in D_q\\ \\mathrm{with\\ a\\ limit}"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:mrow><ns0:mi>Feasible</ns0:mi><ns0:mo>(</ns0:mo><ns0:mi>i</ns0:mi><ns0:mo>,</ns0:mo><ns0:mi>q</ns0:mi><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>\u21d4</ns0:mo><ns0:msub><ns0:mi>t</ns0:mi><ns0:mi>id</ns0:mi></ns0:msub><ns0:mo>\u2264</ns0:mo><ns0:mn>60</ns0:mn><ns0:msub><ns0:mi>M</ns0:mi><ns0:mi>d</ns0:mi></ns0:msub><ns0:mo>\u2200</ns0:mo><ns0:mi>d</ns0:mi><ns0:mo>\u2208</ns0:mo><ns0:msub><ns0:mi>D</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub><ns0:mtext> with a limit</ns0:mtext></ns0:mrow>"
+      ],
+      "meaning": "Quality-resolved candidates only. t is provider seconds and M is the supplied minute limit; absent limits impose no cutoff. Review-required quality remains unknown before this predicate.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>Feasible</m:t></m:r><m:r><m:t>(i,q)</m:t></m:r><m:r><m:t>\u21d4</m:t></m:r><m:sSub><m:e><m:r><m:t>t</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>id</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u226460</m:t></m:r><m:sSub><m:e><m:r><m:t>M</m:t></m:r></m:e><m:sub><m:r><m:t>d</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2200d\u2208</m:t></m:r><m:sSub><m:e><m:r><m:t>D</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub><m:r><m:rPr><m:nor/></m:rPr><m:t>with a limit</m:t></m:r></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "accessibility",
+      "implementation": "research/ors_integration/adapter.py:check_access; backend/app/services/recommendation_service.py:score_destination_access",
+      "implementation_sha256": {
+        "backend/app/services/recommendation_service.py": "ede6f566808a7e04ead6622d220bc388bc950cebf68504af4c9f81327c87062d",
+        "research/ors_integration/adapter.py": "1a01d2d33cde83277d5ba8bc3a22596d3c123fb31a8eae7bc09c9594a545dc7e"
+      },
+      "latex_lines": [
+        "\\ell_{id}=1-\\frac{t_{id}-t_d^-}{t_d^+-t_d^-}\\quad(t_d^+>t_d^-)",
+        "L_i=\\frac{\\sum_{d\\in D_q}v_d\\ell_{id}}{\\sum_{d\\in D_q}v_d}"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>\u2113</ns0:mi><ns0:mi>id</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mn>1</ns0:mn><ns0:mo>-</ns0:mo><ns0:mfrac><ns0:mrow><ns0:msub><ns0:mi>t</ns0:mi><ns0:mi>id</ns0:mi></ns0:msub><ns0:mo>-</ns0:mo><ns0:msubsup><ns0:mi>t</ns0:mi><ns0:mi>d</ns0:mi><ns0:mo>-</ns0:mo></ns0:msubsup></ns0:mrow><ns0:mrow><ns0:msubsup><ns0:mi>t</ns0:mi><ns0:mi>d</ns0:mi><ns0:mo>+</ns0:mo></ns0:msubsup><ns0:mo>-</ns0:mo><ns0:msubsup><ns0:mi>t</ns0:mi><ns0:mi>d</ns0:mi><ns0:mo>-</ns0:mo></ns0:msubsup></ns0:mrow></ns0:mfrac></ns0:mrow>",
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>L</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mfrac><ns0:mrow><ns0:munder><ns0:mo>\u2211</ns0:mo><ns0:mrow><ns0:mi>d</ns0:mi><ns0:mo>\u2208</ns0:mo><ns0:msub><ns0:mi>D</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub></ns0:mrow></ns0:munder><ns0:mrow><ns0:msub><ns0:mi>v</ns0:mi><ns0:mi>d</ns0:mi></ns0:msub><ns0:msub><ns0:mi>\u2113</ns0:mi><ns0:mi>id</ns0:mi></ns0:msub></ns0:mrow></ns0:mrow><ns0:mrow><ns0:munder><ns0:mo>\u2211</ns0:mo><ns0:mrow><ns0:mi>d</ns0:mi><ns0:mo>\u2208</ns0:mo><ns0:msub><ns0:mi>D</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub></ns0:mrow></ns0:munder><ns0:msub><ns0:mi>v</ns0:mi><ns0:mi>d</ns0:mi></ns0:msub></ns0:mrow></ns0:mfrac></ns0:mrow>"
+      ],
+      "meaning": "t_d^- and t_d^+ are destination-specific min/max seconds over resolved commute survivors before KNN; ell=1 when the range is constant. v is elicited destination importance; L is unitless.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>\u2113</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>id</m:t></m:r></m:sub></m:sSub><m:r><m:t>=1-</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:sSub><m:e><m:r><m:t>t</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>id</m:t></m:r></m:sub></m:sSub><m:r><m:t>-</m:t></m:r><m:sSubSup><m:e><m:r><m:t>t</m:t></m:r></m:e><m:sub><m:r><m:t>d</m:t></m:r></m:sub><m:sup><m:r><m:t>-</m:t></m:r></m:sup></m:sSubSup></m:num><m:den><m:sSubSup><m:e><m:r><m:t>t</m:t></m:r></m:e><m:sub><m:r><m:t>d</m:t></m:r></m:sub><m:sup><m:r><m:t>+</m:t></m:r></m:sup></m:sSubSup><m:r><m:t>-</m:t></m:r><m:sSubSup><m:e><m:r><m:t>t</m:t></m:r></m:e><m:sub><m:r><m:t>d</m:t></m:r></m:sub><m:sup><m:r><m:t>-</m:t></m:r></m:sup></m:sSubSup></m:den></m:f></m:e><m:e><m:sSub><m:e><m:r><m:t>L</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:nary><m:naryPr><m:chr m:val=\"\u2211\"/><m:limLoc m:val=\"undOvr\"/><m:grow m:val=\"1\"/><m:subHide m:val=\"off\"/><m:supHide m:val=\"on\"/></m:naryPr><m:sub><m:r><m:t>d\u2208</m:t></m:r><m:sSub><m:e><m:r><m:t>D</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub></m:sub><m:sup/><m:e><m:sSub><m:e><m:r><m:t>v</m:t></m:r></m:e><m:sub><m:r><m:t>d</m:t></m:r></m:sub></m:sSub><m:sSub><m:e><m:r><m:t>\u2113</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>id</m:t></m:r></m:sub></m:sSub></m:e></m:nary></m:num><m:den><m:nary><m:naryPr><m:chr m:val=\"\u2211\"/><m:limLoc m:val=\"undOvr\"/><m:grow m:val=\"1\"/><m:subHide m:val=\"off\"/><m:supHide m:val=\"on\"/></m:naryPr><m:sub><m:r><m:t>d\u2208</m:t></m:r><m:sSub><m:e><m:r><m:t>D</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub></m:sub><m:sup/><m:e/></m:nary><m:sSub><m:e><m:r><m:t>v</m:t></m:r></m:e><m:sub><m:r><m:t>d</m:t></m:r></m:sub></m:sSub></m:den></m:f></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "features",
+      "implementation": "backend/app/services/property_knn_service.py:build_property_feature_space",
+      "implementation_sha256": {
+        "backend/app/services/property_knn_service.py": "32d65fcf10605534472805abb72136ac4f0d8426e06e134e7da5193d5bf46c8e"
+      },
+      "latex_lines": [
+        "\\mathbf{x}_i=\\left[\\nu(\\mathbf{x}^{\\mathrm{type}}_i),\\nu(\\mathbf{x}^{\\mathrm{furn}}_i),\\nu(\\mathbf{x}^{\\mathrm{struct}}_i),\\nu(\\mathbf{x}^{\\mathrm{amen}}_i)\\right]"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mo>[</ns0:mo><ns0:mrow><ns0:mi>nu</ns0:mi><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>i,type</ns0:mi></ns0:msub><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>,</ns0:mo><ns0:mrow><ns0:mi>nu</ns0:mi><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>i,furn</ns0:mi></ns0:msub><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>,</ns0:mo><ns0:mrow><ns0:mi>nu</ns0:mi><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>i,struct</ns0:mi></ns0:msub><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>,</ns0:mo><ns0:mrow><ns0:mi>nu</ns0:mi><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>i,amen</ns0:mi></ns0:msub><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>]</ns0:mo></ns0:mrow>"
+      ],
+      "meaning": "nu(z)=z/||z||_2 for nonzero z, and zero otherwise. The concatenated blocks have4+3+3+10=20 dimensions; structural min-max scaling includes the query target.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=[</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>nu</m:t></m:r><m:r><m:t>(</m:t></m:r><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>i,type</m:t></m:r></m:sub></m:sSub><m:r><m:t>)</m:t></m:r><m:r><m:t>,</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>nu</m:t></m:r><m:r><m:t>(</m:t></m:r><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>i,furn</m:t></m:r></m:sub></m:sSub><m:r><m:t>)</m:t></m:r><m:r><m:t>,</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>nu</m:t></m:r><m:r><m:t>(</m:t></m:r><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>i,struct</m:t></m:r></m:sub></m:sSub><m:r><m:t>)</m:t></m:r><m:r><m:t>,</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>nu</m:t></m:r><m:r><m:t>(</m:t></m:r><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>i,amen</m:t></m:r></m:sub></m:sSub><m:r><m:t>)</m:t></m:r><m:r><m:t>]</m:t></m:r></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "cosine_knn",
+      "implementation": "backend/app/services/property_knn_service.py:select_property_neighbors; research/ors_integration/comparator_revision.py",
+      "implementation_sha256": {
+        "backend/app/services/property_knn_service.py": "32d65fcf10605534472805abb72136ac4f0d8426e06e134e7da5193d5bf46c8e",
+        "research/ors_integration/comparator_revision.py": "4eb327aea1f5e41b85fa23e764be6b2524c961f9c5198d31e2d5aa194a4a3dfa"
+      },
+      "latex_lines": [
+        "s_{iq}=\\frac{\\mathbf{x}_i^\\mathsf{T}\\mathbf{x}_q}{\\|\\mathbf{x}_i\\|_2\\|\\mathbf{x}_q\\|_2}",
+        "C_q=\\operatorname{TopK}_{i\\in I_q}(s_{iq}),\\qquad K=\\min(10,|I_q|)"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>s</ns0:mi><ns0:mi>iq</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mfrac><ns0:mrow><ns0:msup><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mi>T</ns0:mi></ns0:msup><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub></ns0:mrow><ns0:mrow><ns0:msub><ns0:mrow><ns0:mo>\u2016</ns0:mo><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>\u2016</ns0:mo></ns0:mrow><ns0:mn>2</ns0:mn></ns0:msub><ns0:msub><ns0:mrow><ns0:mo>\u2016</ns0:mo><ns0:msub><ns0:mi>x</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub><ns0:mo>\u2016</ns0:mo></ns0:mrow><ns0:mn>2</ns0:mn></ns0:msub></ns0:mrow></ns0:mfrac></ns0:mrow>",
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>C</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:msub><ns0:mi>TopK</ns0:mi><ns0:mrow><ns0:mi>i</ns0:mi><ns0:mo>\u2208</ns0:mo><ns0:msub><ns0:mi>I</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub></ns0:mrow></ns0:msub><ns0:mrow><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>s</ns0:mi><ns0:mi>iq</ns0:mi></ns0:msub><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>,</ns0:mo><ns0:mi>K</ns0:mi><ns0:mo>=</ns0:mo><ns0:mrow><ns0:mi>min</ns0:mi><ns0:mo>(</ns0:mo><ns0:mn>10</ns0:mn><ns0:mo>,</ns0:mo><ns0:mrow><ns0:mo>|</ns0:mo><ns0:msub><ns0:mi>I</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub><ns0:mo>|</ns0:mo></ns0:mrow><ns0:mo>)</ns0:mo></ns0:mrow></ns0:mrow>"
+      ],
+      "meaning": "I_q is the resolved commute-feasible candidate set; C_q is the shortlist. Cosine uses full concatenated-vector Euclidean norms. Preserve the distinct production and comparator tie rules described in the text.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>s</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>iq</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:sSup><m:e><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub></m:e><m:sup><m:r><m:t>T</m:t></m:r></m:sup></m:sSup><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub></m:num><m:den><m:sSub><m:e><m:r><m:t>\u2016</m:t></m:r><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2016</m:t></m:r></m:e><m:sub><m:r><m:t>2</m:t></m:r></m:sub></m:sSub><m:sSub><m:e><m:r><m:t>\u2016</m:t></m:r><m:sSub><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2016</m:t></m:r></m:e><m:sub><m:r><m:t>2</m:t></m:r></m:sub></m:sSub></m:den></m:f></m:e><m:e><m:sSub><m:e><m:r><m:t>C</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:sSub><m:e><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>TopK</m:t></m:r></m:e><m:sub><m:r><m:t>i\u2208</m:t></m:r><m:sSub><m:e><m:r><m:t>I</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub></m:sub></m:sSub><m:r><m:t>(</m:t></m:r><m:sSub><m:e><m:r><m:t>s</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>iq</m:t></m:r></m:sub></m:sSub><m:r><m:t>)</m:t></m:r><m:r><m:t>,K=</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>min</m:t></m:r><m:r><m:t>(10,</m:t></m:r><m:r><m:t>|</m:t></m:r><m:sSub><m:e><m:r><m:t>I</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub><m:r><m:t>|</m:t></m:r><m:r><m:t>)</m:t></m:r></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "wsm",
+      "implementation": "backend/app/services/wsm_service.py:normalize_priority_weights,calculate_weighted_suitability",
+      "implementation_sha256": {
+        "backend/app/services/wsm_service.py": "3ec00ffe40b2306763fab63b5aab47a87573dbf70426ff9a944d2397e2599df4"
+      },
+      "latex_lines": [
+        "w_j=\\frac{p_j}{\\sum_{k\\in\\mathcal{C}}p_k},\\qquad p_j\\in\\{1,2,3,4,5\\}",
+        "S_i=w_LL_i+w_BB_i+w_PP_i+w_AA_i+w_FF_i"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>w</ns0:mi><ns0:mi>j</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mfrac><ns0:msub><ns0:mi>p</ns0:mi><ns0:mi>j</ns0:mi></ns0:msub><ns0:mrow><ns0:munder><ns0:mo>\u2211</ns0:mo><ns0:mrow><ns0:mi>k</ns0:mi><ns0:mo>\u2208</ns0:mo><ns0:mi>C</ns0:mi></ns0:mrow></ns0:munder><ns0:msub><ns0:mi>p</ns0:mi><ns0:mi>k</ns0:mi></ns0:msub></ns0:mrow></ns0:mfrac><ns0:mo>,</ns0:mo><ns0:msub><ns0:mi>p</ns0:mi><ns0:mi>j</ns0:mi></ns0:msub><ns0:mo>\u2208</ns0:mo><ns0:mo>{</ns0:mo><ns0:mn>1</ns0:mn><ns0:mo>,</ns0:mo><ns0:mn>2</ns0:mn><ns0:mo>,</ns0:mo><ns0:mn>3</ns0:mn><ns0:mo>,</ns0:mo><ns0:mn>4</ns0:mn><ns0:mo>,</ns0:mo><ns0:mn>5</ns0:mn><ns0:mo>}</ns0:mo></ns0:mrow>",
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>S</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:msub><ns0:mi>w</ns0:mi><ns0:mi>L</ns0:mi></ns0:msub><ns0:msub><ns0:mi>L</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>+</ns0:mo><ns0:msub><ns0:mi>w</ns0:mi><ns0:mi>B</ns0:mi></ns0:msub><ns0:msub><ns0:mi>B</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>+</ns0:mo><ns0:msub><ns0:mi>w</ns0:mi><ns0:mi>P</ns0:mi></ns0:msub><ns0:msub><ns0:mi>P</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>+</ns0:mo><ns0:msub><ns0:mi>w</ns0:mi><ns0:mi>A</ns0:mi></ns0:msub><ns0:msub><ns0:mi>A</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>+</ns0:mo><ns0:msub><ns0:mi>w</ns0:mi><ns0:mi>F</ns0:mi></ns0:msub><ns0:msub><ns0:mi>F</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub></ns0:mrow>"
+      ],
+      "meaning": "C={Location,Budget,Space,Amenities,RentFairness}; Space is denoted P to distinguish it from final score S. Scores and weights are unitless; weights sum to1. No sixth criterion is introduced.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>w</m:t></m:r></m:e><m:sub><m:r><m:t>j</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:sSub><m:e><m:r><m:t>p</m:t></m:r></m:e><m:sub><m:r><m:t>j</m:t></m:r></m:sub></m:sSub></m:num><m:den><m:nary><m:naryPr><m:chr m:val=\"\u2211\"/><m:limLoc m:val=\"undOvr\"/><m:grow m:val=\"1\"/><m:subHide m:val=\"off\"/><m:supHide m:val=\"on\"/></m:naryPr><m:sub><m:r><m:t>k\u2208C</m:t></m:r></m:sub><m:sup/><m:e/></m:nary><m:sSub><m:e><m:r><m:t>p</m:t></m:r></m:e><m:sub><m:r><m:t>k</m:t></m:r></m:sub></m:sSub></m:den></m:f><m:r><m:t>,</m:t></m:r><m:sSub><m:e><m:r><m:t>p</m:t></m:r></m:e><m:sub><m:r><m:t>j</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2208{1,2,3,4,5}</m:t></m:r></m:e><m:e><m:sSub><m:e><m:r><m:t>S</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:sSub><m:e><m:r><m:t>w</m:t></m:r></m:e><m:sub><m:r><m:t>L</m:t></m:r></m:sub></m:sSub><m:sSub><m:e><m:r><m:t>L</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>+</m:t></m:r><m:sSub><m:e><m:r><m:t>w</m:t></m:r></m:e><m:sub><m:r><m:t>B</m:t></m:r></m:sub></m:sSub><m:sSub><m:e><m:r><m:t>B</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>+</m:t></m:r><m:sSub><m:e><m:r><m:t>w</m:t></m:r></m:e><m:sub><m:r><m:t>P</m:t></m:r></m:sub></m:sSub><m:sSub><m:e><m:r><m:t>P</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>+</m:t></m:r><m:sSub><m:e><m:r><m:t>w</m:t></m:r></m:e><m:sub><m:r><m:t>A</m:t></m:r></m:sub></m:sSub><m:sSub><m:e><m:r><m:t>A</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>+</m:t></m:r><m:sSub><m:e><m:r><m:t>w</m:t></m:r></m:e><m:sub><m:r><m:t>F</m:t></m:r></m:sub></m:sSub><m:sSub><m:e><m:r><m:t>F</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "budget",
+      "implementation": "backend/app/services/wsm_service.py:calculate_budget_score",
+      "implementation_sha256": {
+        "backend/app/services/wsm_service.py": "3ec00ffe40b2306763fab63b5aab47a87573dbf70426ff9a944d2397e2599df4"
+      },
+      "latex_lines": [
+        "B_i=\\operatorname{clip}\\left(1-\\frac{r_i}{B},0,1\\right)"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>B</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mrow><ns0:mi>clip</ns0:mi><ns0:mo>(</ns0:mo><ns0:mrow><ns0:mn>1</ns0:mn><ns0:mo>-</ns0:mo><ns0:mfrac><ns0:msub><ns0:mi>r</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mi>B</ns0:mi></ns0:mfrac></ns0:mrow><ns0:mo>,</ns0:mo><ns0:mn>0</ns0:mn><ns0:mo>,</ns0:mo><ns0:mn>1</ns0:mn><ns0:mo>)</ns0:mo></ns0:mrow></ns0:mrow>"
+      ],
+      "meaning": "clip(x,0,1)=min(1,max(0,x)); B>0 is maximum advertised-rent budget. Rent only: transport cost is excluded. Eligibility and affordability headroom are distinct.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>B</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>clip</m:t></m:r><m:r><m:t>(</m:t></m:r><m:r><m:t>1-</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:sSub><m:e><m:r><m:t>r</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub></m:num><m:den><m:r><m:t>B</m:t></m:r></m:den></m:f><m:r><m:t>,0,1)</m:t></m:r></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "space",
+      "implementation": "backend/app/services/wsm_service.py:_minimum_component,calculate_space_score",
+      "implementation_sha256": {
+        "backend/app/services/wsm_service.py": "3ec00ffe40b2306763fab63b5aab47a87573dbf70426ff9a944d2397e2599df4"
+      },
+      "latex_lines": [
+        "P_i=\\frac{h(b_i,b_{\\min})+h(c_i,c_{\\min})+g_i}{3}",
+        "h(x,m)=\\frac{1}{1+\\max(0,x-m)}"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>P</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mfrac><ns0:mrow><ns0:mrow><ns0:mi>h</ns0:mi><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>b</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>,</ns0:mo><ns0:msub><ns0:mi>b</ns0:mi><ns0:mi>min</ns0:mi></ns0:msub><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>+</ns0:mo><ns0:mrow><ns0:mi>h</ns0:mi><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>c</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>,</ns0:mo><ns0:msub><ns0:mi>c</ns0:mi><ns0:mi>min</ns0:mi></ns0:msub><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>+</ns0:mo><ns0:msub><ns0:mi>g</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub></ns0:mrow><ns0:mn>3</ns0:mn></ns0:mfrac></ns0:mrow>",
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:mrow><ns0:mi>h</ns0:mi><ns0:mo>(</ns0:mo><ns0:mi>x</ns0:mi><ns0:mo>,</ns0:mo><ns0:mi>m</ns0:mi><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>=</ns0:mo><ns0:mfrac><ns0:mn>1</ns0:mn><ns0:mrow><ns0:mn>1</ns0:mn><ns0:mo>+</ns0:mo><ns0:mrow><ns0:mi>max</ns0:mi><ns0:mo>(</ns0:mo><ns0:mn>0</ns0:mn><ns0:mo>,</ns0:mo><ns0:mrow><ns0:mi>x</ns0:mi><ns0:mo>-</ns0:mo><ns0:mi>m</ns0:mi></ns0:mrow><ns0:mo>)</ns0:mo></ns0:mrow></ns0:mrow></ns0:mfrac></ns0:mrow>"
+      ],
+      "meaning": "b and c are bedroom and bathroom counts; g is the unitless area-fit component. Hard room minima are enforced earlier; extra rooms are not monotonically rewarded by this preference model.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>P</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:r><m:t>h(</m:t></m:r><m:sSub><m:e><m:r><m:t>b</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>,</m:t></m:r><m:sSub><m:e><m:r><m:t>b</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>min</m:t></m:r></m:sub></m:sSub><m:r><m:t>)</m:t></m:r><m:r><m:t>+</m:t></m:r><m:r><m:t>h(</m:t></m:r><m:sSub><m:e><m:r><m:t>c</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>,</m:t></m:r><m:sSub><m:e><m:r><m:t>c</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>min</m:t></m:r></m:sub></m:sSub><m:r><m:t>)</m:t></m:r><m:r><m:t>+</m:t></m:r><m:sSub><m:e><m:r><m:t>g</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub></m:num><m:den><m:r><m:t>3</m:t></m:r></m:den></m:f></m:e><m:e><m:r><m:t>h(x,m)</m:t></m:r><m:r><m:t>=</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:r><m:t>1</m:t></m:r></m:num><m:den><m:r><m:t>1+</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>max</m:t></m:r><m:r><m:t>(0,</m:t></m:r><m:r><m:t>x-m</m:t></m:r><m:r><m:t>)</m:t></m:r></m:den></m:f></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "area",
+      "implementation": "backend/app/services/wsm_service.py:calculate_area_score; PREFERRED_AREA_TOLERANCE=0.40",
+      "implementation_sha256": {
+        "backend/app/services/wsm_service.py": "3ec00ffe40b2306763fab63b5aab47a87573dbf70426ff9a944d2397e2599df4"
+      },
+      "latex_lines": [
+        "g_i=\\operatorname{clip}\\left(1-\\frac{|a_i-a^*|}{0.4a^*},0,1\\right),\\qquad a^*>0"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>g</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mrow><ns0:mi>clip</ns0:mi><ns0:mo>(</ns0:mo><ns0:mrow><ns0:mn>1</ns0:mn><ns0:mo>-</ns0:mo><ns0:mfrac><ns0:mrow><ns0:mo>|</ns0:mo><ns0:mrow><ns0:msub><ns0:mi>a</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>-</ns0:mo><ns0:msup><ns0:mi>a</ns0:mi><ns0:mo>*</ns0:mo></ns0:msup></ns0:mrow><ns0:mo>|</ns0:mo></ns0:mrow><ns0:mrow><ns0:mn>0.4</ns0:mn><ns0:msup><ns0:mi>a</ns0:mi><ns0:mo>*</ns0:mo></ns0:msup></ns0:mrow></ns0:mfrac></ns0:mrow><ns0:mo>,</ns0:mo><ns0:mn>0</ns0:mn><ns0:mo>,</ns0:mo><ns0:mn>1</ns0:mn><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>,</ns0:mo><ns0:msup><ns0:mi>a</ns0:mi><ns0:mo>*</ns0:mo></ns0:msup><ns0:mo>&gt;</ns0:mo><ns0:mn>0</ns0:mn></ns0:mrow>"
+      ],
+      "meaning": "Preferred-area branch: a and a* are square feet. Legacy bound-only and absent-target branches retain their documented original implementation; this equation does not replace them.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>g</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>clip</m:t></m:r><m:r><m:t>(</m:t></m:r><m:r><m:t>1-</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:r><m:t>|</m:t></m:r><m:sSub><m:e><m:r><m:t>a</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>-</m:t></m:r><m:sSup><m:e><m:r><m:t>a</m:t></m:r></m:e><m:sup><m:r><m:t>*</m:t></m:r></m:sup></m:sSup><m:r><m:t>|</m:t></m:r></m:num><m:den><m:r><m:t>0.4</m:t></m:r><m:sSup><m:e><m:r><m:t>a</m:t></m:r></m:e><m:sup><m:r><m:t>*</m:t></m:r></m:sup></m:sSup></m:den></m:f><m:r><m:t>,0,1)</m:t></m:r><m:r><m:t>,</m:t></m:r><m:sSup><m:e><m:r><m:t>a</m:t></m:r></m:e><m:sup><m:r><m:t>*</m:t></m:r></m:sup></m:sSup><m:r><m:t>&gt;0</m:t></m:r></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "amenities",
+      "implementation": "backend/app/services/wsm_service.py:calculate_amenities_score",
+      "implementation_sha256": {
+        "backend/app/services/wsm_service.py": "3ec00ffe40b2306763fab63b5aab47a87573dbf70426ff9a944d2397e2599df4"
+      },
+      "latex_lines": [
+        "A_i=\\frac{|N_q\\cap A_i^{\\mathrm{list}}|}{|N_q|}\\quad(N_q\\ne\\varnothing),\\qquad A_i=1\\quad(N_q=\\varnothing)"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>A</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mfrac><ns0:mrow><ns0:mo>|</ns0:mo><ns0:mrow><ns0:msub><ns0:mi>N</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub><ns0:mo>\u2229</ns0:mo><ns0:msubsup><ns0:mi>A</ns0:mi><ns0:mi>i</ns0:mi><ns0:mi>list</ns0:mi></ns0:msubsup></ns0:mrow><ns0:mo>|</ns0:mo></ns0:mrow><ns0:mrow><ns0:mo>|</ns0:mo><ns0:msub><ns0:mi>N</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub><ns0:mo>|</ns0:mo></ns0:mrow></ns0:mfrac><ns0:mrow><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>N</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub><ns0:mo>\u2260</ns0:mo><ns0:mo>\u2205</ns0:mo><ns0:mo>)</ns0:mo></ns0:mrow><ns0:mo>,</ns0:mo><ns0:msub><ns0:mi>A</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mn>1</ns0:mn><ns0:mo>(</ns0:mo><ns0:msub><ns0:mi>N</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mo>\u2205</ns0:mo><ns0:mo>)</ns0:mo></ns0:mrow>"
+      ],
+      "meaning": "The fraction applies only for a nonempty canonical nice-to-have set N_q; an empty set scores1. Must-have amenities remain separate hard constraints. A_i^list denotes the listing's amenity set.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>A</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:r><m:t>|</m:t></m:r><m:sSub><m:e><m:r><m:t>N</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2229</m:t></m:r><m:sSubSup><m:e><m:r><m:t>A</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub><m:sup><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>list</m:t></m:r></m:sup></m:sSubSup><m:r><m:t>|</m:t></m:r></m:num><m:den><m:r><m:t>|</m:t></m:r><m:sSub><m:e><m:r><m:t>N</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub><m:r><m:t>|</m:t></m:r></m:den></m:f><m:r><m:t>(</m:t></m:r><m:sSub><m:e><m:r><m:t>N</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub><m:r><m:t>\u2260\u2205)</m:t></m:r><m:r><m:t>,</m:t></m:r><m:sSub><m:e><m:r><m:t>A</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=1(</m:t></m:r><m:sSub><m:e><m:r><m:t>N</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub><m:r><m:t>=\u2205)</m:t></m:r></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "rent_fairness",
+      "implementation": "backend/app/services/rent_fairness_service.py:build_rent_assessment; backend/app/services/wsm_service.py:calculate_rent_fairness_score",
+      "implementation_sha256": {
+        "backend/app/services/rent_fairness_service.py": "db3f316ab4b979aa79dac5245cf5011e172d94fe1b9550fa96fd2936cc1a3d98",
+        "backend/app/services/wsm_service.py": "3ec00ffe40b2306763fab63b5aab47a87573dbf70426ff9a944d2397e2599df4"
+      },
+      "latex_lines": [
+        "\\delta_i=100\\frac{r_i-\\widehat{r}_i}{\\widehat{r}_i},\\qquad \\widehat{r}_i>0",
+        "F_i=\\operatorname{clip}\\left(1-\\frac{|\\delta_i|}{30},0,1\\right)"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>\u03b4</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mn>100</ns0:mn><ns0:mfrac><ns0:mrow><ns0:msub><ns0:mi>r</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>-</ns0:mo><ns0:mover><ns0:msub><ns0:mi>r</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>^</ns0:mo></ns0:mover></ns0:mrow><ns0:mover><ns0:msub><ns0:mi>r</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>^</ns0:mo></ns0:mover></ns0:mfrac></ns0:mrow>",
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>F</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mrow><ns0:mi>clip</ns0:mi><ns0:mo>(</ns0:mo><ns0:mrow><ns0:mn>1</ns0:mn><ns0:mo>-</ns0:mo><ns0:mfrac><ns0:mrow><ns0:mo>|</ns0:mo><ns0:msub><ns0:mi>\u03b4</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>|</ns0:mo></ns0:mrow><ns0:mn>30</ns0:mn></ns0:mfrac></ns0:mrow><ns0:mo>,</ns0:mo><ns0:mn>0</ns0:mn><ns0:mo>,</ns0:mo><ns0:mn>1</ns0:mn><ns0:mo>)</ns0:mo></ns0:mrow></ns0:mrow>"
+      ],
+      "meaning": "delta is a percent, read from the rounded stored admin assessment. rhat is the model-based rent in BDT/month. Symmetric agreement is not calibrated uncertainty, a bargain score or demographic fairness.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>\u03b4</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=100</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:sSub><m:e><m:r><m:t>r</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>-</m:t></m:r><m:limUpp><m:e><m:sSub><m:e><m:r><m:t>r</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub></m:e><m:lim><m:r><m:t>^</m:t></m:r></m:lim></m:limUpp></m:num><m:den><m:limUpp><m:e><m:sSub><m:e><m:r><m:t>r</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub></m:e><m:lim><m:r><m:t>^</m:t></m:r></m:lim></m:limUpp></m:den></m:f></m:e><m:e><m:sSub><m:e><m:r><m:t>F</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>clip</m:t></m:r><m:r><m:t>(</m:t></m:r><m:r><m:t>1-</m:t></m:r><m:f><m:fPr><m:type m:val=\"bar\"/></m:fPr><m:num><m:r><m:t>|</m:t></m:r><m:sSub><m:e><m:r><m:t>\u03b4</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>|</m:t></m:r></m:num><m:den><m:r><m:t>30</m:t></m:r></m:den></m:f><m:r><m:t>,0,1)</m:t></m:r></m:e></m:eqArr></m:oMath>"
+    },
+    {
+      "id": "travel",
+      "implementation": "backend/app/services/wsm_service.py:calculate_monthly_travel_cost,calculate_candidate_affordability",
+      "implementation_sha256": {
+        "backend/app/services/wsm_service.py": "3ec00ffe40b2306763fab63b5aab47a87573dbf70426ff9a944d2397e2599df4"
+      },
+      "latex_lines": [
+        "T_i=2\\rho\\sum_{d\\in D_q}d_{id}n_d,\\qquad E_i=r_i+T_i"
+      ],
+      "mathml_lines": [
+        "<ns0:mrow xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\"><ns0:msub><ns0:mi>T</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:mn>2</ns0:mn><ns0:mi>\u03c1</ns0:mi><ns0:mrow><ns0:munder><ns0:mo>\u2211</ns0:mo><ns0:mrow><ns0:mi>d</ns0:mi><ns0:mo>\u2208</ns0:mo><ns0:msub><ns0:mi>D</ns0:mi><ns0:mi>q</ns0:mi></ns0:msub></ns0:mrow></ns0:munder><ns0:mrow><ns0:msub><ns0:mi>d</ns0:mi><ns0:mi>id</ns0:mi></ns0:msub><ns0:msub><ns0:mi>n</ns0:mi><ns0:mi>d</ns0:mi></ns0:msub></ns0:mrow></ns0:mrow><ns0:mo>,</ns0:mo><ns0:msub><ns0:mi>E</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>=</ns0:mo><ns0:msub><ns0:mi>r</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub><ns0:mo>+</ns0:mo><ns0:msub><ns0:mi>T</ns0:mi><ns0:mi>i</ns0:mi></ns0:msub></ns0:mrow>"
+      ],
+      "meaning": "d_id is one-way road distance in km, n_d travel days/month, rho=5 BDT/km in the frozen configuration. T and E are advisory BDT/month totals, available only with complete frequency; no extra ranking factor.",
+      "omml_xml": "<m:oMath xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><m:eqArr><m:e><m:sSub><m:e><m:r><m:t>T</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=2\u03c1</m:t></m:r><m:nary><m:naryPr><m:chr m:val=\"\u2211\"/><m:limLoc m:val=\"undOvr\"/><m:grow m:val=\"1\"/><m:subHide m:val=\"off\"/><m:supHide m:val=\"on\"/></m:naryPr><m:sub><m:r><m:t>d\u2208</m:t></m:r><m:sSub><m:e><m:r><m:t>D</m:t></m:r></m:e><m:sub><m:r><m:t>q</m:t></m:r></m:sub></m:sSub></m:sub><m:sup/><m:e><m:sSub><m:e><m:r><m:t>d</m:t></m:r></m:e><m:sub><m:r><m:rPr><m:sty m:val=\"p\"/></m:rPr><m:t>id</m:t></m:r></m:sub></m:sSub><m:sSub><m:e><m:r><m:t>n</m:t></m:r></m:e><m:sub><m:r><m:t>d</m:t></m:r></m:sub></m:sSub></m:e></m:nary><m:r><m:t>,</m:t></m:r><m:sSub><m:e><m:r><m:t>E</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>=</m:t></m:r><m:sSub><m:e><m:r><m:t>r</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><m:t>+</m:t></m:r><m:sSub><m:e><m:r><m:t>T</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub></m:sSub></m:e></m:eqArr></m:oMath>"
+    }
+  ],
+  "scope": "Equivalent notation only; no changed algorithm, threshold, weight or experimental output",
+  "stylesheet_sha256": "5558e69d8bd6534927c4176bd5d5032d0d4bdc17bdaab7de580ca41e996a609b"
+}

@@ -1,0 +1,334 @@
+{
+  "ablations": {
+    "caption": "Criterion-removal effects against the tie-matched no-removal control. Each arm reranks the same ten-item shortlist; invariant membership follows by design and is not evidence of criterion irrelevance.",
+    "kind": "measured_or_derived",
+    "png": "figures/ablations.png",
+    "png_sha256": "b223921efb021b5c54df52ec18eee43090c55ac11d9ad82aec5546989872bd02",
+    "sources": [
+      "E16",
+      "E20"
+    ]
+  },
+  "architecture": {
+    "caption": "System architecture. The offline research ORS adapter reuses pure recommendation kernels; it does not replace the production OSRM provider or write MongoDB. This is a schematic, not a performance measurement.",
+    "kind": "schematic_not_measurements",
+    "png": "figures/architecture.png",
+    "png_sha256": "5b92c6ce93a341c2d62e3e6c4695f73ccad30a62b054078538e748c0779936b3",
+    "sources": [
+      "E10",
+      "E24",
+      "E25",
+      "E31",
+      "E35"
+    ]
+  },
+  "candidate_reduction": {
+    "caption": "KNN reduces each resolved candidate set to ten. Input counts range from 143 to 1,249 (median 424); median reduction is 97.6415%. Relevant-property retention is unmeasured.",
+    "kind": "measured_or_derived",
+    "png": "figures/candidate_reduction.png",
+    "png_sha256": "932ddddefe2a9cdd33cccaf4879d6e8519224d44e8fc58448e263fd1066f9c71",
+    "sources": [
+      "E17"
+    ]
+  },
+  "dataset": {
+    "caption": "ML dataset accounting and grouped split counts. Removed copies and quarantined records are mutually exclusive steps; 28,800 - 13,541 - 11 = 15,248.",
+    "kind": "measured_or_derived",
+    "png": "figures/dataset.png",
+    "png_sha256": "b3ec4ae8261e9dafcd730a8cdf080a1b26b73849bab3928ff3afc70e41c867fb",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ]
+  },
+  "feature_importance": {
+    "caption": "Top ten features from the stored XGBoost importance export. One-hot location features are individual columns, not an aggregated estimate of geographic causation; importance is not SHAP or an uncertainty interval.",
+    "kind": "measured_or_derived",
+    "png": "figures/feature_importance.png",
+    "png_sha256": "be4a693ae4222bc543cc04af6d6fe77eb6f043702cfc47b6971439240db25537",
+    "sources": [
+      "E05"
+    ]
+  },
+  "model_comparison": {
+    "caption": "Validation MAE for the three selected log-target candidates on the same 2,289 records. These values determine model selection; they are not official-test results for all three models.",
+    "kind": "measured_or_derived",
+    "png": "figures/model_comparison.png",
+    "png_sha256": "fd7a5297b051f8163b331b7da7845346ddc3cd7fe5354ab26ad0d4b09e8ef40f",
+    "sources": [
+      "E04",
+      "E05",
+      "E06",
+      "E07"
+    ]
+  },
+  "official_test_errors": {
+    "caption": "Frozen tested-candidate predictions for all 2,291 official-test records. Logarithmic scatter axes retain the complete value range; the residual histogram uses BDT/month. No model was loaded or refitted.",
+    "kind": "measured_or_derived",
+    "png": "figures/official_test_errors.png",
+    "png_sha256": "49566ffc4fe73fd8b5d20a8258b819119e58fee42966055fd145a978f62fe7a0",
+    "sources": [
+      "E08",
+      "E09"
+    ]
+  },
+  "original_catboost_actual_vs_predicted": {
+    "caption": "CatBoost actual vs predicted. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_catboost_actual_vs_predicted.png",
+    "png_sha256": "67a8186127c0f49ef6352358e976587fa889f2f2dc84999c890051bbfe1733b1",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/catboost/actual_vs_predicted.png",
+        "sha256": "67a8186127c0f49ef6352358e976587fa889f2f2dc84999c890051bbfe1733b1"
+      }
+    ]
+  },
+  "original_catboost_feature_importance": {
+    "caption": "CatBoost feature importance. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_catboost_feature_importance.png",
+    "png_sha256": "40feba02897f59a3f646b25d6d92cac948d43cc370e019698dddfa262d21431b",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/catboost/feature_importance.png",
+        "sha256": "40feba02897f59a3f646b25d6d92cac948d43cc370e019698dddfa262d21431b"
+      }
+    ]
+  },
+  "original_catboost_log_target_learning_curve": {
+    "caption": "CatBoost log target learning curve. Boosting iterations are counts; the log-target curves show MAE in log-rent units, not BDT. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_catboost_log_target_learning_curve.png",
+    "png_sha256": "a5508247e10e9507c9926a01dcd5d918b987b3e498a2d33b46d5401f168ec0a1",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/catboost/log_target_learning_curve.png",
+        "sha256": "a5508247e10e9507c9926a01dcd5d918b987b3e498a2d33b46d5401f168ec0a1"
+      }
+    ]
+  },
+  "original_catboost_raw_target_learning_curve": {
+    "caption": "CatBoost raw target learning curve. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_catboost_raw_target_learning_curve.png",
+    "png_sha256": "3e36fae5d5b945304925be8a5854be7fd90ab295f1cfa376f24095acfb7d90d3",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/catboost/raw_target_learning_curve.png",
+        "sha256": "3e36fae5d5b945304925be8a5854be7fd90ab295f1cfa376f24095acfb7d90d3"
+      }
+    ]
+  },
+  "original_catboost_validation_residual_distribution": {
+    "caption": "CatBoost validation residual distribution. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_catboost_validation_residual_distribution.png",
+    "png_sha256": "99f51c5bf4b0110a19e88a774f994e09e483ee8893af00b04749d6dd73e07f55",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/catboost/validation_residual_distribution.png",
+        "sha256": "99f51c5bf4b0110a19e88a774f994e09e483ee8893af00b04749d6dd73e07f55"
+      }
+    ]
+  },
+  "original_comparison_candidate_validation_mae": {
+    "caption": "Comparison candidate validation mae. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_comparison_candidate_validation_mae.png",
+    "png_sha256": "9cf678e83b3ce4cee4cb54e6d9fb8d9570ad65aa8cd660c139c8cfc3dbfbd1af",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/comparison/candidate_validation_mae.png",
+        "sha256": "9cf678e83b3ce4cee4cb54e6d9fb8d9570ad65aa8cd660c139c8cfc3dbfbd1af"
+      }
+    ]
+  },
+  "original_comparison_official_test_actual_vs_predicted": {
+    "caption": "Comparison official test actual vs predicted. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_comparison_official_test_actual_vs_predicted.png",
+    "png_sha256": "d6d410d0bb1bde76147c837d517eb92e1c04a8baf80961bdfbdca9cc4842432a",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/comparison/official_test_actual_vs_predicted.png",
+        "sha256": "d6d410d0bb1bde76147c837d517eb92e1c04a8baf80961bdfbdca9cc4842432a"
+      }
+    ]
+  },
+  "original_comparison_official_test_residual_distribution": {
+    "caption": "Comparison official test residual distribution. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_comparison_official_test_residual_distribution.png",
+    "png_sha256": "82d4fa4867ee8c8a6a27fab7fccceb0c504f437bb50014241201c3a3a74caca5",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/comparison/official_test_residual_distribution.png",
+        "sha256": "82d4fa4867ee8c8a6a27fab7fccceb0c504f437bb50014241201c3a3a74caca5"
+      }
+    ]
+  },
+  "original_comparison_xgboost_validation_vs_test": {
+    "caption": "Comparison XGBoost validation vs test. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_comparison_xgboost_validation_vs_test.png",
+    "png_sha256": "51875a51d7eea21603b8e49657341496629d9974815f74cd0420999b9ead2323",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/comparison/xgboost_validation_vs_test.png",
+        "sha256": "51875a51d7eea21603b8e49657341496629d9974815f74cd0420999b9ead2323"
+      }
+    ]
+  },
+  "original_random_forest_actual_vs_predicted": {
+    "caption": "Random Forest actual vs predicted. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_random_forest_actual_vs_predicted.png",
+    "png_sha256": "f194a52e26d3d147ee5dd4313799996cb999ddba97e7985b01cb96118cea654e",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/random_forest/actual_vs_predicted.png",
+        "sha256": "f194a52e26d3d147ee5dd4313799996cb999ddba97e7985b01cb96118cea654e"
+      }
+    ]
+  },
+  "original_random_forest_feature_importance_top_25": {
+    "caption": "Random Forest feature importance top 25. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_random_forest_feature_importance_top_25.png",
+    "png_sha256": "fb9810ca56bd657fa24b0813de5bd5e2d1cd0f22276a36e845308ad220bcbeb6",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/random_forest/feature_importance_top_25.png",
+        "sha256": "fb9810ca56bd657fa24b0813de5bd5e2d1cd0f22276a36e845308ad220bcbeb6"
+      }
+    ]
+  },
+  "original_random_forest_validation_residual_distribution": {
+    "caption": "Random Forest validation residual distribution. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_random_forest_validation_residual_distribution.png",
+    "png_sha256": "fab87421807158e3edbab0342cb6b77a364260f9ac864ff2c9253ab31b77263a",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/random_forest/validation_residual_distribution.png",
+        "sha256": "fab87421807158e3edbab0342cb6b77a364260f9ac864ff2c9253ab31b77263a"
+      }
+    ]
+  },
+  "original_xgboost_actual_vs_predicted": {
+    "caption": "XGBoost actual vs predicted. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_xgboost_actual_vs_predicted.png",
+    "png_sha256": "741819c480fc58a9e90b867463a7912595f315d32b66ae1e7c73e6db0364b7f8",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/xgboost/actual_vs_predicted.png",
+        "sha256": "741819c480fc58a9e90b867463a7912595f315d32b66ae1e7c73e6db0364b7f8"
+      }
+    ]
+  },
+  "original_xgboost_feature_importance_top_25": {
+    "caption": "XGBoost feature importance top 25. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_xgboost_feature_importance_top_25.png",
+    "png_sha256": "95a11265e6067d0506df80ab833c32f44beabb6c44542f4151d388210d9e5286",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/xgboost/feature_importance_top_25.png",
+        "sha256": "95a11265e6067d0506df80ab833c32f44beabb6c44542f4151d388210d9e5286"
+      }
+    ]
+  },
+  "original_xgboost_log_target_learning_curve": {
+    "caption": "XGBoost log target learning curve. Boosting iterations are counts; the log-target curves show MAE in log-rent units, not BDT. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_xgboost_log_target_learning_curve.png",
+    "png_sha256": "25fee50a5dcf002d369694f4dbdb379c14cd8c8ddaca8e43e87f1400ca109ca6",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/xgboost/log_target_learning_curve.png",
+        "sha256": "25fee50a5dcf002d369694f4dbdb379c14cd8c8ddaca8e43e87f1400ca109ca6"
+      }
+    ]
+  },
+  "original_xgboost_raw_target_learning_curve": {
+    "caption": "XGBoost raw target learning curve. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_xgboost_raw_target_learning_curve.png",
+    "png_sha256": "1a8e821a08001e9bf5537668ac4aa572f99e26a0f56697458e07f5adcfc43ba1",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/xgboost/raw_target_learning_curve.png",
+        "sha256": "1a8e821a08001e9bf5537668ac4aa572f99e26a0f56697458e07f5adcfc43ba1"
+      }
+    ]
+  },
+  "original_xgboost_validation_residual_distribution": {
+    "caption": "XGBoost validation residual distribution. Original axis units and training/validation distinctions are retained. Reproduced unchanged from the historical ML workspace; no new model fitting.",
+    "kind": "original_ML_figure",
+    "png": "figures/original_xgboost_validation_residual_distribution.png",
+    "png_sha256": "5124e6cc5f4709cdb074b7ae81cc67e4f9e3b1d76c1bced984ae760bfa55005c",
+    "sources": [
+      {
+        "path": "ml/evidence/figures/xgboost/validation_residual_distribution.png",
+        "sha256": "5124e6cc5f4709cdb074b7ae81cc67e4f9e3b1d76c1bced984ae760bfa55005c"
+      }
+    ]
+  },
+  "pipeline": {
+    "caption": "Research recommendation pipeline. Unknown route quality is reported separately rather than recoded as infeasible. Location normalization precedes KNN; stored assessments are read without inference.",
+    "kind": "schematic_not_measurements",
+    "png": "figures/pipeline.png",
+    "png_sha256": "2a4b8ca0f4506c4af1f71361a9d94fc2bef87a1f3addc4cb157bbb93fb113730",
+    "sources": [
+      "E15",
+      "E24",
+      "E25",
+      "E31",
+      "E34"
+    ]
+  },
+  "qc_feasibility": {
+    "caption": "Six provisional quality policies on the 60 development profiles. Each stacked total contains the same 31,328 hard-eligible profile-listing pairs. These are not counts of unique routes, and unknown is not infeasible.",
+    "kind": "measured_or_derived",
+    "png": "figures/qc_feasibility.png",
+    "png_sha256": "a5b566deb098b1d4b799898649db62228f8b2a79136e9e2b938e3e13200d9429",
+    "sources": [
+      "E13",
+      "E16"
+    ]
+  },
+  "robustness": {
+    "caption": "Selected prespecified perturbations. Percentages use each condition's actual applicable denominator; absent size targets and clipped priority no-ops are not silently counted as trials. Changes are descriptive, not a relevance loss measure.",
+    "kind": "measured_or_derived",
+    "png": "figures/robustness.png",
+    "png_sha256": "89e29721060efbc8ac22bebd2496c12bdeb83bf6d081d2301d847206506442fd",
+    "sources": [
+      "E16",
+      "E19"
+    ]
+  },
+  "runtime": {
+    "caption": "Warm prepared-kernel timing: 180 measured executions per method (one warmup and three measured repetitions per profile). Code paths have different response-construction costs; these are not isolated algorithmic complexity or end-to-end latency comparisons.",
+    "kind": "measured_or_derived",
+    "png": "figures/runtime.png",
+    "png_sha256": "5f12f6c3568c10e8df3f1e8a46ee986b2517a6ccc6a97592f53dd3883b8dcd82",
+    "sources": [
+      "E15",
+      "E16",
+      "E18"
+    ]
+  },
+  "test_segments": {
+    "caption": "Official tested-candidate error by rent segment. The highest-rent group has 72 records and much greater absolute error. Source label below_15000 includes exactly15,000 under the notebook's right-closed bins; displayed bounds correct that ambiguity without changing data.",
+    "kind": "measured_or_derived",
+    "png": "figures/test_segments.png",
+    "png_sha256": "9e6e944179fa272f15314e356ab69bd571e7ffd73a3447dca4a35be3315d06b5",
+    "sources": [
+      "E09",
+      "E23"
+    ]
+  }
+}

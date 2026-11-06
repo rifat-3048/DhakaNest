@@ -1,0 +1,13 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "research.routing.openrouteservice_cloud.tests"
+  ],
+  "cwd": "D:\\DhakaNest",
+  "exit_code": 0,
+  "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 2.634s\n\nOK\n",
+  "stdout": "ORS_MOCK_TEST_MEMORY={\"available_bytes\": 1287667712, \"peak_working_bytes\": 130936832, \"total_bytes\": 8344559616, \"working_bytes\": 45461504}\n"
+}

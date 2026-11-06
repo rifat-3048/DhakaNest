@@ -1,0 +1,43 @@
+{
+  "all_220_tests_passed": true,
+  "all_method_nominations_present": true,
+  "base_peak_bytes": 417284096,
+  "blinded_draft_items": 3419,
+  "blinding_and_quality_verified": true,
+  "corrective_peak_bytes": 430641152,
+  "dataset_manifest_sha256": "0565cd07ec8a4b8d7c045073a8248ca09fd8773f84bf2cf8029e4d28288d5939",
+  "dataset_members_verified": 203,
+  "development_rank_files": 60,
+  "existing_research_files_verified_in_base": 24895,
+  "held_out_rank_files": 0,
+  "manifest_sha256": {
+    "research\\results\\ors_scientific_validation_v1": "ba2856948530ac34de4c24db99818cfd949b97bc5dbce6bbdb903f542726cd4f",
+    "research\\results\\ors_scientific_validation_v1_1": "6998f9f983bf5bbbc6fde541d59e95b8d111fb93a9113139db4ccf4d497bf170"
+  },
+  "no_new_api_requests": true,
+  "sealed_result_members_verified": {
+    "research\\results\\ors_scientific_validation_v1": 78,
+    "research\\results\\ors_scientific_validation_v1_1": 65
+  },
+  "test_evidence": [
+    {
+      "file": "research\\results\\ors_scientific_validation_v1\\tests\\suite_1.json",
+      "summary": ".................................................\n----------------------------------------------------------------------\nRan 49 tests in 14.313s\n\nOK\n"
+    },
+    {
+      "file": "research\\results\\ors_scientific_validation_v1\\tests\\suite_2.json",
+      "summary": ".......................................\n----------------------------------------------------------------------\nRan 39 tests in 4.455s\n\nOK\n"
+    },
+    {
+      "file": "research\\results\\ors_scientific_validation_v1\\tests\\suite_3.json",
+      "summary": "................................................................................\n----------------------------------------------------------------------\nRan 128 tests in 0.237s\n\nOK\n"
+    },
+    {
+      "file": "research\\results\\ors_scientific_validation_v1_1\\comparator_test_evidence.json",
+      "summary": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.291s\n\nOK\n"
+    }
+  ],
+  "verdict": "PASS",
+  "zero_profiles_with_all_candidates_uncertain": 32,
+  "zero_verified_profiles": 32
+}

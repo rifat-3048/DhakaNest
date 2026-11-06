@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "research.preassessment.tests.MethodTests",
+    "-v"
+  ],
+  "count": 7,
+  "exit_code": 0,
+  "stderr": "test_ablation_and_pool_scope (research.preassessment.tests.MethodTests.test_ablation_and_pool_scope) ... ok\ntest_all_six_methods_match_frozen_adapter_on_development_fixture (research.preassessment.tests.MethodTests.test_all_six_methods_match_frozen_adapter_on_development_fixture) ... ok\ntest_empty_and_deterministic_ties (research.preassessment.tests.MethodTests.test_empty_and_deterministic_ties) ... ok\ntest_explicit_heldout_preparation_never_relabels_partition (research.preassessment.tests.MethodTests.test_explicit_heldout_preparation_never_relabels_partition) ... ok\ntest_heldout_parameter_tuning_blocked (research.preassessment.tests.MethodTests.test_heldout_parameter_tuning_blocked) ... ok\ntest_missing_and_bool_numbers_fail (research.preassessment.tests.MethodTests.test_missing_and_bool_numbers_fail) ... ok\ntest_no_route_dependence_and_no_filter_baseline_shortlist (research.preassessment.tests.MethodTests.test_no_route_dependence_and_no_filter_baseline_shortlist) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.049s\n\nOK\n",
+  "stdout": "PREHUMAN_TEST_MEMORY={\"available_bytes\": 980418560, \"peak_working_bytes\": 160276480, \"total_bytes\": 8344559616, \"working_bytes\": 160276480}\n"
+}

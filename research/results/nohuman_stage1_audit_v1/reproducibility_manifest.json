@@ -1,0 +1,56 @@
+{
+  "command": ".\\backend\\.venv\\Scripts\\python.exe -B -m research.nohuman_stage1.run",
+  "packages": {
+    "numpy": "2.0.2",
+    "pydantic": "2.13.4",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3"
+  },
+  "parents": {
+    "final_pre_human_consolidation_delivery_v1": {
+      "manifest_sha256": "6a1b667823def9f0f5db516e226f8ec5042706d365245934692254c577c44443",
+      "verified_members": 4
+    },
+    "final_pre_human_consolidation_v1": {
+      "manifest_sha256": "a2cea77fbb8dc64175864c66193e7046945d80b0e207a54532e8c4f7de8eb509",
+      "verified_members": 17
+    },
+    "ors_commute_acquisition_v2": {
+      "manifest_sha256": "17b9992a3d3255107659e753785f2f5ebeac50f4b7ef370014f1221d4fd80a04",
+      "verified_members": 97
+    },
+    "ors_qc_resolution_delivery_v1": {
+      "manifest_sha256": "d1b553e1a49218a25b25dfa19abd86f8ad0c6698d4cb42c564d4e3d11da6ec16",
+      "verified_members": 2
+    },
+    "ors_qc_resolution_v1": {
+      "manifest_sha256": "1dbe3230afc41ad5a9ebd5613c5c8698d04dbcb85b2639535b0133ed4fcc99b9",
+      "verified_members": 393
+    },
+    "ors_scientific_validation_v1_1": {
+      "manifest_sha256": "6998f9f983bf5bbbc6fde541d59e95b8d111fb93a9113139db4ccf4d497bf170",
+      "verified_members": 65
+    },
+    "prehuman_postverification_v1": {
+      "manifest_sha256": "f514176b8c1819b85e38b47b18ae9b30396b8aa0f7f0fa922fe16e806480eb57",
+      "verified_members": 1
+    },
+    "prehuman_v1": {
+      "manifest_sha256": "17b0f9371f930621e0ca681f4b0b3fdd40fbdfee86a82ce880c67202ccc1777c",
+      "verified_members": 702
+    }
+  },
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "scope": "Audit only; independent target metrics replay, no new inference, rankings, held-out work or final documents",
+  "source": {
+    "research/nohuman_stage1/DECISIONS_AND_NEXT_STAGE.md": "d320f340fa2d0e82c69599444dba51bed140cc900415dfaab3de8023680f60d3",
+    "research/nohuman_stage1/README.md": "157a446a97b7d04d3c44dddbd61dc9892b0345eae327c1275cf3b91069f7c363",
+    "research/nohuman_stage1/__init__.py": "9f7664aafbcefe1f6e08a1d3bf7248102e5308e5dee5e8064714b5a61646606b",
+    "research/nohuman_stage1/audit.py": "3ad60bf1533eba85beaaf01b1e206d7db446eb45a51c40da90304e98bafa3523",
+    "research/nohuman_stage1/protocol.json": "5d69bdfdce8cc0da76c936d459cf687635e723016f909a75049c4ca6095736ed",
+    "research/nohuman_stage1/run.py": "c51275013501dc315cbd0c5501211ec7bdf11123e5440ac32c59a74bea7341d2",
+    "research/nohuman_stage1/tests.py": "5514f254e2ce562e933b891ca86884b3b6a73f761c6418ea4116e070b048c324",
+    "research/nohuman_stage1/xgboost_audit.py": "9e582fb1aca8b70d9ac8f14fd0a824c21f364bd91444d5b42ec56795a315eb33"
+  }
+}

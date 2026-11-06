@@ -1,0 +1,35 @@
+{
+  "bound_basis": "8 current engineering conditions x 10 nominations + at most 4 random eligible + 2 hard negatives per profile; deduplicated within profile",
+  "combined_max_judgments_bound": 4566,
+  "deduplication": "Same (profile,listing) across methods once; different tenant contexts NEVER merged",
+  "development_judgments_three_assessors": 954,
+  "development_profiles": [
+    "tenant-03-09",
+    "tenant-03-17",
+    "tenant-04-11",
+    "tenant-04-16",
+    "tenant-08-05",
+    "tenant-08-19"
+  ],
+  "development_unique_pairs": 318,
+  "held_out_judgments_max_bound": 3612,
+  "held_out_max_unique_pairs_bound": 1204,
+  "held_out_pools_or_ranks_generated": 0,
+  "labels_created": 0,
+  "limits": [
+    "Eight existing engineering conditions are not the complete registered ablation panel",
+    "Random trial 0 coverage does not cover 1000 inventory-random trials",
+    "Any controlled-pool random comparison must be separately preregistered and cannot imply end-to-end equivalence",
+    "Pilot/attention repeats/adjudication add work beyond these initial-judgment bounds",
+    "Family representation is balanced but two profiles per family is not a powered whole-benchmark estimate",
+    "Empty or low-survivor sampled profiles are retained, not replaced by better outcomes"
+  ],
+  "no_outcome_based_replacement": true,
+  "old_development_items": 3419,
+  "old_development_judgments": 10257,
+  "recommendation": "Approve a smaller explicitly scoped family-balanced substudy with complete Top10 union for its declared panel; keep full-benchmark/1000-trial claims deferred",
+  "scopes_not_equivalent": "Small 20-profile family-balanced substudy, not the original 200-profile benchmark; only six development pools computed",
+  "selected_development_count": 6,
+  "selected_held_out_count_input_only": 14,
+  "status": "DRAFT_SUPERVISOR_AND_ETHICS_APPROVAL_PENDING"
+}

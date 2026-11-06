@@ -1,0 +1,61 @@
+{
+  "authorities": {
+    "benchmark": "research/benchmark/validate_properties.py + validate_coordinates.py + generate_profiles.py",
+    "numeric_caps": "backend/app/schemas/listing_schema.py:ListingCreateRequest",
+    "request": "backend/app/schemas/recommendation_schema.py:TenantRecommendationRequest"
+  },
+  "claims": [
+    "Raw validity and valid-input hard-filter correctness reported separately",
+    "Original raw production predicates are NOT repaired",
+    "Structural software fixtures do not claim frozen assessment validity"
+  ],
+  "frozen_ranking_additions": "Approved + available inventory; stored current assessment snapshot, finite positive prediction, finite difference percentage within0.02 of arithmetic; assessment/snapshot/model provenance SHA; benchmark provenance and privacy validator",
+  "genuinely_optional": {
+    "commute_limit": "Absent imposes no maximum; route QC uncertainty still retained",
+    "desired_move_in": "None disables date hard filter; property available_from remains required",
+    "furnishing/must/nice": "Absent invokes existing empty-list semantics without changing original raw dictionary",
+    "household_size": "Descriptive only",
+    "minimum_rent/size_bounds": "None/absent disables that hard constraint, NOT raw property validation",
+    "preferred_area": "None uses unchanged WSM fallback-size calculation",
+    "title/description/images": "Not required by numerical kernels; no values imputed",
+    "travel_days": "Absent means no monthly travel estimate; no budget/rank substitution"
+  },
+  "id": "dhakanest-research-input-contract-v1",
+  "mutations": "None; validators return original records; invalid inventory fails whole run before predicates, not silently dropped",
+  "raw_properties": {
+    "canonical": "Exact type/furnishing/status/amenity vocabulary, unique amenities; no coercion or silent default",
+    "coordinates": "Finite numeric, declared Dhaka study bounds lat23.5..24.1 lon90.15..90.65; not geocode proof",
+    "identity": "Clean nonempty string, unique per collection; no invented UUID requirement",
+    "numbers": "Finite, nonbool, strictly positive rent/area; positive integer bedrooms/bathrooms; caps10M/20k/20/20 from production listing schema",
+    "required": [
+      "id",
+      "asking_rent_bdt",
+      "area_sqft",
+      "bedrooms",
+      "bathrooms",
+      "property_type",
+      "furnishing_status",
+      "status",
+      "is_available",
+      "amenities",
+      "available_from",
+      "latitude",
+      "longitude",
+      "broad_area",
+      "model_micro_area"
+    ]
+  },
+  "routing": "Verified original physical/logical mapping and frozen ORS scalars; zero metrics permitted only as explicitly review-required uncertainty under Policy B",
+  "source": {
+    "research/nohuman_stage21/README.md": "deaa6c7e7fbdff878459b9a9bb0993bcf15215fd1e1d68250ad7f66d426b693a",
+    "research/nohuman_stage21/__init__.py": "cc06b8d785128c20754b903d59a7247037acd61e82f5e45aaccce35b985776e4",
+    "research/nohuman_stage21/adapter.py": "6ac13c765bf1bf8e4d4068595d4fdd3455e30993468ad5b90dad7f53adf598dd",
+    "research/nohuman_stage21/checks.py": "4c813dba676917c67e36c58dbd07fec4d1dbfb288ddea14b1528cfd0bea05007",
+    "research/nohuman_stage21/contract.py": "fb21cc0fda3734c838ec8c3b90c0fcd02bcefe5584002a3f4f3c1665886dd8f2",
+    "research/nohuman_stage21/gate.py": "3076692dbaee9ba30fa113de9a90a638f53810664a12608580b7af8d8b27eb89",
+    "research/nohuman_stage21/offline.py": "633d095f266b85ac0a8b33154a8472b5b3306746cbd48a8d0b059d1a5c972ddf",
+    "research/nohuman_stage21/run.py": "135a550424ff30402835a334b1b3227f4a4e8d1425a1b73b7fbc1b597af3735a",
+    "research/nohuman_stage21/tests.py": "5311f60a851291686be66d899f278b5aa67b8de8344dd5eab8a7cfe12c6563f1"
+  },
+  "tenant": "Strict raw numeric types, authoritative request ranges/extra-field rejection; canonical arrays; disjoint amenity groups; 1..3 unique anchored destinations, exact coordinates and names; no whitespace normalization"
+}

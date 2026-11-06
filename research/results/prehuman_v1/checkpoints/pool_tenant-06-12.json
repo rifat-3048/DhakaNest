@@ -1,0 +1,6159 @@
+{
+  "binding": "914d25ffc008f64dee1a8d08feb0b8503ba7b818179f46a77ccd4148c85168a3",
+  "payload": {
+    "approval_pending": true,
+    "controlled_rankings_INTERNAL": {
+      "NR_AREA_FIRST_v1": [
+        "listing-35ea0f6945fa6516a70d7e57",
+        "listing-4968f1730b18accaf00c8447",
+        "listing-5252c819e372f70a798462de",
+        "listing-61e51929a32f4b7865113b6d",
+        "listing-6d84072765d358778deeb344",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-e3376b461eefed9ff5a7222c",
+        "listing-4c2ca9f0f15dcec9a72b229e",
+        "listing-859678e59614ca283ebce0d1"
+      ],
+      "NR_FILTER_v1": [
+        "listing-015ff13eb03a1885f514fe3c",
+        "listing-046643d73880f4161bcc9833",
+        "listing-047d8ab28910220728405fd1",
+        "listing-0cbf336f4a215feeff28fb92",
+        "listing-0f4978a0af5a8276f2d906a3",
+        "listing-1007fa5bdfdd460677141232",
+        "listing-151b1da82dd6e8fb0b319ebf",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-19491fb7c99f922713ba7332",
+        "listing-1a804fd823ae406b57c433cf"
+      ],
+      "NR_HYBRID_v1": [
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-6d84072765d358778deeb344",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-a2a9717056743fdb77ea93e8",
+        "listing-a2cd7675b5531709c6a35468",
+        "listing-ac516fb867cad34dccb5f474",
+        "listing-2ef6484c9f992d70a515cdda"
+      ],
+      "NR_KNN_v1": [
+        "listing-6d84072765d358778deeb344",
+        "listing-ac516fb867cad34dccb5f474",
+        "listing-2ef6484c9f992d70a515cdda",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-a2a9717056743fdb77ea93e8",
+        "listing-a2cd7675b5531709c6a35468",
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-fe5339ea1a7560e7864403d0"
+      ],
+      "NR_NO_AMENITIES_v1": [
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-6d84072765d358778deeb344",
+        "listing-a2a9717056743fdb77ea93e8",
+        "listing-a2cd7675b5531709c6a35468",
+        "listing-ac516fb867cad34dccb5f474",
+        "listing-2ef6484c9f992d70a515cdda"
+      ],
+      "NR_NO_RENT_FAIRNESS_v1": [
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-ac516fb867cad34dccb5f474",
+        "listing-2ef6484c9f992d70a515cdda",
+        "listing-6d84072765d358778deeb344",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-a2a9717056743fdb77ea93e8",
+        "listing-a2cd7675b5531709c6a35468"
+      ],
+      "NR_RANDOM_v1": [
+        "listing-f806c4e27d277a9d399dbc87",
+        "listing-a8b4962b89011616d2bdb6ff",
+        "listing-4dbf384395bf68b6fa225d89",
+        "listing-4c2ca9f0f15dcec9a72b229e",
+        "listing-0f4978a0af5a8276f2d906a3",
+        "listing-1a804fd823ae406b57c433cf",
+        "listing-e3376b461eefed9ff5a7222c",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-cc7167b6e457dfc1019b13ab",
+        "listing-a2cd7675b5531709c6a35468"
+      ],
+      "NR_WSM_v1": [
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-cc7167b6e457dfc1019b13ab",
+        "listing-6d84072765d358778deeb344",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-4968f1730b18accaf00c8447",
+        "listing-e3376b461eefed9ff5a7222c",
+        "listing-262b2567cb84856b7dec0803"
+      ]
+    },
+    "eligible_pool_ids": [
+      "listing-015ff13eb03a1885f514fe3c",
+      "listing-046643d73880f4161bcc9833",
+      "listing-047d8ab28910220728405fd1",
+      "listing-0cbf336f4a215feeff28fb92",
+      "listing-0f4978a0af5a8276f2d906a3",
+      "listing-1007fa5bdfdd460677141232",
+      "listing-151b1da82dd6e8fb0b319ebf",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-19491fb7c99f922713ba7332",
+      "listing-1a804fd823ae406b57c433cf",
+      "listing-262b2567cb84856b7dec0803",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-2ef6484c9f992d70a515cdda",
+      "listing-35ea0f6945fa6516a70d7e57",
+      "listing-3df8389bc9b7b6bcd2200f50",
+      "listing-474f56e4a73a71249f73082d",
+      "listing-4968f1730b18accaf00c8447",
+      "listing-4c2ca9f0f15dcec9a72b229e",
+      "listing-4dbf384395bf68b6fa225d89",
+      "listing-5252c819e372f70a798462de",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-61e51929a32f4b7865113b6d",
+      "listing-6637e83cde818e3a25a8db6b",
+      "listing-6d84072765d358778deeb344",
+      "listing-859678e59614ca283ebce0d1",
+      "listing-91b5071f6af1c67da9d22a80",
+      "listing-9a548d6d541368aed571f044",
+      "listing-a0b09211e74901576114d187",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468",
+      "listing-a8b4962b89011616d2bdb6ff",
+      "listing-a8e3233a5e1ff77f80082381",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-b7db1b1d95b1ce9bac6b1633",
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-bfb42504200ee024530bf5e0",
+      "listing-c0b4fe690711498c0f371ad5",
+      "listing-c3bfb5af52348cb7dab0ea39",
+      "listing-c3d191852c9a523fb7aca791",
+      "listing-c483da309d52cfb982accc99",
+      "listing-cc1b5686fccbbf60f9fede8e",
+      "listing-cc7167b6e457dfc1019b13ab",
+      "listing-df9ef0f8d00d81ceebe6b066",
+      "listing-e3376b461eefed9ff5a7222c",
+      "listing-e6a7995cbab16a0b4a586308",
+      "listing-f806c4e27d277a9d399dbc87",
+      "listing-fe5339ea1a7560e7864403d0"
+    ],
+    "family": "budget_constrained",
+    "human_labels": null,
+    "inventory_nominations_INTERNAL": {
+      "NR_AREA_FIRST_v1": [
+        "listing-35ea0f6945fa6516a70d7e57",
+        "listing-4968f1730b18accaf00c8447",
+        "listing-5252c819e372f70a798462de",
+        "listing-61e51929a32f4b7865113b6d",
+        "listing-6d84072765d358778deeb344",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-e3376b461eefed9ff5a7222c",
+        "listing-4c2ca9f0f15dcec9a72b229e",
+        "listing-859678e59614ca283ebce0d1"
+      ],
+      "NR_FILTER_v1": [
+        "listing-015ff13eb03a1885f514fe3c",
+        "listing-046643d73880f4161bcc9833",
+        "listing-047d8ab28910220728405fd1",
+        "listing-0cbf336f4a215feeff28fb92",
+        "listing-0f4978a0af5a8276f2d906a3",
+        "listing-1007fa5bdfdd460677141232",
+        "listing-151b1da82dd6e8fb0b319ebf",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-19491fb7c99f922713ba7332",
+        "listing-1a804fd823ae406b57c433cf"
+      ],
+      "NR_HYBRID_v1": [
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-6d84072765d358778deeb344",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-a2a9717056743fdb77ea93e8",
+        "listing-a2cd7675b5531709c6a35468",
+        "listing-ac516fb867cad34dccb5f474",
+        "listing-2ef6484c9f992d70a515cdda"
+      ],
+      "NR_KNN_v1": [
+        "listing-6d84072765d358778deeb344",
+        "listing-ac516fb867cad34dccb5f474",
+        "listing-2ef6484c9f992d70a515cdda",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-a2a9717056743fdb77ea93e8",
+        "listing-a2cd7675b5531709c6a35468",
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-fe5339ea1a7560e7864403d0"
+      ],
+      "NR_NO_AMENITIES_v1": [
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-6d84072765d358778deeb344",
+        "listing-a2a9717056743fdb77ea93e8",
+        "listing-a2cd7675b5531709c6a35468",
+        "listing-ac516fb867cad34dccb5f474",
+        "listing-2ef6484c9f992d70a515cdda"
+      ],
+      "NR_NO_RENT_FAIRNESS_v1": [
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-ac516fb867cad34dccb5f474",
+        "listing-2ef6484c9f992d70a515cdda",
+        "listing-6d84072765d358778deeb344",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-a2a9717056743fdb77ea93e8",
+        "listing-a2cd7675b5531709c6a35468"
+      ],
+      "NR_RANDOM_v1": [
+        "listing-cc7167b6e457dfc1019b13ab",
+        "listing-6637e83cde818e3a25a8db6b",
+        "listing-a8b4962b89011616d2bdb6ff",
+        "listing-5252c819e372f70a798462de",
+        "listing-4dbf384395bf68b6fa225d89",
+        "listing-c483da309d52cfb982accc99",
+        "listing-046643d73880f4161bcc9833",
+        "listing-262b2567cb84856b7dec0803",
+        "listing-f806c4e27d277a9d399dbc87",
+        "listing-c0b4fe690711498c0f371ad5"
+      ],
+      "NR_WSM_v1": [
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-cc7167b6e457dfc1019b13ab",
+        "listing-6d84072765d358778deeb344",
+        "listing-2d45f6a38e9a142214b2b4a6",
+        "listing-6185e7f5c54e80df6fd86e59",
+        "listing-169e85ccf78c607b352b7de1",
+        "listing-fe5339ea1a7560e7864403d0",
+        "listing-4968f1730b18accaf00c8447",
+        "listing-e3376b461eefed9ff5a7222c",
+        "listing-262b2567cb84856b7dec0803"
+      ]
+    },
+    "listing_to_pair": {
+      "listing-015ff13eb03a1885f514fe3c": "pair-90194d153d794ad3a830f3ea",
+      "listing-046643d73880f4161bcc9833": "pair-fb1cb17643ebb306dd6c83a6",
+      "listing-047d8ab28910220728405fd1": "pair-02cc9f07ca5b67aeb779878a",
+      "listing-04db02870a5b1b281d360dab": "pair-9572eb6e6e995b2c7f315dfc",
+      "listing-0a993541961abc96ff7897df": "pair-568d4d3b963457f218ade777",
+      "listing-0add939bc3a1ab1f86579a5b": "pair-a5a9c39c21abf039acc43b02",
+      "listing-0cbf336f4a215feeff28fb92": "pair-3e4297f13af168e3e1dc9259",
+      "listing-0f4978a0af5a8276f2d906a3": "pair-b727d2a5a089b20cb89f3dfc",
+      "listing-1007fa5bdfdd460677141232": "pair-c4197d50ae2586f0866f61b1",
+      "listing-151b1da82dd6e8fb0b319ebf": "pair-80f675f0992d8bc1916f8785",
+      "listing-169e85ccf78c607b352b7de1": "pair-ba2fb910cbb4165e083ec744",
+      "listing-19491fb7c99f922713ba7332": "pair-e0f1a75777e9465e257e7eef",
+      "listing-1a804fd823ae406b57c433cf": "pair-e311cd2a0e9c51f95bac5b2f",
+      "listing-262b2567cb84856b7dec0803": "pair-0fe2607c7cd3b4e1c238a172",
+      "listing-2d45f6a38e9a142214b2b4a6": "pair-9fe8db921c1ed60f5e7edfcd",
+      "listing-2ef6484c9f992d70a515cdda": "pair-4b38e10f1b31a092f12fd611",
+      "listing-35ea0f6945fa6516a70d7e57": "pair-07b6d32dae5e89f5ddea530c",
+      "listing-3df8389bc9b7b6bcd2200f50": "pair-536100ef4f2b5edb4817f189",
+      "listing-474f56e4a73a71249f73082d": "pair-0ba2011a55c770dc64ea80bb",
+      "listing-4968f1730b18accaf00c8447": "pair-15bd8034d224e1ff5d80fa9b",
+      "listing-4c2ca9f0f15dcec9a72b229e": "pair-d2fac16f16422ba4c0dfedc5",
+      "listing-4dbf384395bf68b6fa225d89": "pair-c6803194dc78445756403076",
+      "listing-5252c819e372f70a798462de": "pair-b40ae08133a104ce61113ae5",
+      "listing-6185e7f5c54e80df6fd86e59": "pair-a0061c4379d8eb3a14d01de0",
+      "listing-61e51929a32f4b7865113b6d": "pair-66d0a357f11dc4e7bf325221",
+      "listing-6637e83cde818e3a25a8db6b": "pair-91fc7a89a2e97394c9608787",
+      "listing-6d84072765d358778deeb344": "pair-c934bbaeb2445af6e8b439e2",
+      "listing-859678e59614ca283ebce0d1": "pair-3862dd8061060baf43236de2",
+      "listing-91b5071f6af1c67da9d22a80": "pair-44f6916ba46808585f0080eb",
+      "listing-9a548d6d541368aed571f044": "pair-7acffbdc23fc8a2a0e4d4da7",
+      "listing-a0b09211e74901576114d187": "pair-6f4d70ff94c0f8c6c170121d",
+      "listing-a2a9717056743fdb77ea93e8": "pair-3c68ac53d122a278e6416ea1",
+      "listing-a2cd7675b5531709c6a35468": "pair-5e6af83d19e56a17bc48c266",
+      "listing-a8b4962b89011616d2bdb6ff": "pair-d71bbd55a1fd6adf3bd42985",
+      "listing-a8e3233a5e1ff77f80082381": "pair-2669c34ac349c666ad01fa55",
+      "listing-ac516fb867cad34dccb5f474": "pair-805ce65da58402d394ff1397",
+      "listing-b7db1b1d95b1ce9bac6b1633": "pair-29dbef675f8b58ec46f7b2a9",
+      "listing-b8e9d0139c9e533ecd899e90": "pair-c47260ed4997ff923275784c",
+      "listing-bfb42504200ee024530bf5e0": "pair-9597f0a937df2784fb92aef6",
+      "listing-c0b4fe690711498c0f371ad5": "pair-bd3713307596d97a069bc012",
+      "listing-c3bfb5af52348cb7dab0ea39": "pair-6f7f99938c220e1610575c8b",
+      "listing-c3d191852c9a523fb7aca791": "pair-6cec05f05a92183d923bc624",
+      "listing-c483da309d52cfb982accc99": "pair-997f583b5d5c0a6a1aa8ea20",
+      "listing-cc1b5686fccbbf60f9fede8e": "pair-28daac9550ad3e71f8771c0d",
+      "listing-cc7167b6e457dfc1019b13ab": "pair-88fdbda487b4e7abc50c2ba5",
+      "listing-df9ef0f8d00d81ceebe6b066": "pair-5fc35ff2ca34105abc682cee",
+      "listing-e3376b461eefed9ff5a7222c": "pair-906dcad5fb25fab66d6ed035",
+      "listing-e6a7995cbab16a0b4a586308": "pair-5548b81cd507166558bad15b",
+      "listing-f806c4e27d277a9d399dbc87": "pair-d705a15efb766ee843aa92bf",
+      "listing-fe5339ea1a7560e7864403d0": "pair-e297b241f7f6ec4723832026"
+    },
+    "nominations_complete": true,
+    "partition": "final_held_out",
+    "presentation_mapping_INTERNAL": [
+      {
+        "pair_id": "pair-997f583b5d5c0a6a1aa8ea20",
+        "presentation_id": "presentation-4336c71b53676843423261b9",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-0ba2011a55c770dc64ea80bb",
+        "presentation_id": "presentation-a42aab9abf0507a08ec858a9",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-66d0a357f11dc4e7bf325221",
+        "presentation_id": "presentation-6190924b6ab6a75a3041b1fc",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-5548b81cd507166558bad15b",
+        "presentation_id": "presentation-df48d1a83ede5dfcfbf91157",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-88fdbda487b4e7abc50c2ba5",
+        "presentation_id": "presentation-7c9f73de561aac2dfa3db622",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-568d4d3b963457f218ade777",
+        "presentation_id": "presentation-7624b6ea6df0ea468b6e3737",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d71bbd55a1fd6adf3bd42985",
+        "presentation_id": "presentation-67b88e8cc11ed0236d42f433",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c4197d50ae2586f0866f61b1",
+        "presentation_id": "presentation-4fcd6b3b0fd15639a38c36dc",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9fe8db921c1ed60f5e7edfcd",
+        "presentation_id": "presentation-2941652140d5467c55307b17",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-3e4297f13af168e3e1dc9259",
+        "presentation_id": "presentation-6cab5203851cbbf3221fe848",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-3c68ac53d122a278e6416ea1",
+        "presentation_id": "presentation-8b26b7957d73941083818b3b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-bd3713307596d97a069bc012",
+        "presentation_id": "presentation-ef3fe515d130efa53e51194c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-805ce65da58402d394ff1397",
+        "presentation_id": "presentation-5b499a316d8771258d3bc374",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-0fe2607c7cd3b4e1c238a172",
+        "presentation_id": "presentation-136f6800e771b21678379f0b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9597f0a937df2784fb92aef6",
+        "presentation_id": "presentation-163829dd63412480ed3cf304",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-15bd8034d224e1ff5d80fa9b",
+        "presentation_id": "presentation-79a4f044bced50e5413a1ba2",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-7acffbdc23fc8a2a0e4d4da7",
+        "presentation_id": "presentation-967d6170671d687cc5e3d959",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-906dcad5fb25fab66d6ed035",
+        "presentation_id": "presentation-bc66187ced60461258c07f2b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-ba2fb910cbb4165e083ec744",
+        "presentation_id": "presentation-0835b2c44b58c13cf940b2b1",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-4b38e10f1b31a092f12fd611",
+        "presentation_id": "presentation-4310c15518a5ceb47683b984",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-02cc9f07ca5b67aeb779878a",
+        "presentation_id": "presentation-3d6ac8d2a9df377fee5a28e7",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-536100ef4f2b5edb4817f189",
+        "presentation_id": "presentation-9e55c6879edda6acfae715ac",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c47260ed4997ff923275784c",
+        "presentation_id": "presentation-d1abcdb98ae0a5f31d752635",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-91fc7a89a2e97394c9608787",
+        "presentation_id": "presentation-ab4bc07c021cfec3e4621dfa",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e0f1a75777e9465e257e7eef",
+        "presentation_id": "presentation-8f5d922e502f32862f9a1d8b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-3862dd8061060baf43236de2",
+        "presentation_id": "presentation-dbc7a2f341879f4ba4b83869",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-5fc35ff2ca34105abc682cee",
+        "presentation_id": "presentation-ac426d8eb9abdd858e172ece",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-b40ae08133a104ce61113ae5",
+        "presentation_id": "presentation-4a0c0be2f2556431b406ee15",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d705a15efb766ee843aa92bf",
+        "presentation_id": "presentation-9f15e7d47182314d9577db6a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-29dbef675f8b58ec46f7b2a9",
+        "presentation_id": "presentation-0ff3cb8210da17e0b226f1be",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c6803194dc78445756403076",
+        "presentation_id": "presentation-e0076008c79b3130ef1ebc6d",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9572eb6e6e995b2c7f315dfc",
+        "presentation_id": "presentation-acf8aaa114b65424a133df75",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-fb1cb17643ebb306dd6c83a6",
+        "presentation_id": "presentation-7399eeff8441b71a816f1f22",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-28daac9550ad3e71f8771c0d",
+        "presentation_id": "presentation-c08a96bd704111fba2f721d5",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-a5a9c39c21abf039acc43b02",
+        "presentation_id": "presentation-c3cae95cd6adffc52fec51bf",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-90194d153d794ad3a830f3ea",
+        "presentation_id": "presentation-af41a2fbd928700669baa9ad",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-a0061c4379d8eb3a14d01de0",
+        "presentation_id": "presentation-8487ad0e52a86a0369c496bc",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-6cec05f05a92183d923bc624",
+        "presentation_id": "presentation-f37ab497cb5655a7ee1f8451",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-44f6916ba46808585f0080eb",
+        "presentation_id": "presentation-63af7cf0266282f896dd041b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e297b241f7f6ec4723832026",
+        "presentation_id": "presentation-1a4fd4a99a75aecdbddeb13d",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-07b6d32dae5e89f5ddea530c",
+        "presentation_id": "presentation-d97f865af0dc9af99340bf4d",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-b727d2a5a089b20cb89f3dfc",
+        "presentation_id": "presentation-2b4c1c4399f659e6633f2a4b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-80f675f0992d8bc1916f8785",
+        "presentation_id": "presentation-7d6babf31f73a70a19ac488c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-5e6af83d19e56a17bc48c266",
+        "presentation_id": "presentation-195344b16b24edff92608c86",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-2669c34ac349c666ad01fa55",
+        "presentation_id": "presentation-3a6b23743e2597a6d17f5729",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-6f4d70ff94c0f8c6c170121d",
+        "presentation_id": "presentation-93b0a9e22510fbf25b6b1fde",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-6f7f99938c220e1610575c8b",
+        "presentation_id": "presentation-a7cb59c4b5b67348cca99d03",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d2fac16f16422ba4c0dfedc5",
+        "presentation_id": "presentation-3fa67685e9044188ddc92bb9",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c934bbaeb2445af6e8b439e2",
+        "presentation_id": "presentation-067aaa8d81ac252937683321",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e311cd2a0e9c51f95bac5b2f",
+        "presentation_id": "presentation-6f9fb60deb6b5e044a778fe2",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d71bbd55a1fd6adf3bd42985",
+        "presentation_id": "presentation-bcd0c6895f1c02978c6fcf21",
+        "repeat": true
+      }
+    ],
+    "presentation_preview": [
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-4336c71b53676843423261b9",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 610.0,
+          "asking_rent_bdt": 11500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-a42aab9abf0507a08ec858a9",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Parking"
+          ],
+          "area_sqft": 415.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-6190924b6ab6a75a3041b1fc",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-df48d1a83ede5dfcfbf91157",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Generator",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 485.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-7c9f73de561aac2dfa3db622",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Rooftop Access"
+          ],
+          "area_sqft": 930.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Banani",
+          "furnishing_status": "furnished",
+          "model_micro_area": "Banani",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-7624b6ea6df0ea468b6e3737",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 530.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-67b88e8cc11ed0236d42f433",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 1060.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-4fcd6b3b0fd15639a38c36dc",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-2941652140d5467c55307b17",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-6cab5203851cbbf3221fe848",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 605.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-8b26b7957d73941083818b3b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Parking"
+          ],
+          "area_sqft": 535.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-ef3fe515d130efa53e51194c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Parking"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-5b499a316d8771258d3bc374",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-136f6800e771b21678379f0b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Parking"
+          ],
+          "area_sqft": 645.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-163829dd63412480ed3cf304",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 430.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-79a4f044bced50e5413a1ba2",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 530.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-967d6170671d687cc5e3d959",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Gas Connection",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-bc66187ced60461258c07f2b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-0835b2c44b58c13cf940b2b1",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 695.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-4310c15518a5ceb47683b984",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 580.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-3d6ac8d2a9df377fee5a28e7",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 1030.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-9e55c6879edda6acfae715ac",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-d1abcdb98ae0a5f31d752635",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "Gas Connection",
+            "Security Guard"
+          ],
+          "area_sqft": 765.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-ab4bc07c021cfec3e4621dfa",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 540.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-8f5d922e502f32862f9a1d8b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Parking"
+          ],
+          "area_sqft": 1050.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-dbc7a2f341879f4ba4b83869",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Generator"
+          ],
+          "area_sqft": 490.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-ac426d8eb9abdd858e172ece",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 445.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-4a0c0be2f2556431b406ee15",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Rooftop Access"
+          ],
+          "area_sqft": 380.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-9f15e7d47182314d9577db6a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Generator"
+          ],
+          "area_sqft": 745.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Gulshan",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-0ff3cb8210da17e0b226f1be",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony"
+          ],
+          "area_sqft": 620.0,
+          "asking_rent_bdt": 11500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-e0076008c79b3130ef1ebc6d",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Parking"
+          ],
+          "area_sqft": 1250.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 3,
+          "bedrooms": 3,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-acf8aaa114b65424a133df75",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 690.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-7399eeff8441b71a816f1f22",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 1225.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 3,
+          "bedrooms": 3,
+          "broad_area": "Uttara",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-c08a96bd704111fba2f721d5",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Generator",
+            "Parking"
+          ],
+          "area_sqft": 950.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Gulshan",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-c3cae95cd6adffc52fec51bf",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 1045.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-af41a2fbd928700669baa9ad",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-8487ad0e52a86a0369c496bc",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 990.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-f37ab497cb5655a7ee1f8451",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 685.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-63af7cf0266282f896dd041b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-1a4fd4a99a75aecdbddeb13d",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 410.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-d97f865af0dc9af99340bf4d",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 995.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-2b4c1c4399f659e6633f2a4b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Gas Connection"
+          ],
+          "area_sqft": 755.0,
+          "asking_rent_bdt": 15500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-7d6babf31f73a70a19ac488c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 755.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-195344b16b24edff92608c86",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 725.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-3a6b23743e2597a6d17f5729",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 575.0,
+          "asking_rent_bdt": 7500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-93b0a9e22510fbf25b6b1fde",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator"
+          ],
+          "area_sqft": 520.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-a7cb59c4b5b67348cca99d03",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 815.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-3fa67685e9044188ddc92bb9",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 605.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-067aaa8d81ac252937683321",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Rooftop Access"
+          ],
+          "area_sqft": 795.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Gulshan",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-6f9fb60deb6b5e044a778fe2",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 530.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-bcd0c6895f1c02978c6fcf21",
+        "task": "dwelling_suitability_without_commute"
+      }
+    ],
+    "profile_id": "tenant-06-12",
+    "records": [
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 580.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-047d8ab28910220728405fd1",
+        "pair_id": "pair-02cc9f07ca5b67aeb779878a",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 410.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-35ea0f6945fa6516a70d7e57",
+        "pair_id": "pair-07b6d32dae5e89f5ddea530c",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 610.0,
+          "asking_rent_bdt": 11500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-474f56e4a73a71249f73082d",
+        "pair_id": "pair-0ba2011a55c770dc64ea80bb",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-262b2567cb84856b7dec0803",
+        "pair_id": "pair-0fe2607c7cd3b4e1c238a172",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 430.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-4968f1730b18accaf00c8447",
+        "pair_id": "pair-15bd8034d224e1ff5d80fa9b",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 725.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-a8e3233a5e1ff77f80082381",
+        "pair_id": "pair-2669c34ac349c666ad01fa55",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 1225.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 3,
+          "bedrooms": 3,
+          "broad_area": "Uttara",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-cc1b5686fccbbf60f9fede8e",
+        "pair_id": "pair-28daac9550ad3e71f8771c0d",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Generator"
+          ],
+          "area_sqft": 745.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Gulshan",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-b7db1b1d95b1ce9bac6b1633",
+        "pair_id": "pair-29dbef675f8b58ec46f7b2a9",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Parking"
+          ],
+          "area_sqft": 1050.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-859678e59614ca283ebce0d1",
+        "pair_id": "pair-3862dd8061060baf43236de2",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 605.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-a2a9717056743fdb77ea93e8",
+        "pair_id": "pair-3c68ac53d122a278e6416ea1",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-0cbf336f4a215feeff28fb92",
+        "pair_id": "pair-3e4297f13af168e3e1dc9259",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 685.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-91b5071f6af1c67da9d22a80",
+        "pair_id": "pair-44f6916ba46808585f0080eb",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 695.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-2ef6484c9f992d70a515cdda",
+        "pair_id": "pair-4b38e10f1b31a092f12fd611",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 1030.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-3df8389bc9b7b6bcd2200f50",
+        "pair_id": "pair-536100ef4f2b5edb4817f189",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-e6a7995cbab16a0b4a586308",
+        "pair_id": "pair-5548b81cd507166558bad15b",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Rooftop Access"
+          ],
+          "area_sqft": 930.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Banani",
+          "furnishing_status": "furnished",
+          "model_micro_area": "Banani",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-0a993541961abc96ff7897df",
+        "pair_id": "pair-568d4d3b963457f218ade777",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 755.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-a2cd7675b5531709c6a35468",
+        "pair_id": "pair-5e6af83d19e56a17bc48c266",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Generator"
+          ],
+          "area_sqft": 490.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-df9ef0f8d00d81ceebe6b066",
+        "pair_id": "pair-5fc35ff2ca34105abc682cee",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Parking"
+          ],
+          "area_sqft": 415.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-61e51929a32f4b7865113b6d",
+        "pair_id": "pair-66d0a357f11dc4e7bf325221",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 990.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-c3d191852c9a523fb7aca791",
+        "pair_id": "pair-6cec05f05a92183d923bc624",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 575.0,
+          "asking_rent_bdt": 7500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-a0b09211e74901576114d187",
+        "pair_id": "pair-6f4d70ff94c0f8c6c170121d",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator"
+          ],
+          "area_sqft": 520.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-c3bfb5af52348cb7dab0ea39",
+        "pair_id": "pair-6f7f99938c220e1610575c8b",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 530.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-9a548d6d541368aed571f044",
+        "pair_id": "pair-7acffbdc23fc8a2a0e4d4da7",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Parking"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-ac516fb867cad34dccb5f474",
+        "pair_id": "pair-805ce65da58402d394ff1397",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Gas Connection"
+          ],
+          "area_sqft": 755.0,
+          "asking_rent_bdt": 15500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-151b1da82dd6e8fb0b319ebf",
+        "pair_id": "pair-80f675f0992d8bc1916f8785",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Generator",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 485.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-cc7167b6e457dfc1019b13ab",
+        "pair_id": "pair-88fdbda487b4e7abc50c2ba5",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 1045.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-015ff13eb03a1885f514fe3c",
+        "pair_id": "pair-90194d153d794ad3a830f3ea",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Gas Connection",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-e3376b461eefed9ff5a7222c",
+        "pair_id": "pair-906dcad5fb25fab66d6ed035",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "Gas Connection",
+            "Security Guard"
+          ],
+          "area_sqft": 765.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-6637e83cde818e3a25a8db6b",
+        "pair_id": "pair-91fc7a89a2e97394c9608787",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Parking"
+          ],
+          "area_sqft": 1250.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 3,
+          "bedrooms": 3,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-04db02870a5b1b281d360dab",
+        "pair_id": "pair-9572eb6e6e995b2c7f315dfc",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Parking"
+          ],
+          "area_sqft": 645.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-bfb42504200ee024530bf5e0",
+        "pair_id": "pair-9597f0a937df2784fb92aef6",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-c483da309d52cfb982accc99",
+        "pair_id": "pair-997f583b5d5c0a6a1aa8ea20",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-2d45f6a38e9a142214b2b4a6",
+        "pair_id": "pair-9fe8db921c1ed60f5e7edfcd",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-6185e7f5c54e80df6fd86e59",
+        "pair_id": "pair-a0061c4379d8eb3a14d01de0",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Generator",
+            "Parking"
+          ],
+          "area_sqft": 950.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Gulshan",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-0add939bc3a1ab1f86579a5b",
+        "pair_id": "pair-a5a9c39c21abf039acc43b02",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 445.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-5252c819e372f70a798462de",
+        "pair_id": "pair-b40ae08133a104ce61113ae5",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 995.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-0f4978a0af5a8276f2d906a3",
+        "pair_id": "pair-b727d2a5a089b20cb89f3dfc",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-169e85ccf78c607b352b7de1",
+        "pair_id": "pair-ba2fb910cbb4165e083ec744",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Parking"
+          ],
+          "area_sqft": 535.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-c0b4fe690711498c0f371ad5",
+        "pair_id": "pair-bd3713307596d97a069bc012",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 1060.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-1007fa5bdfdd460677141232",
+        "pair_id": "pair-c4197d50ae2586f0866f61b1",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-b8e9d0139c9e533ecd899e90",
+        "pair_id": "pair-c47260ed4997ff923275784c",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony"
+          ],
+          "area_sqft": 620.0,
+          "asking_rent_bdt": 11500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-4dbf384395bf68b6fa225d89",
+        "pair_id": "pair-c6803194dc78445756403076",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 605.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-6d84072765d358778deeb344",
+        "pair_id": "pair-c934bbaeb2445af6e8b439e2",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 815.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-4c2ca9f0f15dcec9a72b229e",
+        "pair_id": "pair-d2fac16f16422ba4c0dfedc5",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "Rooftop Access"
+          ],
+          "area_sqft": 380.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-f806c4e27d277a9d399dbc87",
+        "pair_id": "pair-d705a15efb766ee843aa92bf",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 530.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-a8b4962b89011616d2bdb6ff",
+        "pair_id": "pair-d71bbd55a1fd6adf3bd42985",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 540.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-19491fb7c99f922713ba7332",
+        "pair_id": "pair-e0f1a75777e9465e257e7eef",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block C",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-fe5339ea1a7560e7864403d0",
+        "pair_id": "pair-e297b241f7f6ec4723832026",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Rooftop Access"
+          ],
+          "area_sqft": 795.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Gulshan",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-1a804fd823ae406b57c433cf",
+        "pair_id": "pair-e311cd2a0e9c51f95bac5b2f",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Mohammadpur",
+          "micro_area": "Tajmahal Road"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 690.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-12-01",
+          "furnishing_statuses": [
+            "semi_furnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 17500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": null,
+          "must_have_amenities": [
+            "Balcony"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking",
+            "CCTV"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 700.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-046643d73880f4161bcc9833",
+        "pair_id": "pair-fb1cb17643ebb306dd6c83a6",
+        "profile_id": "tenant-06-12",
+        "task": "dwelling_suitability_without_commute"
+      }
+    ]
+  },
+  "payload_sha256": "6574b55d1e80b03a9342ecb8f18c1c8d3cb284d024480302f095d8f10466179a"
+}

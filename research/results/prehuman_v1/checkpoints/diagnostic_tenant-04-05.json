@@ -1,0 +1,115 @@
+{
+  "binding": "914d25ffc008f64dee1a8d08feb0b8503ba7b818179f46a77ccd4148c85168a3",
+  "payload": {
+    "ablations": [
+      {
+        "mean_absolute_score_change": 0.08425413410119295,
+        "order_changed": true,
+        "same_knn_membership": true,
+        "top10_jaccard": 1.0,
+        "variant": "NR_NO_RENT_FAIRNESS_v1"
+      },
+      {
+        "mean_absolute_score_change": 0.12262262443438918,
+        "order_changed": false,
+        "same_knn_membership": true,
+        "top10_jaccard": 1.0,
+        "variant": "NR_NO_AMENITIES_v1"
+      }
+    ],
+    "family": "hospital_access",
+    "knn_reduction_fraction": 0.9418604651162791,
+    "methods": {
+      "NR_AREA_FIRST_v1": {
+        "eligible": 172,
+        "returned": 10,
+        "seconds": [
+          0.07791579992044717,
+          0.07369870005641133,
+          0.040074899909086525
+        ],
+        "sha256": "7a4dcc2bf66a8ef395696a41c35a42d8326ae99c5f2afb63e6d6591cb56415c4"
+      },
+      "NR_FILTER_v1": {
+        "eligible": 172,
+        "returned": 10,
+        "seconds": [
+          0.03767280001193285,
+          0.03019209997728467,
+          0.029619900044053793
+        ],
+        "sha256": "6390d62bec9ad432a77ca2ec8f93b6f2e70f7894ba5c87109d8ac3b5d7043128"
+      },
+      "NR_HYBRID_v1": {
+        "eligible": 172,
+        "returned": 10,
+        "seconds": [
+          0.04419479996431619,
+          0.03947750001680106,
+          0.039086699951440096
+        ],
+        "sha256": "4e6a73478512d5c95308408c53823c57b85962043c6c8a67dbc8cb57fcd7a41d"
+      },
+      "NR_KNN_v1": {
+        "eligible": 172,
+        "returned": 10,
+        "seconds": [
+          0.037697299965657294,
+          0.03838639997411519,
+          0.03640480001922697
+        ],
+        "sha256": "2543a41be5152f1e8f576994ab8430140ac20938ced935ef6c68c01da81c1ec3"
+      },
+      "NR_RANDOM_v1": {
+        "eligible": 172,
+        "returned": 10,
+        "seconds": [
+          0.03522920003160834,
+          0.029771900037303567,
+          0.041204200009815395
+        ],
+        "sha256": "0f4f7a61f3306d74fcc1f9ba801680f4f425a6eb349c43cfa593d52af68cdbdb"
+      },
+      "NR_WSM_v1": {
+        "eligible": 172,
+        "returned": 10,
+        "seconds": [
+          0.04820969991851598,
+          0.0471473999787122,
+          0.08193630003370345
+        ],
+        "sha256": "93cd8e5dccf17507234451b6da82791174f7925c440bf27edc0cab572364f730"
+      }
+    },
+    "partition": "development",
+    "perturbations": [
+      {
+        "eligible": 166,
+        "factor": 0.95,
+        "kind": "budget",
+        "top10_jaccard": 1.0
+      },
+      {
+        "eligible": 172,
+        "factor": 1.05,
+        "kind": "budget",
+        "top10_jaccard": 1.0
+      },
+      {
+        "k": 5,
+        "kind": "k",
+        "selected": 5,
+        "top10_jaccard": 0.5
+      },
+      {
+        "k": 15,
+        "kind": "k",
+        "selected": 15,
+        "top10_jaccard": 0.42857142857142855
+      }
+    ],
+    "profile_id": "tenant-04-05",
+    "relevance_effectiveness_computed": false
+  },
+  "payload_sha256": "25317e970d98199d2d248e80ed679335c2d3450ac305914427cf21ec156659c0"
+}

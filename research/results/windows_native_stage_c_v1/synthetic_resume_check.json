@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\DhakaNest\\research\\routing\\windows_native\\runtime\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "research.routing.windows_native.synthetic_demo",
+    "D:\\DhakaNest\\research\\routing\\windows_native\\runtime\\windows_native_stage_c_v1"
+  ],
+  "cwd": "D:\\DhakaNest",
+  "elapsed_seconds": 1.2339999999385327,
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "{\"graph_sha256\": \"9187c375a6c1345d9471ba16d3092a878aee32ae1a321c946e2cd9b841414b35\", \"logical_pairs\": 3, \"memory\": {\"minimum_available_physical_bytes\": 876187648, \"monitor_failure\": null, \"peak_process_working_bytes\": 80875520, \"synthetic_bounded_exemption\": true}, \"physical_pairs\": 3, \"provenance\": {\"complete\": true, \"counts\": {\"node\": 4, \"relation\": 1, \"way\": 3}, \"coverage_uncertain\": false, \"exclusions\": {}, \"format\": \".pbf\", \"source_bytes\": 409, \"source_sha256\": \"bdbec7b818b46cea7974e186236995c49cd1b0611dd5724f0804fd377801b13e\", \"source_type\": \"synthetic_fixture\", \"unsupported\": []}, \"real_benchmark_measurements_created\": 0, \"result_sha256\": \"47cf6fb12a7518192b9362f9b5672069e31d608387ff81313a3267182657307b\", \"resumption_identical\": true, \"source_sha256\": \"bdbec7b818b46cea7974e186236995c49cd1b0611dd5724f0804fd377801b13e\", \"statuses\": {\"physical-0a2231e59c47af1e25d55066ccbb77361dbb0df47f330acbbf3bdd6ce0f72cde\": \"success\", \"physical-45c62ed5382b760ed6c625d12ca85afb902d18a87d6ed775d7e3f30bb4c0ae94\": \"success\", \"physical-bfebe82f04e9849520c4725421b9e366b853a2d1f594c17ff2d9d1b6784fd6dd\": \"no_route_in_modeled_network\"}}\n"
+}

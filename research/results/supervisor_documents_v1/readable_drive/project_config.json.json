@@ -1,0 +1,4 @@
+{
+  "content": "{\n  \"project_name\": \"DhakaNest\",\n  \"model_domain\": \"monthly_rent_prediction\",\n  \"currency\": \"BDT\",\n  \"random_state\": 42,\n  \"train_ratio\": 0.7,\n  \"validation_ratio\": 0.15,\n  \"test_ratio\": 0.15,\n  \"raw_dataset\": \"houserentdhaka.csv\",\n  \"feature_columns\": [\n    \"broad_area\",\n    \"model_micro_area\",\n    \"area_sqft\",\n    \"bedrooms\",\n    \"bathrooms\"\n  ],\n  \"target_column\": \"base_rent_bdt\",\n  \"candidate_models\": [\n    \"random_forest\",\n    \"xgboost\",\n    \"catboost\"\n  ],\n  \"regression_metrics\": [\n    \"MAE\",\n    \"RMSE\",\n    \"R2\",\n    \"MAPE\",\n    \"Median Absolute Error\",\n    \"P90 Absolute Error\"\n  ]\n}",
+  "source_url": "https://drive.google.com/file/d/1xfDG8WcfhgiNLNZS3DEjuvByW0t-KkUm/view?usp=drivesdk"
+}

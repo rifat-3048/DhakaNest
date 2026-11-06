@@ -1,0 +1,42 @@
+[
+  {
+    "mae_bdt": "1309.9519314002632",
+    "mape_percent": "10.87900605310218",
+    "median_absolute_error_bdt": "1018.3985668704536",
+    "p90_absolute_error_bdt": "2840.659032149916",
+    "r2": "0.19549354608219316",
+    "record_count": "917",
+    "rmse_bdt": "1743.4374476509074",
+    "segment": "below_15000"
+  },
+  {
+    "mae_bdt": "2394.2254526834918",
+    "mape_percent": "11.264660159288498",
+    "median_absolute_error_bdt": "1879.160747256843",
+    "p90_absolute_error_bdt": "5020.330200058369",
+    "r2": "0.36510540700983896",
+    "record_count": "1065",
+    "rmse_bdt": "3269.083632847796",
+    "segment": "15000_to_30000"
+  },
+  {
+    "mae_bdt": "6618.4200121779395",
+    "mape_percent": "15.263128085570916",
+    "median_absolute_error_bdt": "4976.87857472217",
+    "p90_absolute_error_bdt": "13732.609227698247",
+    "r2": "-0.1740398906059033",
+    "record_count": "237",
+    "rmse_bdt": "9088.16701088113",
+    "segment": "30001_to_60000"
+  },
+  {
+    "mae_bdt": "27737.612246951678",
+    "mape_percent": "22.70672060993334",
+    "median_absolute_error_bdt": "18785.0692818861",
+    "p90_absolute_error_bdt": "67499.46197526061",
+    "r2": "0.7333353550435358",
+    "record_count": "72",
+    "rmse_bdt": "37443.55550550726",
+    "segment": "above_60000"
+  }
+]

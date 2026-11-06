@@ -1,0 +1,27 @@
+{
+  "interpretation": "Derived DRAFT overlay only; raw routes/entities/stored assessments remain in original files",
+  "raw_ors_checksum_manifest": "17b9992a3d3255107659e753785f2f5ebeac50f4b7ef370014f1221d4fd80a04",
+  "raw_ors_overlay": "research/results/ors_commute_acquisition_v2",
+  "references_not_regenerated": {
+    "annotation_pool.json": {
+      "path": "research/datasets/benchmark_v1_1/annotation_pool.json",
+      "sha256": "2c44656c5f9af8b889c6d33ba6fd7eea89d8c97372ec8270c3a5ee570d0f0417"
+    },
+    "destinations.json": {
+      "path": "research/datasets/benchmark_v1_1/destinations.json",
+      "sha256": "3ecf6f17f8dbf825db104a6e7c9bed0251a63792cad5700bb9602230e26f5067"
+    },
+    "profile_splits.json": {
+      "path": "research/datasets/benchmark_v1_1/profile_splits.json",
+      "sha256": "436db467c704f0d605af162057cc8a240888c457f0d4e3864dc48a0cd2d67aac"
+    },
+    "properties.json": {
+      "path": "research/datasets/benchmark_v1_1/properties.json",
+      "sha256": "f2e9c079260a58ba7440768734182e1ae27143550e6abcc2c11b17583ad51356"
+    },
+    "tenant_profiles.json": {
+      "path": "research/datasets/benchmark_v1_1/tenant_profiles.json",
+      "sha256": "6adf378fd5174e27bc5ef0a8b567c469d879ef8905e81d08ba53cfe1a057b1b8"
+    }
+  }
+}

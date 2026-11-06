@@ -1,0 +1,20 @@
+{
+  "child_memory": {
+    "available_bytes": 1008185344,
+    "peak_working_bytes": 214220800,
+    "total_bytes": 8344559616,
+    "working_bytes": 190988288
+  },
+  "modules": [
+    "research.nohuman_stage21.tests",
+    "research.nohuman_stage2.tests",
+    "research.nohuman_stage1.tests",
+    "research.ors_qc_resolution.tests",
+    "research.ors_integration.comparator_tests"
+  ],
+  "returncode": 0,
+  "seconds": 4.891000000061467,
+  "stderr": ".........................................................................................\n----------------------------------------------------------------------\nRan 89 tests in 2.319s\n\nOK\n",
+  "stdout": "STAGE21_MEMORY {\"total_bytes\": 8344559616, \"available_bytes\": 1008185344, \"working_bytes\": 190988288, \"peak_working_bytes\": 214220800}\n",
+  "tests": 89
+}

@@ -1,0 +1,564 @@
+{
+  "additional_api_requests": 0,
+  "affected_pairs_union": 2717,
+  "destination_offsets": {
+    "max_meters": 20.31,
+    "median_meters": 13.9,
+    "min_meters": 3.15,
+    "missing": 1,
+    "over_150m": 0,
+    "p95_nearest_rank_meters": 20.31,
+    "reported": 11,
+    "unique": 12
+  },
+  "large_offset_diagnosis": "Provider-reported offset at unmodified synthetic coordinates, not dropped metadata or mapping defect; real property suitability cannot be established locally",
+  "large_offset_listings": [
+    {
+      "listing_id": "listing-016018d37479ee8f5bdfa0d8",
+      "route_keys": [
+        "physical-588090ddc153098c54f0e5c758d7b1ddd9fe0ba1ce4591a2027c2d2ea5b3a4ec",
+        "physical-fe4757103cefdf536bfd6377bcbb2af9afe358e93ce8f73aa18b6dce8573a3a5",
+        "physical-66d97a567a855535da0fe39316b837421b34d7192bb76d061dc0bdbeb49c3584",
+        "physical-1f804f51110bf488865442e843618d20cb9d66fbfa33cac6229006f077c4ad4b",
+        "physical-d82d23bdfdc9bbc5637dd6726585a825e134f14d56562eb1d6c3c887c33faa45",
+        "physical-cab0e59722faa31286eba28046bb50ba83769568605ec9956b6b849450b3c005",
+        "physical-c8d359b0e306c69e7ffe21ba262aee555b1a9aa7092dc7294fe66ee331722bcb",
+        "physical-2d8c3fd1c9b040d56a4f464fd5be16b44030e1a406359b494d352f48b65665cb",
+        "physical-ccedcb4f07bd81ad6a93220f15494fb85cb913972504243a8f08b064da19c567",
+        "physical-8bce6b8aa22a0c384ae4f14129bed89db3bc2446c2f29f54a809a681823fdef1",
+        "physical-f110d285bae3740f554f6a3352438393408ed5c10f6c526d315262e5abb8fbf3",
+        "physical-76c9cc943aadbb5638d7b594f6a71d2b75530d2104b6021e1e78995771742a7f"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 184.87
+      }
+    },
+    {
+      "listing_id": "listing-0650abc43d61f3a7866f97ae",
+      "route_keys": [
+        "physical-215d8c2819ed151b61f9ce44a321df50fd00505d34a20498018629d9854f25fc",
+        "physical-084011094db082331bb7456cfddc513624a126c15c9319d1cde27aca69654ff9",
+        "physical-ac9aa86769449c45f49a500abcff9be0fae256fde35ba2a0d488579ace2479bb",
+        "physical-98e701b6e61538b092e26f2a931d4692ccb17c1b66e994503a10c0d5e3cc6a25",
+        "physical-90ccb67d5a10483c8f041f66b20f1d9cafb1b10d093535c681b939549d7b4b66",
+        "physical-fa9ecb78211bcddea88a738d9c50ea65f982f816a10ad41384980b9963ca3117",
+        "physical-7d4a3fbb028c0af2cd12dbf6bd8abfefe5077aafbe41a3f997f465f77edf421f",
+        "physical-acdd496f568183920c1d48e933668907b21151b41fced582392c22670e77885c",
+        "physical-6793eb390e26eee6cbe000b367782ac10aa01cd3616d4717815bc347b80a83c6",
+        "physical-2bd78c424355bc2bede8158de7d19e59187a78cc55c031d4d551611847e7378e",
+        "physical-9598a3875c0ee8b779302d27cde711851380b269adfa67e7eb14877ad13e21ef",
+        "physical-968d69946ee77bc2d7b5c7328cc856bb5197b0ec69be5c721ddb593be07260fb"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 176.93
+      }
+    },
+    {
+      "listing_id": "listing-169e85ccf78c607b352b7de1",
+      "route_keys": [
+        "physical-7c4c452d0bf05ab24a35ccfddb46d38e16f51e946b1e1d11bd1ee2e817c80544",
+        "physical-ee1273376445d7099db52226b9f1bddbdbb6a3bb8665654889b424ef04a3dcd2",
+        "physical-147251cb8ebedd586fe05832742ab061dc11a7484aab90bc6ccb01916a8b855e",
+        "physical-5048e55b88bf6a42efbc47243a8db20f5ffade58b89166eb970fe798aafa5afb",
+        "physical-9481bc5d1ee20b442542b86b7cc7a8f9cd9aa31f2aae6f2382a1a4c428d63bc1",
+        "physical-23892b62df484c68e651485de4ad85d155d538b8477296465ba2b659f22c483d",
+        "physical-073820cee06f75a1d4da0037b7b22b103cfbff133905f452daa857d392641fe4",
+        "physical-529f4983123fc3ec4e7fc793c439f776303c72c5a40b857f808791a6c18928ea",
+        "physical-42fdd5316e447ce432c1728c0dc3aad36d14fa567070d4521138b886999382d9",
+        "physical-41e7cf02a180fc0c8ab5dbe7cf39d758db97789c2bc6f088d7f0df3deeb74093",
+        "physical-4820e8dc0e79f8fe527d025fee62d28175287713d2d13b305ccce5c164e907d6",
+        "physical-e9a6dadd3bcb268e0627e604939b0be0642636eb3915c879dcaf40506c0fa2d2"
+      ],
+      "source_snap": {
+        "location": [
+          90.426745,
+          23.82506
+        ],
+        "snapped_distance": 175.08
+      }
+    },
+    {
+      "listing_id": "listing-1f6db1c9352cb0183fcbaedb",
+      "route_keys": [
+        "physical-677c7030cb9cd45fb34300f327992338542b3ee51e2691e3d2776f63586ed741",
+        "physical-49c71a1b2598aecfef4a835cfe1ec667e40fcb0921741c0262d5fab46634c452",
+        "physical-fd90d40f231c86505c9f5767c34f647e43f9db95314d337d9cf9a5f4ef2bfd2e",
+        "physical-7924ca927b875e5f79e3059890909b1a725dc3b7ffd9347928e9c6869afef47c",
+        "physical-6421ef23ae65b3236d23d189403e439211507d123244711b7c5e463d81f57974",
+        "physical-389dbdb005c0be0c5066d205b42c490b01e1593f9ecc23971cef8d7dcb03dd1f",
+        "physical-7a22734c8e816bcd4cd1fa66ed69ced431d718a80304f4badc9eb64258ad90f9",
+        "physical-f6dc87ad1aa8523b906e6b2ebdf1c933e298c8bab5217c8f9ed3941009702b54",
+        "physical-5629608ab5a6af691948e7f9d561fc7dde4d2790b07ad8376af060eae9b1c23f",
+        "physical-9d28252b73cf1787af27714aa5dbc761f45ff71add3acd3d28edb0b4d1131243",
+        "physical-b5191fe8a0229c370d48f90b82654e3f75acf3b8a8d639da731b4a56a67b660b",
+        "physical-74a2559298672776bb6b3095e8e8bbb90b89ec319384d9ff4fb43e7c7d6f835f"
+      ],
+      "source_snap": {
+        "location": [
+          90.427333,
+          23.821862
+        ],
+        "snapped_distance": 190.16
+      }
+    },
+    {
+      "listing_id": "listing-2d20df81a32961753afed7d9",
+      "route_keys": [
+        "physical-a6ba7219df7df35251867280131c271176f0eb227a3b08c8e116d4176ecf39d3",
+        "physical-c6d03099ca0727493106d51782f2285cb7ed72f37f6c885bd3edefa2be8708f2",
+        "physical-806585bbd3e863a14a2b8a5b017940e061ff5778eb22bdd3b7309730141672a9",
+        "physical-97288d81bfc9c515da3997d0dfc0d91adea0ca069c96235de09a9b215d6d8d83",
+        "physical-61151b63c7a2c88d5deff563fd32136f15d5715719877f5e909baca3e03fb4eb",
+        "physical-702eb6b0ffd931bffa55e4858c5dc34d95057747580edecbc732342e265fca41",
+        "physical-bcc48ea6fa608eb077214c09a1d2dfbb22f601f984fef6ab5d2f27a779396f4b",
+        "physical-2a7c9ba8e92ef4be7b9fa8c9c8eb7c029b4997bbdbde2b6434f83a27b21442dd",
+        "physical-31a4e16b70b9dcc4afa1d07d85155b967709aee3276666ac258946127dfa4608",
+        "physical-af0775956fd3ffd942ed600f788d1c577d7eeca3c8238cb9238f092ab60eeed7",
+        "physical-1071d846f1e563d73176f9a34b6853c5fb5186f309c2f41485ea86556bf6e365",
+        "physical-c1f9790debd5136ec5b84eb1ddc01fbea8dd63b01dbdfae3ea80d6b355cd3b72"
+      ],
+      "source_snap": {
+        "location": [
+          90.427333,
+          23.821862
+        ],
+        "snapped_distance": 189.83
+      }
+    },
+    {
+      "listing_id": "listing-4784c821746f9ce9faac00d4",
+      "route_keys": [
+        "physical-66ef6e18f4eddae9262686e9565c79a6cf0e45800539b9d28ef9f38c753005d6",
+        "physical-bd54ea43b5b0015d8babf5f13c6e9cb5725125e564bc14d633931f16e6af2f73",
+        "physical-f92e2b481c81acb5f71b6c5a08d86f40354b34da8b301ca87d46bbed2b2a7ffe",
+        "physical-2ee3eeaf24a468ce6a33e4db5908e0bad95a5f0755c095ecac06a3628304dd99",
+        "physical-f248303ac9688650aa2b5724257079f288d72e8c720169f11747e2682f51a7d7",
+        "physical-fffecaa2f3a8304a10f43d07561c95a349b914b9e50bb520735e2c9f89cab671",
+        "physical-0b27d4490754ae0c83b5c5a3acd6d844ff83a09752ae7bd0f90b3501662d95a8",
+        "physical-db760c223f1b71e574193e52bf2d804aeec12bdd7e1872fed49abcca7ddeeef8",
+        "physical-f1ade55d15c967a8fbf059c61f2855130c83016b803c7fd1ca4489ab99ef67b0",
+        "physical-9b3938d84fd0ae43096316328fef82fa37ce949f9ffaa2c537893200af06267e",
+        "physical-0f7deae35d55e819e381ac556c87d14152ab79536c726e1899109d5246b34fb7",
+        "physical-7fa8b9944b1b765f9880dc33be738f28e6df1640e7cd338596651d51d91d85f2"
+      ],
+      "source_snap": {
+        "location": [
+          90.426745,
+          23.82506
+        ],
+        "snapped_distance": 194.48
+      }
+    },
+    {
+      "listing_id": "listing-5017b5fc24aad6aa438ef28e",
+      "route_keys": [
+        "physical-8375feda069be530709ed8fd895565e335837864eb547ccd8a1c547b90ad7984",
+        "physical-40c93c82c4fafb93e6402d843daec4342d815743a697c5e3a89181b30f05f64c",
+        "physical-5c705fedd8c37263ef569adf151ed52ff697f7b3f77b67094ba7e70f2d0b9f06",
+        "physical-de7d7c3f4b11f6053a5e0c16fb80f3ccab3534421ae6e889b119d465be603cde",
+        "physical-f9090cb518c3ea1a48e83f30df5f0406c1d0470c3b9ec6bc51dabbc78a491d26",
+        "physical-92c3282fabe9a52632cecebfa31a3e6c9c201c4780af6295c84185b608700c7c",
+        "physical-a6995eabe6e1776665bf7e678471c3b3df3d3d319fb79c3091cdd5a11ae6b7ea",
+        "physical-d5334f41481e66ba0584924be14d16933600f75d706c1a90baad2e8014e06a76",
+        "physical-2e4a90cc8eced3bf0fd0e2e2ff3159af3d7192f857353dbae9937162aee143fb",
+        "physical-3101e967b25f4b4b943563ee05d8ff6a8b72dc5455b0ef64723921d48d5c7e51",
+        "physical-15a16e0e6c63c7e985238cd9e988f0c30aa0094eb9b59b429a3bc92b279aec2e",
+        "physical-3fd2ef53d2e8924823efbbd5bc75325bd3b798aa4a8cd10fc92910cd6ea5faf8"
+      ],
+      "source_snap": {
+        "location": [
+          90.427333,
+          23.821862
+        ],
+        "snapped_distance": 155.4
+      }
+    },
+    {
+      "listing_id": "listing-5a28f844b3c27dba12f55d00",
+      "route_keys": [
+        "physical-9f5dc7298334ec4f32b1cc087f54a8b60865614ed390cfc1093106a5c2cd85c0",
+        "physical-682b67494ab2f54b6f0ab53245d06798cd5f80acde866c7765f20268565c8522",
+        "physical-9ee75dabf058a6ebcfb7e63bb5879861fbbd15ca3959cdb0f51e89460a98c235",
+        "physical-78c9abf8d8e8c29a4f4afef84ff8e68af576eca0a4ac2df30f61193ad9028b79",
+        "physical-5d96b8184fe134f9750c67c0616c37994fb056cbefe7f38f8cdaceb5bed9dff3",
+        "physical-811853a498710231d9b83bf076471d134efdf96c9b5e2e2be54ad5b8af3f05a7",
+        "physical-68bc2f4cacfe0004aba524605e663e7103ce1471007a8c1a25cdab66afc7abdf",
+        "physical-50fb1ed548acbde0ceaa10016541f2ba32b3f4f90d8654cc5c1a96e47bf07cc2",
+        "physical-226a2a1d342989827b5f53bd08393b9c2536ba54b21a1e99420ecdbe83caf0cb",
+        "physical-8b22120d22cd5f72c12132c1ba8ea8992aae77b1981dad3968981816d09767f5",
+        "physical-96ea684d0659fbfa3bee10f74b762fd7d660eaf64167c87980c6dae5a22be48a",
+        "physical-8339ee84af120d0c1494cf0189241c73006080087d60f3e205ffda531d256707"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 203.07
+      }
+    },
+    {
+      "listing_id": "listing-5af8e9f70be691d709555b78",
+      "route_keys": [
+        "physical-47834ec7d7b250335a1711c1cfd0796c635e70460e20b12414dc1c011af93953",
+        "physical-a7a76696dfc8c8dbd5b3a8a5f6a615956f33a13e5b6701ab121761b54b39363d",
+        "physical-e442658e9f9ed6fceb854f658114db192a113e3d83e3e00458b52dc0cc7e17a2",
+        "physical-792c3f45ee5ad0a664a9f132669e6d9813eb1b7f9f8db943b6e80cb5508535a3",
+        "physical-d9c557e3d593dc7d54f5b83be847968ace8aa104796dbae8e3e28f4b400947ee",
+        "physical-4bd2874e98d80a0af4bc93abee4d0a2681a90644750f3161f1fe4369a9c85d62",
+        "physical-56372c2a057b93b51923202bf29ec768310e00a044774123f2342bb907da4acc",
+        "physical-91646c703c804fe86c8b9271105fc1c75e783e0fb52b060381e2cfe06da4d62d",
+        "physical-65edab18a7ea10010ac143665b785f09950afc72aa18cee06bd475d1c24b17d8",
+        "physical-193679a5581364b0401f8a78b30c9cd4402040fcf37af3bafba35ff3b438bc01",
+        "physical-216e99d6d9733e303ad1170ccd22f469736c9d824dbb30588aa29ebff0acd5b8",
+        "physical-5f7b990af333ea20e4e1b0144189c835a21598dfa7ec61c2b61f09a73298f569"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 172.29
+      }
+    },
+    {
+      "listing_id": "listing-6f7f3dacbe961695c693e478",
+      "route_keys": [
+        "physical-7123e1d7c62f2a435df0b177aed25c0f86165273c1920cbee9e2b79487b89a85",
+        "physical-398831146d2fe5ae9566e8229eae4deec409b1622bca78ddc365ce10d39a7bda",
+        "physical-06d1b3ee19acd3759a035a08551f2cdb7065dac05e0cde86be5b74c56b76eeba",
+        "physical-a56b463d916ef549421498526a2f710eab209894dba03e665c92fa021a178b1a",
+        "physical-6cbcc5c5a45c25a74f0eee37403966b3333c696a0efee2e6f82561873a6ec541",
+        "physical-ede65289e1d60279b88905faaf07c91988165bcb26ea5f8992ffd05b51f2e954",
+        "physical-76ed90d34e812af0799bcbce299845295715e3a8ce419ae74261a1183bac1372",
+        "physical-29d3c1a473b4f01ebbb8e46831152645df95c058acd607b9abd6faa140a7a6d8",
+        "physical-22f9d49b6ed157550e47bb670e59275f86e34509cb0b5ebd21f64fd14dfb6fb0",
+        "physical-a1c66b023df3225a06dfa50cf4ed73ef4c87cc6269d43c7f1af7f8aa01db88c5",
+        "physical-6349923740ef3977f6fc8fbd8ff110272933cc65fbbb0312f021e3725157909e",
+        "physical-f5abdbca8f734c9c9b14a067ebf01dc3a174db9a4e51635eaca833aab56c496c"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 156.13
+      }
+    },
+    {
+      "listing_id": "listing-7ad73e40f17d0319b5227ae2",
+      "route_keys": [
+        "physical-3912061696e0f77369f8debe3284501d2473abe7479f866f83bbb0976deb64f9",
+        "physical-6557f1f1f0b2d47306de79365a1744707de33defdb0f37303a96892845ef492b",
+        "physical-c480df8cf671c0b50289fdd9b8144b414752f83853e7d86880fb191855045569",
+        "physical-bdab301723b7e210918c24c0320ef8c75b994578c33be967612f7bc7f5252a08",
+        "physical-9b95775cd56e8b42934129efbaf3f948978d6360b44d06cd3c48fc0c51b09d42",
+        "physical-38c3d645227b8dbf586b486d7a06554626d9b9e67ea8d99b77eb87dce40b6840",
+        "physical-f7b399774c6086c3229f2b1e7061cc92a2a0197da730cf9372663d4386b9dbf1",
+        "physical-43da95c7234e5aac0ffec820fc19c9c5f96560891a66a0fb431bac309e70b663",
+        "physical-2efb4eae09c88284b95ff09d6077e6f61505ab42d250d4d57b2c086ec01f7301",
+        "physical-33da11867a4d64110665c2787c2f97b8388a0d36dbdd46a8cc55f4e0efd09cda",
+        "physical-9af799276a9a6ad738e3da7e343474c3b79db09a61a1064af27566da2a4f9821",
+        "physical-e0a46c065f14ffebbffb89604f2d0ab498ea28a474dfb99f639ef148b42e43db"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 192.57
+      }
+    },
+    {
+      "listing_id": "listing-95792fc39941db7d760cef23",
+      "route_keys": [
+        "physical-17d0bd06f4725d58d1c0fa843a455e5f2f22a751cdd51de67c7c4a105c43d9d1",
+        "physical-fccf8d370270fbe570bab537166441122437b3ac0f6136af7522eeca65ab24d7",
+        "physical-462bf64a04cbd9fb216a1372cf4863cd623e4375dc4b5536e9aa7e0efc7a20bd",
+        "physical-774d5542d3590a68ef19f4e352fb1ba3533f262f2482dc45514874b24d189a48",
+        "physical-c177f638765f1b83cb400bad0043daa16200f58bee98cfaecad5d7ea7a396a63",
+        "physical-27fdf0878f3e0a719f923d079e0fecd112af34f57ca6d85670562236e4d6c2b1",
+        "physical-ddc14ad7bc1b0715351aa9195c6163ee14088dbf844e240b2282a620745b4ee3",
+        "physical-e808d78e27e9bd0570c155a3dbba5863979cc4cbbec336a102e6522eb94394f2",
+        "physical-02e4a2195f41e429276e3574cac6a954818ef1f3cd5e2ffded2edfbfd681e2eb",
+        "physical-e4b3071b787a7956c927a2780c57279caa1193a1884e4f3e649158f7ea575afc",
+        "physical-f82e651416574cedd847f1870c9bd972a866b69cb17c7086dd76fb79ebe0753b",
+        "physical-4a623134f120aa22bccf24e340e291fdbd5a59842447a0b87348136baf614426"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 202.22
+      }
+    },
+    {
+      "listing_id": "listing-a5e8fae7374cfa0a50af3b52",
+      "route_keys": [
+        "physical-c7edae4f053831b47947c751d7d5a0dae731b99efa2232b808728a9c1a83adb2",
+        "physical-6593f068cacdc0064233bed23ab87c9358fd539b45857dd27ee4d45221e34179",
+        "physical-2d3c391d620b3759e4614898ddd4d0ea146c8d92dbd040b907a255ff16c1ac34",
+        "physical-a2e2e4d9c5620f7322ed161f15d8a3632d7b9253125a643accbc9b6dc7eccb1e",
+        "physical-ee9206299055edebf3ae72321c502864cc8e047fc085de97d721a4934c12106b",
+        "physical-bc3d8456ebdaca7a4e3af58ed201273234477abf1670b33295d3e22e5da3c755",
+        "physical-dbc6209787f36fc970e578e6f06f9dd258f14b104fdf36e367868e20c10e0799",
+        "physical-10c953b4724389b1153e7a117a45df766d95317c2fd017a3267d23ee37ec1a36",
+        "physical-a79c7c9dbbaddc3ea949161b582fe32942861626b30b0413ec20ca56dc7ebb15",
+        "physical-dfcdafdfbd32f35f749ca1ba5078574f16750fbc1a2063ce6a35d4f9a936d45f",
+        "physical-1e5e8f8ad91971bc9b513794a3a73180fc503388a57596d09b4785e00c5c4f64",
+        "physical-7c4fd9f7eafaa012445b9340d229fb6a55ce0951c59c223b7e29d1e117b35e1a"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 152.81
+      }
+    },
+    {
+      "listing_id": "listing-b48bb2ea33f90cc4692137e6",
+      "route_keys": [
+        "physical-d0dda6289045c47dd29d40c54741f3c5e3c3bdb133db319c67470c25c3de8a00",
+        "physical-7e65bc93bf55f7cfdae7970745e0a8af5d9262824601eae6b7d1a14d869444ec",
+        "physical-712d54d8ddc86450abd76e4258639ee19bff584b883397814897883248bcbaea",
+        "physical-4306f2346763bf0872e1f18e474be1de550915621856262a7a8b63ecd81fabf3",
+        "physical-8fe47db6db8aa356babbc19e63aeb3967fb21617a55f04369fb4340cdc36da2d",
+        "physical-77edd8eb215dd78f0519f7d8a90151cc7f73bcc8238bdf5924c075c826f1e967",
+        "physical-fc8fccd5396078a6db1987e2615f3189abb25e4242b6aa15c35c4a5f181ea9b6",
+        "physical-eadc6cb926146080f647631dea7dfac8033225c5a4ed6d0836678736742efe51",
+        "physical-95f89e53aab63eb0d0f5a072386ee2fa8b32991e34e33b434c4d7c3ce717ec84",
+        "physical-7a2bd7fada202ecbe1b2ec25d5fd4911bbfd60dbdecab3cf4c280802f31a7ff9",
+        "physical-4be585bddf07e7a8ae6b0c4c92d125f9ce2fb473d300c13c70804bf9a4fe3f77",
+        "physical-f5c824760a884cb57672f9d79263768087984d123bd73d2d9f07f1b12da77deb"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 167.09
+      }
+    },
+    {
+      "listing_id": "listing-c3bfb5af52348cb7dab0ea39",
+      "route_keys": [
+        "physical-52ea7fcaffa014330b8b3997eb383d4f463c4c306d34b045d0d757e2b018c25d",
+        "physical-0d5fc3b849a1529d556d87d5260b35ff589da59ce502c0bdbd7cd607967577ab",
+        "physical-81f9b0378c0a5c0e0dbcdb0b514a2018be77518ddd45edeee3633fde21199e29",
+        "physical-f34a80305d609127b29f1bbbddd7ef06b439fd08ee4e65855692e9798e1b4284",
+        "physical-b0afec81ba74da13e4c482bedb8d7935f8a12de22396723ddb032a1a8f7bebc0",
+        "physical-6741804109d926d80b08093397321eea802fe6975229a29ec9b3bef8e2955f78",
+        "physical-bfd88076fd69f9a644a18d48ba2937857ae2bdf2d767dd2a761746ace925c867",
+        "physical-4af2a432cbbcfb72c825c4630a6025dab10756d4eb8e4c755153bd3b9f2920ae",
+        "physical-8daf4c9f2c82e01ba01173ae31f7d5f95a0970287fc240dffac65a6f5e14335a",
+        "physical-3a36291552a28339717a6fc18730e419b811384be954a251a1e013749a5bda13",
+        "physical-a1d812e7391e605b86869002ebd341f27f1ba122268501f14652ca7ccd179949",
+        "physical-379a24dbbed0319b9033974dd532746a5a5bbb789369367876b1152e2e001a58"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 174.33
+      }
+    },
+    {
+      "listing_id": "listing-c95ea80fb2a25c8a553dad27",
+      "route_keys": [
+        "physical-5402437e7f8bdab906b3436c4a52a54408736683d773595722c4a0eac69da413",
+        "physical-fbce249105d9ca4dcfb4821ed0e11557c99e04a620543625b119e4bbe7eaa59f",
+        "physical-049ebcb452e9ea0292cf6d23c318b98181ce7133c5e16a4f1a96d7cf83862c2b",
+        "physical-f9b07725fba4c15c44f92cc5ddf2eb66a06fbdd2139a57f7ad8dc71eb9f715a9",
+        "physical-a83406d4dcbde7e37a33e04d7c8d3c5d80982bb9ad3b17dfea770a85e145282a",
+        "physical-fdf326a9c0addede0e775ba2f10750b5bfaafc8d82c908cf239f6ec72bf0bc12",
+        "physical-fe90f7aa7baf48afb25df029c4fcf4e7a7894b166bf331923262fa13faa2fea6",
+        "physical-573eb3f0f4ac116a81a6f9082f6f6662de1b64afd1828e9132b22b4075d33d87",
+        "physical-53a3b26b3b8bbca79af23ca2222dc69cb04241f74024c87034137a3fa9ab2c65",
+        "physical-0008e2ce4cb0757bd12d2a1d5fd77b61531b72d16fa085a780d07b3e7a3ae497",
+        "physical-65917f07edfe92a50c42fd1af87aba095cd5cba7be3c1b5e693161b7076efffd",
+        "physical-95217aefe15ef3c1ea975e2e77bc8c37777f87ca5b82bb7fb08b58d439de9732"
+      ],
+      "source_snap": {
+        "location": [
+          90.426745,
+          23.82506
+        ],
+        "snapped_distance": 199.75
+      }
+    },
+    {
+      "listing_id": "listing-df895497b26bf3c070ebbb17",
+      "route_keys": [
+        "physical-df710aa6c3c4f9a72acb1a4b269ad9b8a0b24889c7ca284275a88f4399f93340",
+        "physical-3f0cc575922728b319c1bd9f81aa3259c2ce50c9762393ab0e214b516cfe4921",
+        "physical-59ae88ac9cbd06a2788f72f3afa8d90aa95f8949d852455b9226dce500d45e7c",
+        "physical-1d48a42062de2006440ed0d6461dd3597dca4709b4bb61efc19a49ad1e063869",
+        "physical-c12ccaeae530bf84d77b0df6b614928e7df725df0efa5a8dffff82c2a94376a6",
+        "physical-b144ff645581356462133f63966b36f42f8dcfcce3b24c1230b87a19c04eb306",
+        "physical-d9d564bf4ee1df4d1bb66cedd3d8864a520c5c8573769d27662b6d3036c2a9b1",
+        "physical-b4f1dc533c7567c3b05cf1ca326348600a597a162400cec763914260ad9cbaeb",
+        "physical-4561adef9426f37a5b9154a9e476c3caad512d490f7d4688fd83f6c95cfbcdcd",
+        "physical-ebb477e4f598e3e3a62d3367e32b953c3f5e109a6a0de6c75a39f2d2354ac50e",
+        "physical-984294d736fe01b1a70ddd00e32caebcabaaab700fbeb89d34e5ad2ef57dd711",
+        "physical-2976e2eab1e19338278acf0db3fd50d4b2c8b7d846b27ed7cee90a1ea116dce2"
+      ],
+      "source_snap": {
+        "location": [
+          90.427743,
+          23.822359
+        ],
+        "snapped_distance": 171.26
+      }
+    },
+    {
+      "listing_id": "listing-efa50b8a02b06050a824669d",
+      "route_keys": [
+        "physical-7bbe9f02dbc28b81d8c8a9952eb6d7adece0a9a55c8858240d2e4f558a4e9538",
+        "physical-1cc1e30ab93a585fb4541ce3d760986fa3901729f14b66ce73b1eeb9fd86c8aa",
+        "physical-7027968bfd0ea8bef4491eea00a228f129d2f2cdbea554cffaba57905001cc18",
+        "physical-c182f5239e29c049a79561c71a7d37a58142706abfa4f772e65f8c1e08071454",
+        "physical-a36ecd02ee9f5f70ce56141145cd217af5b9375f0306b9648501da04703d9390",
+        "physical-c8ddca808e37e6182d317373f17398eb830299ae22f6759490da7abf208d077b",
+        "physical-a4c1cf65ae693317695061d0a2dc3805b4d77da55d5de69453b5ccb0a0eef180",
+        "physical-b802aae2b3bd5c5ec4eb1ff298833e779d351e18468443f18b28b698b88fca26",
+        "physical-c999c85d299f3e12dccbbfc40c807b066e23220f610c1d8102674d1d6f8bdbcc",
+        "physical-08bccb57bc1ec4b4c8b35ef8b1eafafb49be777d40478d0789bd78928bc62288",
+        "physical-dd976d9fdb98a11803e6b83316012f90df1162858ddaf0af1ce108ad68e76f5d",
+        "physical-f7c51c60c15c76d54111c6d5981557022ffb64f4639cb211030508146bdfb8cd"
+      ],
+      "source_snap": {
+        "location": [
+          90.427333,
+          23.821862
+        ],
+        "snapped_distance": 174.42
+      }
+    },
+    {
+      "listing_id": "listing-f16ec191e985139d641b93bf",
+      "route_keys": [
+        "physical-45ab676a31cc645ff7d7ea0b7ad7c0a480350a4755794f7416d1e0f660ebc44d",
+        "physical-d2d1067968c223259706786e858aec35b20afe901e0db1f126084541bfd599fa",
+        "physical-2a57af0aab8cb9153232b26bc6d149227dbfdbdf20bfccbe9ee5746d0553c057",
+        "physical-34897b3efc8aa4ddd8920ed7c2673cc12cf5418ba8838e8eeb1213773ae99749",
+        "physical-b62aa9e1a0aac00f9a5ad2178bf479381320e1d48be8a6e5e8ab03f69392ad2d",
+        "physical-e8baffd4ff0a91f6fd9b03eff68a7004b76ac1df35dbf786642c7d0f66eb6431",
+        "physical-2bdd44056b07141e2aeaaf6767c4a732f987893f49784030e57bf1c33c579599",
+        "physical-79f0c298bc8c144a8742807e0ae4d1270bd928bb95dc8fa4e9353a150cf8ed82",
+        "physical-f860d2e079be3991259dcac9a0f11beb9dc0f0a194ac3977aa6600cc00785c3d",
+        "physical-0d115ee186755fb637f2f039f363e4292f4f96eecb96ffcee0b12f5fec07ba11",
+        "physical-ae52e1350b1852d789724a3e7d8e25be0b720087d0becdbd0f91def14ba9d05f",
+        "physical-73368545003a8f4de256802a9810650b06bd2c1f1330bde55322311d9ed98622"
+      ],
+      "source_snap": {
+        "location": [
+          90.427333,
+          23.821862
+        ],
+        "snapped_distance": 180.74
+      }
+    }
+  ],
+  "missing_offset_destinations": [
+    {
+      "destination_id": "destination-03",
+      "diagnosis": "Consistently absent offset metadata; valid coordinate snap; numerical offset remains unknown",
+      "snap": {
+        "location": [
+          90.364343,
+          23.765557
+        ]
+      }
+    }
+  ],
+  "no_approved_primary_exclusions": true,
+  "origin_offsets": {
+    "max_meters": 203.07,
+    "median_meters": 12.22,
+    "min_meters": 0.01,
+    "missing": 0,
+    "over_150m": 19,
+    "p95_nearest_rank_meters": 49.86,
+    "reported": 2500,
+    "unique": 2500
+  },
+  "overlapping_reason_counts": {
+    "destination_offset_not_reported": 2500,
+    "provider_zero_metric": 8,
+    "source_offset_over_150m": 228
+  },
+  "quality_policy_approved": false,
+  "status_counts": {
+    "ACCEPTED": 27283,
+    "REVIEW_REQUIRED": 2717
+  },
+  "zero_routes": [
+    {
+      "destination_id": "destination-09",
+      "listing_id": "listing-b5a813118a8a3df544dba871",
+      "physical_key": "physical-40cfe403161996dc64115335824b55aaf3d4aa5ca6c4381bea52fb2703cef158",
+      "provider_zero_confirmed": true,
+      "same_snapped_endpoints": true
+    },
+    {
+      "destination_id": "destination-09",
+      "listing_id": "listing-7b3480e5d12eb4d95d4d6804",
+      "physical_key": "physical-354f0fda3dda4495bbbe3c4ed27968a8e573b8f3e1492c36b559aa01e376474a",
+      "provider_zero_confirmed": true,
+      "same_snapped_endpoints": true
+    },
+    {
+      "destination_id": "destination-09",
+      "listing_id": "listing-add4af51a880206d59dbbc61",
+      "physical_key": "physical-2734b137af0de68e7c0ae07a857c7fe4f8ed9783252d0f7046c2b4d52d1babdc",
+      "provider_zero_confirmed": true,
+      "same_snapped_endpoints": true
+    },
+    {
+      "destination_id": "destination-09",
+      "listing_id": "listing-ec8e68836f9e7a7d2c37e0c3",
+      "physical_key": "physical-d0aa16816189ec489ea2a8234d1856941800d4def4ef9dc58c96f32be0fcb34f",
+      "provider_zero_confirmed": true,
+      "same_snapped_endpoints": true
+    },
+    {
+      "destination_id": "destination-09",
+      "listing_id": "listing-e9f97c38e57532586f05dcee",
+      "physical_key": "physical-d9a0dfed19e465abadb797a5db29f128650c8c6b568c72d0f631501536577216",
+      "provider_zero_confirmed": true,
+      "same_snapped_endpoints": true
+    },
+    {
+      "destination_id": "destination-09",
+      "listing_id": "listing-be6cfb6e75c29995962dcbff",
+      "physical_key": "physical-1eba12521ccb46abb1ccb049c830b8d3c959a67fea48e940dbc571b7569e51f7",
+      "provider_zero_confirmed": true,
+      "same_snapped_endpoints": true
+    },
+    {
+      "destination_id": "destination-09",
+      "listing_id": "listing-fff176a1c78f595caddb123e",
+      "physical_key": "physical-5ee2204fd9733361a83ff27da687cb0668de3da497420a28b5a1abc13573920a",
+      "provider_zero_confirmed": true,
+      "same_snapped_endpoints": true
+    },
+    {
+      "destination_id": "destination-09",
+      "listing_id": "listing-c4d01daff419a878241029bb",
+      "physical_key": "physical-1ec6b501dcff14db7d39b8115787ddbd210afb56960c8b52799f00e750f8ae68",
+      "provider_zero_confirmed": true,
+      "same_snapped_endpoints": true
+    }
+  ]
+}

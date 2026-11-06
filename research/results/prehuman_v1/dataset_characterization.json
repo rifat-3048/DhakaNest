@@ -1,0 +1,64 @@
+{
+  "area_counts": {
+    "Banani": 210,
+    "Banasree": 210,
+    "Bashundhara R/A": 205,
+    "Dhanmondi": 210,
+    "Gulshan": 210,
+    "Khilgaon": 210,
+    "Lalmatia": 210,
+    "Mirpur": 210,
+    "Mohammadpur": 210,
+    "Motijheel": 205,
+    "Rampura": 205,
+    "Uttara": 205
+  },
+  "coarse_near_duplicate_groups": 653,
+  "exact_dwelling_fingerprint_duplicate_excess": 11,
+  "family_counts": {
+    "budget_constrained": 20,
+    "family": 20,
+    "flexible_budget": 20,
+    "hospital_access": 20,
+    "multi_worker": 20,
+    "professional": 20,
+    "rent_reasonableness": 20,
+    "size_amenities": 20,
+    "strict_commute": 20,
+    "student": 20
+  },
+  "homes": 2500,
+  "near_duplicate_policy": "Diagnostic coarse bins only; no claim these are actual duplicate properties and no historical records removed",
+  "profiles": 200,
+  "rent_min_median_max": [
+    6000.0,
+    22500.0,
+    198000.0
+  ],
+  "required_field_missingness": {
+    "area_sqft": 0,
+    "asking_rent_bdt": 0,
+    "bathrooms": 0,
+    "bedrooms": 0,
+    "furnishing_status": 0,
+    "rent_assessment": 0
+  },
+  "size_min_median_max": [
+    350.0,
+    1162.5,
+    3315.0
+  ],
+  "source_types": {
+    "academic_synthetic": 2500
+  },
+  "split_counts": {
+    "development": 60,
+    "final_held_out": 140
+  },
+  "type_counts": {
+    "apartment": 1490,
+    "house": 430,
+    "room": 310,
+    "sublet": 270
+  }
+}

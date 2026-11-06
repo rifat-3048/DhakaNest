@@ -1,0 +1,14 @@
+{
+  "protocol_version": "1.2.0-phase4-noroute",
+  "status": "DRAFT - SUPERVISOR / ETHICS APPROVAL PENDING",
+  "single_primary": "NDCG@10",
+  "secondary": ["NDCG@5", "Precision@5", "Precision@10", "Pool-relative Recall@10", "Relevant candidate retention", "Candidate selection fraction", "Judgment coverage", "Unjudged-returned rate", "Eligible coverage and empty-result rate", "Runtime and memory"],
+  "ndcg": "Gain 2^label-1; discount log2(rank+1); IDCG from complete independently judged declared common eligible universe, never returned list only.",
+  "precision": "Relevant if label>=2; denominator fixed K even for short lists; absent ranks have zero gain.",
+  "incomplete_judgments": "No NDCG/Precision/Recall effectiveness value from incomplete universe. Report missingness; do not treat unjudged as zero. Prefer fully judged controlled pools. Future inventory experiments require expanded judged union and explicitly pooled estimand/sensitivity.",
+  "zero_relevance": "NDCG/Recall undefined; report count and exclude these profiles from paired effectiveness estimands by common prespecified rule. Keep coverage and empty-result outcomes. Precision can be zero but cannot validate ranking quality alone.",
+  "hard_filter": "Independent explicit rule expectations plus reviewed boundary cases; disagreement counts/accuracy by rule. Sampler tags are not a relevance oracle.",
+  "candidate_retention": "Selected independently relevant candidates divided by relevant candidates in the fully judged eligible common pool. Do not call this whole-market recall.",
+  "comparisons": "KNN and hybrid share selected membership; NDCG tests ordering, while all-eligible WSM tests shortlist restriction separately.",
+  "test_data": "All computed metric values in Phase 4A derive only from clearly marked synthetic test responses, never human judgments or held-out experiments."
+}

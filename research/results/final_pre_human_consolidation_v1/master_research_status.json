@@ -1,0 +1,130 @@
+{
+  "NR_pool_and_ORS_pool_interchangeable": false,
+  "ORS_held_out_rankings_generated_this_stage": 0,
+  "agreement": null,
+  "annotation_collection_ready": false,
+  "approval_granted": false,
+  "authoritative": {
+    "nr_noncommute": {
+      "path": "research/results/prehuman_v1",
+      "status": "Separate four-criterion technical PRE-HUMAN READY; 12818 proposed pairs, collection disabled; 140 prior NR held-out preparations do not unlock ORS"
+    },
+    "nr_postcheck": {
+      "path": "research/results/prehuman_postverification_v1",
+      "status": "Guard/blinding/archive integrity PASS; no human evidence"
+    },
+    "original_osrm": {
+      "path": "research/datasets/benchmark_v1_3",
+      "status": "Original registered method, no successful measurements; not completed by ORS"
+    },
+    "ors_acquisition": {
+      "path": "research/results/ors_commute_acquisition_v2",
+      "status": "PASS 30000 routes; engine9.10.0 driving-car; not traffic observations"
+    },
+    "ors_integration": {
+      "path": "research/results/ors_scientific_validation_v1_1",
+      "status": "Corrected ID-tie comparator authoritative over v1 comparator; full hybrid unaffected"
+    },
+    "ors_qc": {
+      "path": "research/results/ors_qc_resolution_v1",
+      "status": "Technical PASS, proposed B, no approval"
+    },
+    "ors_qc_postcheck": {
+      "path": "research/results/ors_qc_resolution_delivery_v1",
+      "status": "Independent coverage, blinding and source verification PASS"
+    }
+  },
+  "dataset_lineage": {
+    "ORS_raw": "research/results/ors_commute_acquisition_v2",
+    "derived_overlay": "research/datasets/benchmark_ors_commute_v1",
+    "frozen_entities": "research/datasets/benchmark_v1_1",
+    "route_keys": "research/datasets/benchmark_v1_2/routing"
+  },
+  "effectiveness_metrics": null,
+  "exact_heldout_pool_sizes": "UNKNOWN_BY_DESIGN until explicitly authorized preparation",
+  "human_judgments": 0,
+  "id": "dhakanest-final-prehuman-consolidation-v1",
+  "meaning": "Technical decision package, NOT approval or empirical completion",
+  "new_rankings_any_variant": 0,
+  "new_routing_requests": 0,
+  "proposed_policy": {
+    "approved": false,
+    "id": "B_METADATA_AWARE",
+    "route_counts": {
+      "ACCEPTED": 27283,
+      "ACCEPTED_WITH_CAVEAT": 2481,
+      "REVIEW_REQUIRED": 236
+    },
+    "uncertain_candidates": "Unknown, not infeasible"
+  },
+  "qc_manifest_sha256": "1dbe3230afc41ad5a9ebd5613c5c8698d04dbcb85b2639535b0133ed4fcc99b9",
+  "raw_ors_manifest_sha256": "17b9992a3d3255107659e753785f2f5ebeac50f4b7ef370014f1221d4fd80a04",
+  "remaining_approvals": [
+    "Supervisor provider and QC decisions",
+    "Study scope and panel, budgets and family-aware analysis approval",
+    "Separate held-out preparation authorization",
+    "Ethics approval or documented exemption, consent, pilot and assessor training",
+    "Real independent judgments and locked labels",
+    "Final analysis and manuscript human-result sections"
+  ],
+  "seal_integrity": {
+    "ors_qc_resolution_delivery_v1": {
+      "manifest_sha256": "d1b553e1a49218a25b25dfa19abd86f8ad0c6698d4cb42c564d4e3d11da6ec16",
+      "members_verified": 2
+    },
+    "ors_qc_resolution_v1": {
+      "manifest_sha256": "1dbe3230afc41ad5a9ebd5613c5c8698d04dbcb85b2639535b0133ed4fcc99b9",
+      "members_verified": 393
+    },
+    "ors_scientific_validation_delivery_v1": {
+      "manifest_sha256": "860d571538a1990d008afd6fb81a9586ffea507527ebfc96be539f4b2e52db83",
+      "members_verified": 1
+    },
+    "ors_scientific_validation_postcheck_v1": {
+      "manifest_sha256": "748ff643fa8d61742d8875334d0cb9c74830244199b371e5e57f6787dbebad6a",
+      "members_verified": 1
+    },
+    "ors_scientific_validation_v1": {
+      "manifest_sha256": "ba2856948530ac34de4c24db99818cfd949b97bc5dbce6bbdb903f542726cd4f",
+      "members_verified": 78
+    },
+    "ors_scientific_validation_v1_1": {
+      "manifest_sha256": "6998f9f983bf5bbbc6fde541d59e95b8d111fb93a9113139db4ccf4d497bf170",
+      "members_verified": 65
+    },
+    "prehuman_postverification_v1": {
+      "manifest_sha256": "f514176b8c1819b85e38b47b18ae9b30396b8aa0f7f0fa922fe16e806480eb57",
+      "members_verified": 1
+    },
+    "prehuman_v1": {
+      "manifest_sha256": "17b0f9371f930621e0ca681f4b0b3fdd40fbdfee86a82ce880c67202ccc1777c",
+      "members_verified": 702
+    }
+  },
+  "significance": null,
+  "study_recommendation": "B_BALANCED_20_CURRENT_PANEL",
+  "superseded_or_conditional": [
+    {
+      "artifact": "ors_commute_acquisition_v1",
+      "scope": "Blocked attempt; preserved, not source of successful routes"
+    },
+    {
+      "artifact": "ors_commute_verification_v1",
+      "scope": "Incomplete optional-offset summary; corrected by v2"
+    },
+    {
+      "artifact": "ors_scientific_validation_v1 KNN-only ordering/pool",
+      "scope": "Use v1.1 correction for comparator/nominations; v1 hybrid and QC remain evidence"
+    },
+    {
+      "artifact": "3419-item ORS conservative development draft",
+      "scope": "Valid separate proposal under A, not equivalent to 318-item B six-profile sample"
+    },
+    {
+      "artifact": "phase4 noroute and historical NR manuscript",
+      "scope": "Preserved predecessor/NR-scope evidence; old no-route statements are historical, not current ORS state"
+    }
+  ],
+  "technical_consolidation_complete": true,
+  "verdict": "PRE-HUMAN CONSOLIDATED"
+}

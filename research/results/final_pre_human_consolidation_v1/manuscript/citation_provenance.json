@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "claim": "Established prediction algorithm; no application-calibration guarantee",
+      "doi": "10.1145/2939672.2939785",
+      "id": "P14",
+      "metadata_primary_source_checked": "https://arxiv.org/abs/1603.02754",
+      "registry_evidence_access": "full_text_examined",
+      "title": "XGBoost: A Scalable Tree Boosting System",
+      "verification_scope": "Previously examined registry evidence + primary title/author/DOI metadata checked this consolidation; not a new full-text review"
+    },
+    {
+      "claim": "Candidate selection is part of evaluation; do not infer whole-inventory equivalence",
+      "doi": "10.1109/WI-IAT59888.2023.00018",
+      "id": "P25",
+      "metadata_primary_source_checked": "https://arxiv.org/abs/2309.11723",
+      "registry_evidence_access": "full_text_examined",
+      "title": "Candidate Set Sampling for Evaluating Top-N Recommendation",
+      "verification_scope": "Previously examined registry evidence + primary title/author/DOI metadata checked this consolidation; not a new full-text review"
+    },
+    {
+      "claim": "Account for structured dependence; does not validate seven-family significance",
+      "doi": "10.1111/ecog.02881",
+      "id": "P27",
+      "metadata_primary_source_checked": "https://research.wright.edu/en/publications/cross-validation-strategies-for-data-with-temporal-spatial-hierar/",
+      "registry_evidence_access": "full_text_examined",
+      "title": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+      "verification_scope": "Previously examined registry evidence + primary title/author/DOI metadata checked this consolidation; not a new full-text review"
+    }
+  ],
+  "registry_sha256": "dcf189496036945b39576611114938c1c2f3ebbc5b5f53c77e78c9a04a65dc4d",
+  "scope": "Only the listed citations are used; legacy bibliography not silently imported. Publisher-access limitations are not upgraded to new full-text evidence.",
+  "technical_sources": [
+    "research/routing/openrouteservice_cloud/official_evidence.json",
+    "research/ors_qc_resolution/OFFSET_METHODOLOGY.md"
+  ]
+}

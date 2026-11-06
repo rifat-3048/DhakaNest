@@ -1,0 +1,29 @@
+{
+  "actual": {
+    "distance_meters": 199.906778021835,
+    "duration_seconds": 35.9832200439303,
+    "modeled_time_not_observed": true,
+    "optimization": "fastest_time",
+    "path_edge_ids": [
+      0,
+      2
+    ],
+    "provider": "osm_python_car_stage_b_v1",
+    "status": "success",
+    "unsupported_semantics": []
+  },
+  "barrier_nodes": [],
+  "cause": "any permitted motorcar/motor_vehicle tag opens the gate, ignoring higher-priority motorcar=no",
+  "critical_discrepancy_confirmed": true,
+  "expected_status": "no_route_in_modeled_network",
+  "fix_implemented": false,
+  "fixture": {
+    "barrier": "gate",
+    "motor_vehicle": "yes",
+    "motorcar": "no"
+  },
+  "id": "C-BARRIER-ACCESS-PRECEDENCE",
+  "severity": "HIGH",
+  "smallest_recommended_fix": "Use ordered node access precedence for known barriers, with explicit denial winning over lower-priority permission. Add conflicting node-tag regression cases before Stage C.",
+  "source": "research/routing/windows_native/graph.py:build_graph barrier loop"
+}

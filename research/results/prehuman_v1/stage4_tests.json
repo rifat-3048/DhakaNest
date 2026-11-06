@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "research.preassessment.tests.AnnotationTests",
+    "-v"
+  ],
+  "count": 7,
+  "exit_code": 0,
+  "stderr": "test_conflict_needs_independent_blinded_adjudication (research.preassessment.tests.AnnotationTests.test_conflict_needs_independent_blinded_adjudication) ... ok\ntest_consent_withdrawal_removes_access (research.preassessment.tests.AnnotationTests.test_consent_withdrawal_removes_access) ... ok\ntest_duplicate_submission_and_repeats (research.preassessment.tests.AnnotationTests.test_duplicate_submission_and_repeats) ... ok\ntest_encrypted_history_resume_withdrawal_and_conflicting_revision (research.preassessment.tests.AnnotationTests.test_encrypted_history_resume_withdrawal_and_conflicting_revision) ... ok\ntest_main_presentation_blinding_repeats_and_independent_orders (research.preassessment.tests.AnnotationTests.test_main_presentation_blinding_repeats_and_independent_orders) ... ok\ntest_missing_and_cannot_judge_not_zero (research.preassessment.tests.AnnotationTests.test_missing_and_cannot_judge_not_zero) ... ok\ntest_windows_dpapi_no_plaintext_fallback (research.preassessment.tests.AnnotationTests.test_windows_dpapi_no_plaintext_fallback) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.038s\n\nOK\n",
+  "stdout": "PREHUMAN_TEST_MEMORY={\"available_bytes\": 1237626880, \"peak_working_bytes\": 160616448, \"total_bytes\": 8344559616, \"working_bytes\": 160616448}\n"
+}

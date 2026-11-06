@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\DhakaNest\\research\\routing\\windows_native\\runtime\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "research.routing.windows_native.tests.test_stage_c",
+    "-v"
+  ],
+  "cwd": "D:\\DhakaNest",
+  "elapsed_seconds": 7.329000000027008,
+  "exit_code": 0,
+  "stderr": "test_arbitrary_worker_rejected (research.routing.windows_native.tests.test_stage_c.StageCTests.test_arbitrary_worker_rejected) ... ok\ntest_budget_cannot_be_expanded_or_floor_weakened (research.routing.windows_native.tests.test_stage_c.StageCTests.test_budget_cannot_be_expanded_or_floor_weakened) ... ok\ntest_descendant_is_in_same_job (research.routing.windows_native.tests.test_stage_c.StageCTests.test_descendant_is_in_same_job) ... ok\ntest_entry_requires_three_gib_physical_available (research.routing.windows_native.tests.test_stage_c.StageCTests.test_entry_requires_three_gib_physical_available) ... ok\ntest_floor_blocks_before_worker_start (research.routing.windows_native.tests.test_stage_c.StageCTests.test_floor_blocks_before_worker_start) ... ok\ntest_frozen_sample_exact_keys_and_strata (research.routing.windows_native.tests.test_stage_c.StageCTests.test_frozen_sample_exact_keys_and_strata) ... ok\ntest_kernel_job_memory_limit_readback (research.routing.windows_native.tests.test_stage_c.StageCTests.test_kernel_job_memory_limit_readback) ... ok\ntest_kernel_rejects_allocation_over_budget (research.routing.windows_native.tests.test_stage_c.StageCTests.test_kernel_rejects_allocation_over_budget) ... ok\ntest_sample_stable_against_input_order (research.routing.windows_native.tests.test_stage_c.StageCTests.test_sample_stable_against_input_order) ... ok\ntest_timeout_kills_worker (research.routing.windows_native.tests.test_stage_c.StageCTests.test_timeout_kills_worker) ... ok\ntest_watchdog_terminates_on_floor_drop (research.routing.windows_native.tests.test_stage_c.StageCTests.test_watchdog_terminates_on_floor_drop) ... ok\ntest_worker_errors_are_not_no_path (research.routing.windows_native.tests.test_stage_c.StageCTests.test_worker_errors_are_not_no_path) ... ok\ntest_worker_success_in_verified_kernel_job (research.routing.windows_native.tests.test_stage_c.StageCTests.test_worker_success_in_verified_kernel_job) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 7.117s\n\nOK\n",
+  "stdout": ""
+}

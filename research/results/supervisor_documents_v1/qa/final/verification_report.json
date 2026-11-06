@@ -1,0 +1,51 @@
+{
+  "approval_inferred": false,
+  "documents": {
+    "paper": {
+      "docx_sha256": "a97806b1dc978fb8da33274603cfcb6cd4753dfe25f52ed415906e59f6a2d89d",
+      "native_DOCX_visual_render": "NOT_COMPLETED",
+      "pdf_pages": 17,
+      "pdf_sha256": "feeccbc1d7fb824357de6da356dd5a54c2e8799c8afbb3dba3477a654af211b5",
+      "rendered_pdf_QA": "all-page contact sheet plus selected full-resolution pages"
+    },
+    "report": {
+      "docx_sha256": "07fd01dca3a2ae79d30bf548250c51d1bc696ac8f950f27d31b5365a60e84d7c",
+      "native_DOCX_visual_render": "NOT_COMPLETED",
+      "pdf_pages": 38,
+      "pdf_sha256": "01b04b357cb15418f127e76150914c99dbddc6ff8d59e95b0c39672864545a6d",
+      "rendered_pdf_QA": "all-page contact sheet plus selected full-resolution pages"
+    }
+  },
+  "git": {
+    "diff": "",
+    "head": "3512e038a47723a87f79e14ca9c29b4eafe65a1b\n",
+    "staged": ""
+  },
+  "git_before_equals_after": true,
+  "heldout_rankings": 0,
+  "human_judgments_generated": 0,
+  "native_Word_attempt": {
+    "backup": "qa/word_render/DhakaNest_Complete_Research_and_Development_Report.before_word.docx",
+    "draft_DOCX_changed_during_attempt": true,
+    "final_documents": "Freshly generated under documents/final, independent of the stalled attempt; DOCX semantic/XML/objects checked; PDF independently rendered with embedded fonts",
+    "status": "Did not complete native PDF rendering; automation process stopped; no native-render success claimed"
+  },
+  "new_model_inference": 0,
+  "new_routing_requests": 0,
+  "protected_files_reverified": 1772,
+  "runtime_seconds": 23.76500000001397,
+  "source_revision": "sources/v4",
+  "tests": [
+    {
+      "returncode": 0,
+      "suite": "authoring",
+      "tests": 22
+    },
+    {
+      "returncode": 0,
+      "suite": "backend_scoring_explanations",
+      "tests": 50
+    }
+  ],
+  "verdict": "PASS_WITH_NATIVE_WORD_RENDER_LIMITATION"
+}

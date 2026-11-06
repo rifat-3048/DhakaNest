@@ -1,0 +1,20 @@
+{
+  "child_memory": {
+    "available_bytes": 942510080,
+    "peak_working_bytes": 384471040,
+    "total_bytes": 8344559616,
+    "working_bytes": 241274880
+  },
+  "modules": [
+    "research.ors_integration.tests",
+    "research.noncommute.tests",
+    "research.consolidation.tests",
+    "research.preassessment.tests",
+    "research.noncommute.pilot_review.tests"
+  ],
+  "returncode": 0,
+  "seconds": 17.625,
+  "stderr": ".................................................................................................................................................\n----------------------------------------------------------------------\nRan 145 tests in 14.975s\n\nOK\n",
+  "stdout": "PHASE4A_TEST_MEMORY={\"available_bytes\": 1101426688, \"peak_working_bytes\": 384471040, \"total_bytes\": 8344559616, \"working_bytes\": 236470272}\nPREHUMAN_TEST_MEMORY={\"available_bytes\": 982499328, \"peak_working_bytes\": 384471040, \"total_bytes\": 8344559616, \"working_bytes\": 236646400}\nPHASE4A1_TEST_MEMORY={\"available_bytes\": 942567424, \"peak_working_bytes\": 384471040, \"total_bytes\": 8344559616, \"working_bytes\": 241274880}\nSTAGE21_MEMORY {\"total_bytes\": 8344559616, \"available_bytes\": 942510080, \"working_bytes\": 241274880, \"peak_working_bytes\": 384471040}\n",
+  "tests": 145
+}

@@ -1,0 +1,143 @@
+{
+  "accessibility": "Per-destination min-max duration normalization over quality-resolved commute survivors BEFORE KNN, constant range -> 1, original importance-weighted mean; changing QC may change the normalization universe.",
+  "annotation": {
+    "agreement": "Ordinal Krippendorff alpha primary before adjudication; pairwise weighted kappa supporting. Do not compute agreement from invented responses.",
+    "judgments": "At least three independent valid adult assessors per item, ordinal 0-3 holistic suitability with independent rationales; no WSM formula, rank, method, similarity, score or generated ground truth",
+    "labels": "Median after approved assessor-level QC; blinded senior review for large disagreement, preserve original judgments and reasons; missing labels stay unjudged",
+    "pool": "Union of every declared method Top10, deduplicate within profile, plus up to four independent eligible random items and two resolved hard negatives; never silently drop nominations",
+    "provenance": "Use verified ORS physical/logical keys and explicit caveats; preserve old pools; no unresolved route is displayed as an assured commute",
+    "quality": "Prespecify training, repeats, attention and exclusion rules after an approved development pilot. Never tune exclusions on held-out outcomes.",
+    "recommended_scope": "Option B: input-only hash-balanced 20-profile substudy, two per original family, six development and fourteen held-out; not equivalent to 200-profile study"
+  },
+  "approved": false,
+  "collection_enabled": false,
+  "commute": "Every original tenant destination and unrounded duration_seconds <= max_commute_minutes*60 when a limit exists; retain original destination importance and travel direction.",
+  "comparators": {
+    "deferred": [
+      "B_NO_DESTINATION",
+      "A_NO_COMMUTE_CONSTRAINTS",
+      "A_NO_AMENITIES",
+      "A_NO_PREFERRED_FLOOR_SIZE",
+      "Complete inventory-random trial evaluation",
+      "Original workflow user study and broad RQ2 claims"
+    ],
+    "matched_shortlist_reranking": "Pure WSM contribution requires a separately named control using the EXACT production KNN shortlist and similarity order. Current ID-tie KNN-only can select different boundary items, so end-to-end contrast is not a pure reranking effect. No new control executed here.",
+    "random": "Trial 0 is one fixed engineering condition, not the original 1000-trial whole-inventory random baseline. Any controlled-judged-pool random redesign requires approval and a separate estimand.",
+    "ties": "Full reference: production score/similarity/stable-input ties. KNN-only: exact cosine distance then ID, using v1.1 correction. Other comparator ties: frozen ID after method keys.",
+    "universe": "Same approved provider/QC snapshot and non-route/commute policy for current route-aware panel; inventory selection versus controlled reranking named separately"
+  },
+  "held_out_ranking_execution_enabled": false,
+  "id": "dhakanest-ors-prehuman-specification-v1",
+  "knn": "Unchanged production property feature blocks, candidate-dependent scales, cosine distance, K=10. Full reference retains stable input-index boundary ties. Rent, traffic, labels and WSM scores are not KNN features.",
+  "methods_current_eight": [
+    "ORS_HYBRID_v1",
+    "ORS_KNN_ONLY_v1",
+    "ORS_WSM_ONLY_v1",
+    "ORS_FILTER_v1",
+    "ORS_AREA_FIRST_v1",
+    "ORS_RANDOM_TRIAL0_v1",
+    "ORS_NO_FAIRNESS_v1",
+    "ORS_EQUAL_DESTINATIONS_v1"
+  ],
+  "metrics": {
+    "not_computed_now": true,
+    "primary": "NDCG@10 with gain 2^relevance-1 and log2(rank+1) discount; IDCG over the COMPLETE judged common pool, not whole inventory",
+    "secondary": [
+      "NDCG@5",
+      "Fixed-K Precision@5 and @10 for relevance >=2",
+      "Judged-pool Recall@10 and MAP@10",
+      "Coverage",
+      "Empty-result rate",
+      "Commute-constraint satisfaction",
+      "Judgment completeness"
+    ],
+    "short_lists": "Unreturned ranks have zero gain, fixed K denominator; unjudged returned items are NOT relevance zero and block affected comparisons until protocol handling is resolved",
+    "zero_relevant": "Report count; exclude undefined NDCG/Recall/MAP/MRR cases from those aggregates, retaining coverage reporting and explicit denominators"
+  },
+  "partition_rules": {
+    "NR_exception": "Earlier non-commute held-out preparation exists separately and remains unchanged; it does not unlock ORS",
+    "development": "60 profiles, three original families; only development may be explored",
+    "held_out": "140 profiles, seven original families; no ranks or new outcomes accessed during consolidation",
+    "unlock": "Separate explicit authorization after supervisor-approved provider/QC, study scope, methods/metrics/exclusions and institutional requirements"
+  },
+  "pending": [
+    "Supervisor provider and QC decisions",
+    "Study scope and panel, budgets and family-aware analysis approval",
+    "Separate held-out preparation authorization",
+    "Ethics approval or documented exemption, consent, pilot and assessor training",
+    "Real independent judgments and locked labels",
+    "Final analysis and manuscript human-result sections"
+  ],
+  "proposed_quality_policy": "B_METADATA_AWARE, NOT APPROVED; 27283 ACCEPTED + 2481 ACCEPTED_WITH_CAVEAT + 236 REVIEW_REQUIRED",
+  "provider": {
+    "engine": "9.10.0",
+    "graph_date": "2026-09-21T10:31:27Z",
+    "modeled_not_traffic": true,
+    "name": "openrouteservice",
+    "osm_date_provider_reported": "2026-09-13T23:59:59Z",
+    "profile": "driving-car"
+  },
+  "questions": [
+    {
+      "alternative": "Positive difference for each tested contrast, assessed without assuming all contrasts succeed",
+      "id": "ORS_RQ1",
+      "null": "Family-weighted mean paired NDCG@10 difference is non-positive for each declared control",
+      "original_mapping": "RQ1/H1, provider/scope amendment required",
+      "question": "Within the approved synthetic scenario cohort and judged pool, how does full ORS hybrid relevance compare with area-first, filter, KNN-only and WSM-only controls?",
+      "status": "UNTESTED_REQUIRES_INDEPENDENT_LABELS"
+    },
+    {
+      "alternative": "Positive difference",
+      "id": "ORS_RQ2",
+      "null": "No positive family-weighted NDCG@10 difference",
+      "original_mapping": "Limited part of RQ2/H2: destination importance only",
+      "question": "Does original destination importance versus equal importance change independently judged relevance with common routes/constraints?",
+      "status": "UNTESTED; broader destination-awareness and no-commute contrasts deferred"
+    },
+    {
+      "alternative": "Difference is nonzero",
+      "id": "ORS_RQ3",
+      "null": "Paired family-weighted relevance difference is zero",
+      "original_mapping": "Supporting RQ4, NOT original workflow RQ3",
+      "question": "What changes when stored Rent Fairness is removed on the same full-method shortlist?",
+      "status": "UNTESTED_REQUIRES_INDEPENDENT_LABELS"
+    },
+    {
+      "id": "ORS_RQ4",
+      "original_mapping": "Descriptive part of RQ5",
+      "question": "How sensitive are development feasibility and ordering to the six frozen QC alternatives?",
+      "status": "COMPUTATIONAL_SENSITIVITY_COMPLETED; no relevance conclusion"
+    }
+  ],
+  "separate_variant": "NR_FOUR_CRITERION_NONCOMMUTE_v1; retained unchanged, not interchangeable labels or outcomes",
+  "statistics": {
+    "dependence": "Seven held-out families, not 140 or 14 independent groups. Shared fixed properties remain across partitions: no unseen-property generalization.",
+    "execution_enabled": false,
+    "intervals": "10000 paired family-block bootstrap resamples, seed 42, with within-family profiles retained together; percentile intervals descriptive and fragile with seven families. No automatic BCa use if unstable.",
+    "multiplicity": "Holm within each prespecified RQ contrast family, report raw/adjusted values and effect sizes; no significance generated here",
+    "power": "Not established; two variants per family cannot support a powered whole-benchmark or city-population claim. Exact sign-flip resolution and seven blocks severely limit inference.",
+    "primary_contrasts": [
+      "Hybrid versus area-first",
+      "Hybrid versus filtering",
+      "Hybrid versus ID-tie KNN-only",
+      "Hybrid versus WSM-only"
+    ],
+    "proposed_primary_estimand": "Equal-family mean of within-family profile mean paired NDCG@10 differences; retains profile means descriptively. This is a PROPOSED amendment of original equal-profile primary aggregation.",
+    "sensitivity": "Profile-macro estimates labeled secondary; missingness and approved candidate-pool assumptions declared before unblinding",
+    "tests": "If prospectively approved assumptions justify exchangeability, exact 2^7 family-level paired sign flips (128 assignments) for declared contrasts. Otherwise descriptive estimates only; no pseudoreplicated profile-IID significance."
+  },
+  "status": "DRAFT - SUPERVISOR AND ETHICS APPROVAL PENDING",
+  "threats": [
+    "Synthetic rental records and unverified area anchors",
+    "Modeled car durations, not real traffic or door-to-road access",
+    "Graph/date and provider-specific paths/snapping",
+    "Unknown QC candidates and candidate-dependent normalization/features",
+    "Symmetric stored rent-fairness formula and uncalibrated uncertainty",
+    "Small family count and shared fixed property inventory",
+    "Pooling bias and incomplete labels",
+    "Small-study scope and unverified timing assumptions"
+  ],
+  "uncertainty": "Any required REVIEW_REQUIRED route makes candidate feasibility unknown, never an automatic failure or success. Known violations on other resolved routes remain separate evidence.",
+  "variant": "ORS_COMMUTE_FIVE_CRITERION_WSM_V4",
+  "wsm": "Five unchanged criteria Location/Budget/Space/Amenities/Rent Fairness, original priority normalization; Budget is advertised-rent-only; stored assessments reused without inference. Advisory spending is not a criterion."
+}

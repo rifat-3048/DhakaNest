@@ -1,0 +1,118 @@
+{
+  "at_utc": "2026-11-04T05:34:32.850734+00:00",
+  "batch_id": "5d79a87de540c126889f3be53d52237b82526c2c22e90f23e686acc9a40f9419",
+  "error_details": null,
+  "http_response_received": true,
+  "http_status": 200,
+  "response": {
+    "destinations": [
+      {
+        "location": [
+          90.367611,
+          23.82483
+        ],
+        "snapped_distance": 3.15
+      },
+      {
+        "location": [
+          90.369354,
+          23.756722
+        ],
+        "snapped_distance": 20.31
+      }
+    ],
+    "distances": [
+      [
+        12909.18,
+        2861.34
+      ],
+      [
+        224.86,
+        9671.44
+      ]
+    ],
+    "durations": [
+      [
+        990.86,
+        319.95
+      ],
+      [
+        24.76,
+        800.27
+      ]
+    ],
+    "metadata": {
+      "attribution": "openrouteservice.org | OpenStreetMap contributors",
+      "engine": {
+        "build_date": "2026-08-13T11:53:14Z",
+        "graph_date": "2026-09-21T10:31:27Z",
+        "osm_date": "2026-09-13T23:59:59Z",
+        "version": "9.10.0"
+      },
+      "query": {
+        "destinations": [
+          "2",
+          "3"
+        ],
+        "locations": [
+          [
+            90.3740189,
+            23.7442088
+          ],
+          [
+            90.3665166,
+            23.8256627
+          ],
+          [
+            90.3675809,
+            23.8248253
+          ],
+          [
+            90.3691554,
+            23.7567008
+          ]
+        ],
+        "metrics": [
+          "distance",
+          "duration"
+        ],
+        "profile": "driving-car",
+        "profileName": "driving-car",
+        "responseType": "json",
+        "sources": [
+          "0",
+          "1"
+        ],
+        "units": "m"
+      },
+      "service": "matrix",
+      "timestamp": 1793770472626
+    },
+    "sources": [
+      {
+        "location": [
+          90.374294,
+          23.743793
+        ],
+        "snapped_distance": 54.08
+      },
+      {
+        "location": [
+          90.366546,
+          23.825494
+        ],
+        "snapped_distance": 19.05
+      }
+    ]
+  },
+  "response_bytes": 908,
+  "response_headers": {
+    "content-type": "application/json;charset=UTF-8",
+    "date": "Wed, 04 Nov 2026 05:34:32 GMT",
+    "x-ratelimit-limit": "500",
+    "x-ratelimit-remaining": "499",
+    "x-ratelimit-reset": "1793770472"
+  },
+  "response_http_sha256": "9e55a64617e6723f163dcc9fd8efcbaefdb22277ba531ccaa6c1cebcd8ae549d",
+  "status": "SUCCESS"
+}

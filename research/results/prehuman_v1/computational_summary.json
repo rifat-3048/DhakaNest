@@ -1,0 +1,54 @@
+{
+  "ablation_order_changes": {
+    "NR_NO_AMENITIES_v1": 28,
+    "NR_NO_RENT_FAIRNESS_v1": 56
+  },
+  "effectiveness_metrics": "NOT_COMPUTED_NO_HUMAN_LABELS",
+  "eligible_min_median_max": [
+    143,
+    430.0,
+    1512
+  ],
+  "mean_knn_reduction_fraction": 0.9685769375807889,
+  "partition": "development_only",
+  "perturbation_mean_jaccard": {
+    "budget:0.95": 0.9878787878787879,
+    "budget:1.05": 1.0,
+    "k:15": 0.6072594072594072,
+    "k:5": 0.5
+  },
+  "profiles": 60,
+  "repeatable_method_profiles": 360,
+  "runtime": {
+    "NR_AREA_FIRST_v1": {
+      "mean_seconds": 0.04883336555471437,
+      "measured_runs": 180,
+      "median_seconds": 0.03890774998581037
+    },
+    "NR_FILTER_v1": {
+      "mean_seconds": 0.04925545277526706,
+      "measured_runs": 180,
+      "median_seconds": 0.03898164996644482
+    },
+    "NR_HYBRID_v1": {
+      "mean_seconds": 0.060990599436788924,
+      "measured_runs": 180,
+      "median_seconds": 0.05454179993830621
+    },
+    "NR_KNN_v1": {
+      "mean_seconds": 0.06399150221388683,
+      "measured_runs": 180,
+      "median_seconds": 0.05374724994180724
+    },
+    "NR_RANDOM_v1": {
+      "mean_seconds": 0.04700888278247375,
+      "measured_runs": 180,
+      "median_seconds": 0.038083049992565066
+    },
+    "NR_WSM_v1": {
+      "mean_seconds": 0.10085676666090472,
+      "measured_runs": 180,
+      "median_seconds": 0.0885273499879986
+    }
+  }
+}

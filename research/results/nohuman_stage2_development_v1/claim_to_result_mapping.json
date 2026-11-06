@@ -1,0 +1,13 @@
+{
+  "KNN": "KNN_summary.json: reduction/determinism, not relevance retention",
+  "QC": "Six qc_sensitivity files; unknown not infeasible",
+  "WSM": "Per-profile independent component and weighted-order checks; no superiority claim",
+  "approval": false,
+  "baseline_efficiency": "efficiency_summary.json: warm prepared kernels and separate NR pipeline, not end-user latency",
+  "hard_filter_correctness": {
+    "source": "hard_filter_validation.json",
+    "status": "BLOCKED_RAW_READINESS"
+  },
+  "predictive_error": "XGBoost_historical_summary.json: historical candidate, not production-refit/current market",
+  "robustness": "weight_and_robustness_results.json: descriptive, no label-grounded outcomes"
+}

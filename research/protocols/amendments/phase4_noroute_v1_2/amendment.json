@@ -1,0 +1,17 @@
+{
+  "protocol_version": "1.2.0-phase4-noroute",
+  "status": "DRAFT - SUPERVISOR / ETHICS APPROVAL PENDING",
+  "parents": ["1.0.0", "1.1.0-phase3"],
+  "originals_overwritten": false,
+  "approval": {"preparation_authorized": true, "supervisor_approved": false, "ethics_approved": false, "human_collection_authorized": false, "held_out_evaluation_authorized": false},
+  "objective": "Independently assessed dwelling suitability under disclosed non-commute requirements in a synthetic benchmark; not complete home/commute suitability or observed market effectiveness.",
+  "deferred": ["RQ1/H1 complete-framework claim", "RQ2/H2 all destination/commute effects", "RQ3/H3 registered destination-first user study", "Original H4A/H4B/H4C full-method comparisons", "RQ5/H5 routing robustness", "Commute eligibility, journey-aware baseline, transport-spending validity, full five-criterion WSM v4 performance"],
+  "not_routing_dependent_but_not_executed": ["RQ6/H6 frozen XGBoost reliability; new market-calibration claims require independent observed rents"],
+  "questions": [
+    {"id": "NR_RQ1", "question": "Does the non-route hybrid improve held-out dwelling-relevance NDCG@10 over prespecified non-route comparisons?", "hypothesis": "NR_HYBRID_v1 has a positive mean paired NDCG@10 difference versus NR_FILTER_v1, NR_KNN_v1, and NR_WSM_v1.", "null": "Each corresponding mean paired difference is non-positive.", "status": "planned_not_tested"},
+    {"id": "NR_RQ2", "question": "What quality/retention/runtime changes arise from KNN selection and four-criterion reranking?", "hypothesis": "Reranking changes NDCG@10 on identical KNN shortlists; KNN changes relevant-candidate retention and computational cost versus all eligible candidates.", "null": "The respective paired differences are zero.", "status": "planned_not_tested"},
+    {"id": "NR_RQ3", "question": "Do stored rent-fairness and soft-amenity criteria change independently judged dwelling rankings?", "hypothesis": "Each prespecified criterion-removal ablation changes paired NDCG@10 relative to the same-shortlist hybrid.", "null": "The respective paired differences are zero.", "status": "planned_not_tested"}
+  ],
+  "validity_threats": ["Synthetic profiles and rentals, not market observations", "Only ten scenario families, seven held out", "Repeated properties and correlated profile variants", "Incomplete relevance judgments and nomination bias", "No commute validity", "Assessor subjectivity and small pilot", "Stored model error can affect ranking; independent relevance is not rent-calibration ground truth", "Missing recency makes filtering-only effectively identifier ordered"],
+  "approval_requirements": ["Supervisor signs revised estimand, hypotheses, comparison families and synthetic-data limits", "Institution determines ethics approval/exemption before recruitment", "Consent, compensation, privacy, retention and withdrawal approved", "Pilot rubric, missingness/quality/agreement gates and workload approved", "All methods/nominations validated and approved before final pool freeze", "Separate authorization before held-out evaluation"]
+}

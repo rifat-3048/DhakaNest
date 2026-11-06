@@ -1,0 +1,18 @@
+{
+  "access_date": "2026-11-05",
+  "scope": "Metadata, abstract and relevant methodological text checks against primary publications/API documentation; not a new exhaustive literature review",
+  "references": [
+    {"number": 1, "url": "https://arxiv.org/html/2404.16553v1", "status": "primary full text accessed; title/authors/conference DOI checked"},
+    {"number": 2, "url": "https://doi.org/10.3390/app11167502", "status": "Publisher URL returned429; primary published PDF accessed through historical paper link", "accessible_primary_pdf": "https://pdfs.semanticscholar.org/3d6a/e7ee5627f59a1de3abce5dce9230c1d823c2.pdf"},
+    {"number": 3, "url": "https://dwe.ng/pdf/reach.pdf", "status": "author-hosted primary PDF accessed; bibliographic identity and reachability method checked"},
+    {"number": 4, "url": "https://www.stat.berkeley.edu/~breiman/randomforest2001.pdf", "status": "author-hosted primary PDF accessed"},
+    {"number": 5, "url": "https://arxiv.org/abs/1603.02754", "status": "primary abstract/authors and KDD DOI checked"},
+    {"number": 6, "url": "https://arxiv.org/abs/1706.09516", "status": "primary abstract/authors/version record checked; publication-year identity retained from bibliography"},
+    {"number": 7, "url": "https://giscience.github.io/openrouteservice/api-reference/endpoints/matrix/", "status": "official Matrix documentation checked; current documentation is not substituted for frozen9.10.0 engine provenance"},
+    {"number": 8, "url": "https://project-osrm.org/docs/v5.24.0/api/", "status": "official OSRM5.x API checked; not evidence that ORS measurements are OSRM"},
+    {"number": 9, "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2023.1157899/full", "status": "primary survey accessed; historical literature-matrix identity preserved"},
+    {"number": 10, "url": "https://arxiv.org/abs/2309.11723", "status": "primary abstract/authors and WI-IAT DOI checked"}
+  ],
+  "cross_dataset_metric_superiority_claimed": false,
+  "publication_acceptance_for_DhakaNest_claimed": false
+}

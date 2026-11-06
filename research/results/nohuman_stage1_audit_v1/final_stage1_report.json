@@ -1,0 +1,61 @@
+{
+  "ML_files_unchanged": 92,
+  "all_200_computationally_feasible": true,
+  "all_200_new_run_measured": false,
+  "final_two_documents_generated": false,
+  "held_out_rankings_executed": 0,
+  "historical_research_files_verified": 25697,
+  "human_judgments_created": 0,
+  "meaning": "Stage1 audit/protocol preparation complete, NOT research hypotheses satisfied or study approved",
+  "memory": {
+    "available_bytes": 1272725504,
+    "peak_working_bytes": 267522048,
+    "total_bytes": 8344559616,
+    "working_bytes": 220360704
+  },
+  "new_rankings_executed": 0,
+  "new_routing_API_calls": 0,
+  "next_stage": "Development-only no-human computational harness and bounded experiments; explicit frozen-plan/QC authorization before held-out execution; separate final-document authorization afterward",
+  "policy_B_approved": false,
+  "production_protected_files_verified": 834,
+  "question_hypothesis_locators": 27,
+  "question_status_counts": {
+    "COMPLETED_WITH_VALID_EVIDENCE": 1,
+    "COMPUTATIONALLY_TESTABLE": 4,
+    "HUMAN_EVIDENCE_REQUIRED": 22
+  },
+  "recommended_scope": "COMBINED_FULL_COMPUTATIONAL_PLUS_INPUT_SELECTED_CASE_STUDY",
+  "runtime_seconds": 1056.125,
+  "supervisor_or_ethics_approval_granted": false,
+  "test_evidence": [
+    {
+      "modules": [
+        "research.nohuman_stage1.tests",
+        "research.tests.test_protocol_validation",
+        "research.tests.test_literature"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "research.ors_qc_resolution.tests",
+        "research.ors_integration.tests",
+        "research.ors_integration.comparator_tests"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "tests.test_recommendation_part1",
+        "tests.test_recommendation_part2",
+        "tests.test_recommendation_part3",
+        "tests.test_recommendation_part4",
+        "tests.test_recommendation_part5",
+        "tests.test_recommendation_part7"
+      ],
+      "returncode": 0
+    }
+  ],
+  "tracked_diff": "empty",
+  "verdict": "PASS"
+}

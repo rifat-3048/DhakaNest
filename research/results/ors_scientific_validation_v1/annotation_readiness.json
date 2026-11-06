@@ -1,0 +1,40 @@
+{
+  "blinding": "No methods, ranks, KNN similarity, WSM components/final scores, explanations or ratings in draft export",
+  "by_partition": {
+    "development": {
+      "COMMUTE_FEASIBLE": 1004,
+      "COMMUTE_VIOLATION": 42,
+      "NON_ROUTE_INELIGIBLE": 180,
+      "REVIEW_REQUIRED": 214
+    },
+    "final_held_out": {
+      "COMMUTE_FEASIBLE": 2451,
+      "NON_ROUTE_INELIGIBLE": 420,
+      "REVIEW_REQUIRED": 489
+    }
+  },
+  "draft_development_items": 3290,
+  "draft_development_judgments_at_three_raters": 9870,
+  "final_full_workload": "Undetermined until approved held-out nomination union and pilot",
+  "final_pool_frozen": false,
+  "held_out_export": "LOCKED pending approved methods/quality/exclusions",
+  "labels_created": 0,
+  "new_nomination_items_development": 2098,
+  "noncommute_package": "Separate, unchanged",
+  "original_4800_pair_three_rater_workload": 14400,
+  "original_pairs": 4800,
+  "overall_counts": {
+    "COMMUTE_FEASIBLE": 3455,
+    "COMMUTE_VIOLATION": 42,
+    "NON_ROUTE_INELIGIBLE": 600,
+    "REVIEW_REQUIRED": 703
+  },
+  "pool_change": "Audit all original pairs; withhold uncertain routes, retain explicit hard negatives, supplement development method-union nominations; held-out nominations await approval",
+  "readiness": "DRAFT only; approval, ethics and independent-assessor pilot required",
+  "route_only_counts_including_nonroute_negatives": {
+    "COMMUTE_FEASIBLE": 3943,
+    "COMMUTE_VIOLATION": 48,
+    "REVIEW_REQUIRED": 809
+  },
+  "unjudged_not_relevance_zero": true
+}

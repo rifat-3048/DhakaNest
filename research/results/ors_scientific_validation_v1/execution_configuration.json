@@ -1,0 +1,22 @@
+{
+  "acquisition": "research/results/ors_commute_acquisition_v2",
+  "amendment_sha256": "350687a5849d4828f340db94348522cdb107a195a7d31b02b015112acd421bfd",
+  "approval": false,
+  "held_out_counts": "Readiness only, no tuning",
+  "held_out_rankings": "LOCKED",
+  "k": 10,
+  "maximum_process_working_bytes": 536870912,
+  "network": "BLOCKED",
+  "new_api_requests": 0,
+  "quality_policy_sha256": "9404bc90f1438a4efe172920487b867b4d890cda137c96e8c53b44b9eac0559f",
+  "seed": 42,
+  "source_dataset": "research/datasets/benchmark_v1_1",
+  "source_files": {
+    "research/ors_integration/__init__.py": "85984c0b9f69403849b93b84981edcf9effa9bc974f2a95469bdf08edf448c11",
+    "research/ors_integration/adapter.py": "1a01d2d33cde83277d5ba8bc3a22596d3c123fb31a8eae7bc09c9594a545dc7e",
+    "research/ors_integration/quality.py": "8fefa33865c1c946e8d7d61e1697197e3249a272719ec6b6941b7608866ac883",
+    "research/ors_integration/run.py": "6e4d48a69878431ee226345f24c19f3fd07dcc2d83fc88877395747697e565cf",
+    "research/ors_integration/tests.py": "0749f60b3217e65b451853fb8228bf13123a6d4c11bd39eb70e6a5b5ab05d747",
+    "research/ors_integration/verify.py": "b6bac934d70159e853e5633dbd93f233b9c187c7cf9d2a46a62e2cb6264a4819"
+  }
+}

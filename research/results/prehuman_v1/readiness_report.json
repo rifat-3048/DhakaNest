@@ -1,0 +1,94 @@
+{
+  "approval_requirements": [
+    "Supervisor signs new preparation scope and any pending protocol refinements",
+    "Institutional ethics approval/exemption, consent and identity/access/retention/withdrawal procedures",
+    "Approve pilot QC thresholds, repeat policy, compensation and feasible main workload",
+    "Approve family-inference assumptions/comparisons and final material versions",
+    "Separate recruitment/collection/analysis authorization"
+  ],
+  "collection_enabled": false,
+  "configuration_approved": false,
+  "development_diagnostics": 60,
+  "elapsed_seconds_before_packaging": 321.98399999993853,
+  "environment": {
+    "dependencies": {
+      "numpy": "2.0.2",
+      "pydantic": "2.13.4",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.16.3"
+    },
+    "platform": "Windows-11-10.0.26100-SP0",
+    "processor_architecture": "AMD64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  },
+  "failed_tests": 0,
+  "heldout_preparation_profiles": 140,
+  "human_dependent": [
+    "Rubric comprehension and measured annotation time",
+    "Independent suitability ratings and cannot-judge rates",
+    "Pre-adjudication agreement and adjudication",
+    "NDCG/precision/retention effect estimates and statistics",
+    "Evidence-based effectiveness interpretation and final manuscript conclusion"
+  ],
+  "human_effectiveness_or_agreement_results": null,
+  "human_labels_generated": 0,
+  "limitations": [
+    "Synthetic fixed inventory, not observed rentals",
+    "Only seven held-out families; shared properties across splits",
+    "Pool-relative effectiveness only after independent labels",
+    "Large proposed judging workload needs review",
+    "No actual pilot comprehension, timing, agreement or labels",
+    "DPAPI/approval structure does not independently prove identity or ethics legitimacy",
+    "Original commute experiment remains incomplete"
+  ],
+  "main_pool_pairs_proposed": 12818,
+  "manuscript_status": "COMPLETE_PREHUMAN_DRAFT_WITH_EXPLICIT_HUMAN_RESULT_GAPS",
+  "meaning": "Technical overlay ready for human review, NOT approved or empirically complete",
+  "nominal_main_judgments_before_repeats": 38454,
+  "parent_memory": {
+    "enforcement": "Polling between bounded per-profile allocations, not a hard cap",
+    "minimum_available_physical_bytes": 631615488,
+    "monitor_failure": null,
+    "peak_process_working_bytes": 280952832
+  },
+  "preserved_files": 205,
+  "source_files": {
+    "research/preassessment/.gitignore": "2ab6dcab12d53cbc53447c455ceb77da6f02ed91d176d3a64277955da4d1bb32",
+    "research/preassessment/README.md": "e1b23ef0e97ffd6f9dfb87bd0838c0e873db8dc578ed8e724aa003dcbef71f27",
+    "research/preassessment/__init__.py": "de74e3985e70ce160a823eee1cf87504cc4c393e459e7158f54d70ce15acd322",
+    "research/preassessment/annotation_workflow.py": "ad0ac6c2af8744d9c1017d407691f038ead19ed179fc850dda04eabdc46ffaf3",
+    "research/preassessment/evaluate.py": "c5359f8f927b8289df43526629222d5afed2eca12a6e6a2995c8d2caf278b1dc",
+    "research/preassessment/experiments.py": "c86d3200c2a95c7e8d272c6a1dadd3c820981e2b46bdf3aefcf4d88e13b7f3b1",
+    "research/preassessment/freeze_proposal.json": "f7d0d0fc01d985b3e47afe1e2dcbff1a7dcbbf4d536206105e6968f26f8b6010",
+    "research/preassessment/methods.py": "ee1c66cda0edb56fb1992557556d571799819a8148de8a0c38f1c77c56608c0e",
+    "research/preassessment/paper.py": "a87280898def9f90b7624005e2c75647714a740bff901179081ee1df4f39eade",
+    "research/preassessment/run.py": "3c86eac17c5c981083c3e41692dbd3c8dae773650d269fa57508d721796b995c",
+    "research/preassessment/statistics.py": "139b7d6a028342b4dcd5e44c02bc615fe33af68e213b4875fe295fb885c284dc",
+    "research/preassessment/storage.py": "e7fa05c4162ff79dd15b51f1a2f2adfa57a9a0794845f8256725506be5a8cb83",
+    "research/preassessment/tests.py": "a047ce2559b37ff1eb951e274d182e6da2532c8fb465402690f2bf65bf1a6069"
+  },
+  "stages_completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "test_execution_counts": {
+    "backend_regressions": 75,
+    "noncommute_tests": 56,
+    "preassessment_tests": 27,
+    "research_regressions": 20,
+    "stage1_tests": 2,
+    "stage2_tests": 7,
+    "stage3_tests": 4,
+    "stage4_tests": 7,
+    "stage5_tests": 7,
+    "usability_tests": 23
+  },
+  "tracked_diff": "empty",
+  "verdict": "PRE-HUMAN READY"
+}

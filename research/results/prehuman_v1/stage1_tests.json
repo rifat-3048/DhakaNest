@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "research.preassessment.tests.IntegrityTests",
+    "-v"
+  ],
+  "count": 2,
+  "exit_code": 0,
+  "stderr": "test_freeze_preserves_draft_and_single_primary (research.preassessment.tests.IntegrityTests.test_freeze_preserves_draft_and_single_primary) ... ok\ntest_previous_packages_match_seals (research.preassessment.tests.IntegrityTests.test_previous_packages_match_seals) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.514s\n\nOK\n",
+  "stdout": "PREHUMAN_TEST_MEMORY={\"available_bytes\": 967294976, \"peak_working_bytes\": 163565568, \"total_bytes\": 8344559616, \"working_bytes\": 161484800}\n"
+}

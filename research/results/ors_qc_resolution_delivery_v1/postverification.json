@@ -1,0 +1,127 @@
+{
+  "all_frozen_source_hashes_match": true,
+  "blinded_sample_items": 318,
+  "development_rank_files_verified": 360,
+  "held_out_rank_files": 0,
+  "original_physical_keys_each_scenario": 30000,
+  "packages": {
+    "numpy": "2.0.2",
+    "pydantic": "2.13.4",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "postcheck_source_sha256": "e455b07fed93566d6dfa1a7082a36cb96f67321667b26b2570888b1c7313323d",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "qc_checksums_sha256": "1dbe3230afc41ad5a9ebd5613c5c8698d04dbcb85b2639535b0133ed4fcc99b9",
+  "sealed_qc_members_verified": 393,
+  "stability_relative_to_B": {
+    "A_CONSERVATIVE": {
+      "common_location_scores_changed_vs_B": 0,
+      "hybrid_members_changed_profiles_vs_B": [
+        "tenant-03-01",
+        "tenant-03-05",
+        "tenant-03-09",
+        "tenant-03-13",
+        "tenant-03-17",
+        "tenant-04-03",
+        "tenant-04-11",
+        "tenant-04-15",
+        "tenant-08-08",
+        "tenant-08-20"
+      ],
+      "hybrid_order_changed_profiles_vs_B": [
+        "tenant-03-01",
+        "tenant-03-05",
+        "tenant-03-09",
+        "tenant-03-13",
+        "tenant-03-17",
+        "tenant-04-03",
+        "tenant-04-11",
+        "tenant-04-15",
+        "tenant-08-08",
+        "tenant-08-20"
+      ],
+      "not_effectiveness": true
+    },
+    "B_METADATA_AWARE": {
+      "common_location_scores_changed_vs_B": 0,
+      "hybrid_members_changed_profiles_vs_B": [],
+      "hybrid_order_changed_profiles_vs_B": [],
+      "not_effectiveness": true
+    },
+    "C_RELAXED_200": {
+      "common_location_scores_changed_vs_B": 0,
+      "hybrid_members_changed_profiles_vs_B": [
+        "tenant-08-17",
+        "tenant-08-18",
+        "tenant-08-19",
+        "tenant-08-20"
+      ],
+      "hybrid_order_changed_profiles_vs_B": [
+        "tenant-08-17",
+        "tenant-08-18",
+        "tenant-08-19",
+        "tenant-08-20"
+      ],
+      "not_effectiveness": true
+    },
+    "C_RELAXED_250": {
+      "common_location_scores_changed_vs_B": 0,
+      "hybrid_members_changed_profiles_vs_B": [
+        "tenant-08-17",
+        "tenant-08-18",
+        "tenant-08-19",
+        "tenant-08-20"
+      ],
+      "hybrid_order_changed_profiles_vs_B": [
+        "tenant-08-17",
+        "tenant-08-18",
+        "tenant-08-19",
+        "tenant-08-20"
+      ],
+      "not_effectiveness": true
+    },
+    "C_STRICT_100": {
+      "common_location_scores_changed_vs_B": 240,
+      "hybrid_members_changed_profiles_vs_B": [
+        "tenant-04-01",
+        "tenant-04-02",
+        "tenant-04-03",
+        "tenant-04-04",
+        "tenant-04-09",
+        "tenant-04-10",
+        "tenant-04-11",
+        "tenant-04-12",
+        "tenant-04-17",
+        "tenant-04-18",
+        "tenant-04-19",
+        "tenant-04-20"
+      ],
+      "hybrid_order_changed_profiles_vs_B": [
+        "tenant-04-01",
+        "tenant-04-02",
+        "tenant-04-03",
+        "tenant-04-04",
+        "tenant-04-09",
+        "tenant-04-10",
+        "tenant-04-11",
+        "tenant-04-12",
+        "tenant-04-17",
+        "tenant-04-18",
+        "tenant-04-19",
+        "tenant-04-20"
+      ],
+      "not_effectiveness": true
+    },
+    "Z_MODELED_ZERO": {
+      "common_location_scores_changed_vs_B": 2633,
+      "hybrid_members_changed_profiles_vs_B": [],
+      "hybrid_order_changed_profiles_vs_B": [],
+      "not_effectiveness": true
+    }
+  },
+  "top10_nomination_coverage": "All current eight conditions for six sampled development profiles",
+  "tracked_changes": false,
+  "verdict": "PASS"
+}

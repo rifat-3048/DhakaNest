@@ -1,0 +1,11 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "research.protocols.validate_protocols"
+  ],
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "{\n  \"status\": \"ok\",\n  \"protocol_files\": 8,\n  \"research_questions\": 6,\n  \"hypotheses\": 8,\n  \"baselines\": 8,\n  \"ablations\": 9,\n  \"metrics\": 12\n}\n"
+}

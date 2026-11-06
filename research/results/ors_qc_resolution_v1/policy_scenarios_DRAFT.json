@@ -1,0 +1,55 @@
+{
+  "approved": false,
+  "calibration_tolerance": "max(1 metre, 1% of provider offset); fixed before comparisons",
+  "derived_coordinate_rounding_guard_m": 1.0,
+  "extra_travel_time": "None invented or added; doorstep access remains unmeasured",
+  "independent_solver_tolerance_m": 0.001,
+  "metadata_aware_preference_basis": "Independently validated coordinate evidence, not recommender performance",
+  "scenarios": [
+    {
+      "derived_missing": false,
+      "id": "A_CONSERVATIVE",
+      "modeled_zero": false,
+      "threshold_m": 150
+    },
+    {
+      "derived_missing": true,
+      "id": "B_METADATA_AWARE",
+      "modeled_zero": false,
+      "threshold_m": 150
+    },
+    {
+      "derived_missing": true,
+      "id": "C_STRICT_100",
+      "modeled_zero": false,
+      "threshold_m": 100
+    },
+    {
+      "derived_missing": true,
+      "id": "C_RELAXED_200",
+      "modeled_zero": false,
+      "threshold_m": 200
+    },
+    {
+      "derived_missing": true,
+      "id": "C_RELAXED_250",
+      "modeled_zero": false,
+      "threshold_m": 250
+    },
+    {
+      "derived_missing": true,
+      "id": "Z_MODELED_ZERO",
+      "modeled_zero": true,
+      "threshold_m": 150
+    }
+  ],
+  "status": "DRAFT - SUPERVISOR APPROVAL PENDING",
+  "threshold_justification": {
+    "100": "Stricter spatial-displacement screen",
+    "150": "Inherited review trigger, not an optimum",
+    "200": "50 m relaxed boundary around inherited trigger",
+    "250": "Outer sensitivity bound, not a justified primary threshold"
+  },
+  "threshold_selection": "No winner chosen from candidate counts or ranks; no held-out outcome access",
+  "zero_sensitivity": "Road-model-only scenario; never claims zero access/door-to-door time"
+}

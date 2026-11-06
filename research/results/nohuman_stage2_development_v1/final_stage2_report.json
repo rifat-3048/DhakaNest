@@ -1,0 +1,168 @@
+{
+  "KNN": {
+    "ID_boundary_different_profiles": 60,
+    "input_candidates": {
+      "max": 1249,
+      "median": 424.0,
+      "min": 143,
+      "n": 60,
+      "p90": 858
+    },
+    "reduction_percent": {
+      "max": 99.19935948759007,
+      "median": 97.64150943396226,
+      "min": 93.00699300699301,
+      "n": 60,
+      "p90": 98.83449883449883
+    },
+    "retention_of_relevant_properties": "UNKNOWN_NO_LABELS",
+    "shortlist": {
+      "max": 10,
+      "median": 10.0,
+      "min": 10,
+      "n": 60,
+      "p90": 10
+    }
+  },
+  "NR_separate_timing_runs": 180,
+  "ablation_records": 480,
+  "all_source_and_frozen_data_unchanged": true,
+  "baseline_timing_runs": 1260,
+  "development_families": [
+    "family",
+    "hospital_access",
+    "strict_commute"
+  ],
+  "development_profiles": 60,
+  "execution_complete": true,
+  "final_two_documents_generated": false,
+  "hard_cases": {
+    "boundary_failures": [
+      "nonpositive_rent_zero",
+      "nonpositive_rent_negative"
+    ],
+    "failed": 5,
+    "passed": 49,
+    "total": 54
+  },
+  "held_out_rankings": 0,
+  "human_judgments": 0,
+  "memory": {
+    "available_bytes": 954990592,
+    "peak_working_bytes": 496005120,
+    "total_bytes": 8344559616,
+    "working_bytes": 488173568
+  },
+  "new_API_calls": 0,
+  "protected_files_reverified": 1539,
+  "qc_scenarios_reexecuted": 6,
+  "remaining": [
+    "Review raw-record readiness defects if present; no production fixes authorized",
+    "Freeze methods/QC/analysis and retain provisional-policy status",
+    "Separate explicit authorization before140 held-out computational profiles",
+    "Final document authorization later"
+  ],
+  "robustness_records": 1080,
+  "runtime_seconds": 198.5,
+  "soft_cases": {
+    "cases": [
+      {
+        "id": "budget_4000_9000",
+        "passed": true
+      },
+      {
+        "id": "budget_9000_9000",
+        "passed": true
+      },
+      {
+        "id": "budget_10000_9000",
+        "passed": true
+      },
+      {
+        "id": "budget_0_0",
+        "passed": true
+      },
+      {
+        "id": "budget_-1_9000",
+        "passed": true
+      },
+      {
+        "id": "budget_1000_nan",
+        "passed": true
+      },
+      {
+        "id": "invalid_fairness_6",
+        "passed": true
+      },
+      {
+        "id": "invalid_fairness_7",
+        "passed": true
+      },
+      {
+        "id": "invalid_fairness_8",
+        "passed": true
+      },
+      {
+        "id": "fairness_0",
+        "passed": true
+      },
+      {
+        "id": "fairness_15",
+        "passed": true
+      },
+      {
+        "id": "fairness_-15",
+        "passed": true
+      },
+      {
+        "id": "fairness_30",
+        "passed": true
+      },
+      {
+        "id": "fairness_-30",
+        "passed": true
+      },
+      {
+        "id": "priority_schema_0",
+        "passed": true
+      },
+      {
+        "id": "priority_schema_6",
+        "passed": true
+      }
+    ],
+    "failed": 0,
+    "total": 16
+  },
+  "tests": [
+    {
+      "modules": [
+        "research.nohuman_stage2.tests",
+        "research.nohuman_stage1.tests",
+        "research.ors_qc_resolution.tests",
+        "research.ors_integration.comparator_tests"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "research.tests.test_candidate_construction",
+        "research.tests.test_protocol_validation",
+        "research.tests.test_offline_fixture"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "tests.test_recommendation_part1",
+        "tests.test_recommendation_part2",
+        "tests.test_recommendation_part3",
+        "tests.test_recommendation_part4",
+        "tests.test_recommendation_part5",
+        "tests.test_recommendation_part7"
+      ],
+      "returncode": 0
+    }
+  ],
+  "verdict": "PARTIAL"
+}

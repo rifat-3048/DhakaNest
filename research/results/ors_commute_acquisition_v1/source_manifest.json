@@ -1,0 +1,14 @@
+{
+  "coordinate_precision": "Original float values preserved, lon/lat only at transport boundary",
+  "endpoint": "https://api.heigit.org/openrouteservice/v2/matrix/driving-car",
+  "engines": {},
+  "input_sha256": {
+    "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+    "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+  },
+  "new_overlay_only": true,
+  "original_file_order_preserved": true,
+  "original_source_manifest_sha256": "ac0691b10549a600dd1a6a3fdec16802a4eac25860ded3d6d57ce74d4443c39a",
+  "profile": "driving-car",
+  "provider": "openrouteservice"
+}

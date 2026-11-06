@@ -1,0 +1,2607 @@
+[
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Lalmatia",
+      "micro_area": "Lalmatia"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 1455.0,
+      "asking_rent_bdt": 48500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Lalmatia",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Lalmatia",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-fc4a9208a411618acee590cb",
+    "pair_id": "pair-1760e38ff08d73166cf84838",
+    "profile_id": "tenant-03-20",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "Gas Connection",
+        "Security Guard"
+      ],
+      "area_sqft": 1395.0,
+      "asking_rent_bdt": 33000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 3,
+      "broad_area": "Motijheel",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Naya Paltan",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": null,
+      "furnishing_statuses": [
+        "furnished"
+      ],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 37500.0,
+      "minimum_area_sqft": 480.0,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": 4000.0,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1100.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-0235e4f889d2b884813f703f",
+    "pair_id": "pair-1f176743fefdb50c06341b18",
+    "profile_id": "tenant-08-14",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mohammadpur",
+      "micro_area": "Tajmahal Road"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "CCTV",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access"
+      ],
+      "area_sqft": 1625.0,
+      "asking_rent_bdt": 35000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Banasree",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Block D",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-f0a85bccab680e16b0928ee2",
+    "pair_id": "pair-21134f33a0d892eb1b46fb24",
+    "profile_id": "tenant-03-17",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mohammadpur",
+      "micro_area": "Tajmahal Road"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Balcony",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Security Guard"
+      ],
+      "area_sqft": 1490.0,
+      "asking_rent_bdt": 59500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 3,
+      "broad_area": "Gulshan",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Gulshan 2",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-bd476cf26069d59065637135",
+    "pair_id": "pair-36f2b0977af49c2cafdfb66c",
+    "profile_id": "tenant-03-17",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Lift",
+        "Security Guard"
+      ],
+      "area_sqft": 2030.0,
+      "asking_rent_bdt": 45000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Motijheel",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Naya Paltan",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-12-01",
+      "furnishing_statuses": [
+        "semi_furnished"
+      ],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 45000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Balcony"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1200.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-029348454e4072490f065691",
+    "pair_id": "pair-3b19d541d7e0ec2e05803b2d",
+    "profile_id": "tenant-04-12",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 1460.0,
+      "asking_rent_bdt": 40000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 2,
+      "broad_area": "Khilgaon",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Tilpapara",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 40000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1000.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-3295f4b6424e0e7bb70eb4f3",
+    "pair_id": "pair-3c16c45e063a5fde65fcaf24",
+    "profile_id": "tenant-04-04",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "CCTV",
+        "Generator",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 480.0,
+      "asking_rent_bdt": 14000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 1,
+      "bedrooms": 1,
+      "broad_area": "Gulshan",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Gulshan 2",
+      "property_type": "room"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": null,
+      "furnishing_statuses": [
+        "furnished"
+      ],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 37500.0,
+      "minimum_area_sqft": 480.0,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": 4000.0,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1100.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-06cfc7351a7493469cf444b4",
+    "pair_id": "pair-3c303176ee1e47339ef19452",
+    "profile_id": "tenant-08-14",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Gas Connection",
+        "Parking",
+        "Security Guard"
+      ],
+      "area_sqft": 1170.0,
+      "asking_rent_bdt": 25000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Lalmatia",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Lalmatia",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 30000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 800.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-00784391aaa4a571d436d75c",
+    "pair_id": "pair-3f2abcd6e21ce1a5aec30196",
+    "profile_id": "tenant-08-02",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Balcony"
+      ],
+      "area_sqft": 990.0,
+      "asking_rent_bdt": 15000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Banani",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Banani",
+      "property_type": "sublet"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-12-01",
+      "furnishing_statuses": [
+        "semi_furnished"
+      ],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 45000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Balcony"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1200.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-c3d191852c9a523fb7aca791",
+    "pair_id": "pair-3f9070c045136c6a95a4cce5",
+    "profile_id": "tenant-04-12",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Lalmatia",
+      "micro_area": "Lalmatia"
+    },
+    "dwelling": {
+      "amenities": [
+        "Backup Water Supply",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 2275.0,
+      "asking_rent_bdt": 62000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Uttara",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Sector 7",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-ef777853621d193194e6508b",
+    "pair_id": "pair-3fe674b2d1ea870f8eabcb9b",
+    "profile_id": "tenant-03-20",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Parking"
+      ],
+      "area_sqft": 1870.0,
+      "asking_rent_bdt": 30000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Motijheel",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Naya Paltan",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 40000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1000.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-df96ea0825f2f198c67a18b5",
+    "pair_id": "pair-44b3cde1421c493db375bbb2",
+    "profile_id": "tenant-04-04",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Lalmatia",
+      "micro_area": "Lalmatia"
+    },
+    "dwelling": {
+      "amenities": [
+        "Backup Water Supply",
+        "Generator",
+        "Security Guard"
+      ],
+      "area_sqft": 2595.0,
+      "asking_rent_bdt": 30000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 5,
+      "bedrooms": 6,
+      "broad_area": "Mirpur",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Pallabi",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-a41e3606e1f7028bc13c70a6",
+    "pair_id": "pair-45794e9271aae3b6c584a941",
+    "profile_id": "tenant-03-20",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Backup Water Supply",
+        "Balcony",
+        "Gas Connection",
+        "Generator",
+        "Security Guard"
+      ],
+      "area_sqft": 1100.0,
+      "asking_rent_bdt": 24500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Dhanmondi",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Dhanmondi",
+      "property_type": "sublet"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": null,
+      "furnishing_statuses": [
+        "furnished"
+      ],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 37500.0,
+      "minimum_area_sqft": 480.0,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": 4000.0,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1100.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-01a14d20372789025306c4bc",
+    "pair_id": "pair-4d13ca17d708a031a7ff294e",
+    "profile_id": "tenant-08-14",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mohammadpur",
+      "micro_area": "Tajmahal Road"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access"
+      ],
+      "area_sqft": 1850.0,
+      "asking_rent_bdt": 49000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Mohammadpur",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Tajmahal Road",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-ed98f8d1d3900430f6eefb8e",
+    "pair_id": "pair-4f2b32d35d871409b61d455f",
+    "profile_id": "tenant-03-17",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Gas Connection"
+      ],
+      "area_sqft": 1845.0,
+      "asking_rent_bdt": 30000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Motijheel",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Naya Paltan",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 30000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 800.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-000a648229c38b8e8a618c2b",
+    "pair_id": "pair-4fb81d20f2692b0077801871",
+    "profile_id": "tenant-08-02",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Generator"
+      ],
+      "area_sqft": 1605.0,
+      "asking_rent_bdt": 40000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 4,
+      "broad_area": "Gulshan",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Gulshan 2",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 40000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1000.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-18804708c99c45fa17d75fd6",
+    "pair_id": "pair-570e131ab8841f80d75698fd",
+    "profile_id": "tenant-04-04",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mohammadpur",
+      "micro_area": "Tajmahal Road"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "CCTV",
+        "Parking",
+        "Security Guard"
+      ],
+      "area_sqft": 1420.0,
+      "asking_rent_bdt": 20500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 3,
+      "broad_area": "Mirpur",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Pallabi",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-ada7cdfa521c5cbba2817d6a",
+    "pair_id": "pair-5746d2cb3c1cfc510193d0ac",
+    "profile_id": "tenant-03-17",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "Gas Connection",
+        "Generator",
+        "Parking",
+        "Rooftop Access"
+      ],
+      "area_sqft": 1290.0,
+      "asking_rent_bdt": 20500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Mirpur",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Pallabi",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-12-01",
+      "furnishing_statuses": [
+        "semi_furnished"
+      ],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 45000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Balcony"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1200.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-06a111f0c65132584f1815fc",
+    "pair_id": "pair-6f5196c152ec9e31e3a0c07c",
+    "profile_id": "tenant-04-12",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "CCTV",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 985.0,
+      "asking_rent_bdt": 28500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 2,
+      "broad_area": "Banani",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Banani",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": null,
+      "furnishing_statuses": [
+        "furnished"
+      ],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 37500.0,
+      "minimum_area_sqft": 480.0,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": 4000.0,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1100.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-dd1ff348d55f9cc35b42188f",
+    "pair_id": "pair-7174ae4c1fdef69808236f03",
+    "profile_id": "tenant-08-14",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mohammadpur",
+      "micro_area": "Tajmahal Road"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "Generator",
+        "Lift",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 2270.0,
+      "asking_rent_bdt": 66000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Mohammadpur",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Tajmahal Road",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-af92314ac022254b0fc65d18",
+    "pair_id": "pair-749688cf616b0bc6a063c86a",
+    "profile_id": "tenant-03-17",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mohammadpur",
+      "micro_area": "Tajmahal Road"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Security Guard"
+      ],
+      "area_sqft": 1620.0,
+      "asking_rent_bdt": 31500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 4,
+      "broad_area": "Motijheel",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Naya Paltan",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-0151700aeea6ec3883915c0b",
+    "pair_id": "pair-770b7caf3572a884e669fd63",
+    "profile_id": "tenant-03-17",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mohammadpur",
+      "micro_area": "Tajmahal Road"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Generator",
+        "Parking",
+        "Security Guard"
+      ],
+      "area_sqft": 2705.0,
+      "asking_rent_bdt": 64000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 5,
+      "bedrooms": 6,
+      "broad_area": "Rampura",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "East Rampura",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-c44205711e247f60bcc19fca",
+    "pair_id": "pair-78a598309e8ac32079fe490c",
+    "profile_id": "tenant-03-17",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking"
+      ],
+      "area_sqft": 1040.0,
+      "asking_rent_bdt": 20500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 2,
+      "broad_area": "Khilgaon",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Tilpapara",
+      "property_type": "sublet"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-12-01",
+      "furnishing_statuses": [
+        "semi_furnished"
+      ],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 45000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Balcony"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1200.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-b6a204505673da141ee8d243",
+    "pair_id": "pair-796c55a55e2f81b552b100b8",
+    "profile_id": "tenant-04-12",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Backup Water Supply",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 860.0,
+      "asking_rent_bdt": 22500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 2,
+      "broad_area": "Mohammadpur",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Tajmahal Road",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 40000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1000.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-0023018c6b83c72fe8ffc822",
+    "pair_id": "pair-79a2a15e9085f22884249b89",
+    "profile_id": "tenant-04-04",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "CCTV",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access"
+      ],
+      "area_sqft": 630.0,
+      "asking_rent_bdt": 14500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 1,
+      "bedrooms": 1,
+      "broad_area": "Dhanmondi",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Dhanmondi",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": null,
+      "furnishing_statuses": [
+        "furnished"
+      ],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 37500.0,
+      "minimum_area_sqft": 480.0,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": 4000.0,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1100.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-c6a7eeba0fd3efbd0723b14c",
+    "pair_id": "pair-7c9202a4a0b60aee520ff426",
+    "profile_id": "tenant-08-14",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Lalmatia",
+      "micro_area": "Lalmatia"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Balcony",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Security Guard"
+      ],
+      "area_sqft": 1490.0,
+      "asking_rent_bdt": 59500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 3,
+      "broad_area": "Gulshan",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Gulshan 2",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-bd476cf26069d59065637135",
+    "pair_id": "pair-8b31ea8306ebaaf48e965fa8",
+    "profile_id": "tenant-03-20",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "CCTV",
+        "Gas Connection",
+        "Lift",
+        "Parking",
+        "Rooftop Access"
+      ],
+      "area_sqft": 520.0,
+      "asking_rent_bdt": 10500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 1,
+      "bedrooms": 1,
+      "broad_area": "Khilgaon",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Tilpapara",
+      "property_type": "room"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 30000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 800.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-0de8e290d1224c2df51917c8",
+    "pair_id": "pair-8f94c40ee45e56428923cc13",
+    "profile_id": "tenant-08-02",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 1480.0,
+      "asking_rent_bdt": 37500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 2,
+      "broad_area": "Rampura",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "East Rampura",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": null,
+      "furnishing_statuses": [
+        "furnished"
+      ],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 37500.0,
+      "minimum_area_sqft": 480.0,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": 4000.0,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1100.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-0b28ccfc732e64520a0c719d",
+    "pair_id": "pair-96a2f67173e6cba38e424837",
+    "profile_id": "tenant-08-14",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Lalmatia",
+      "micro_area": "Lalmatia"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "CCTV",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access"
+      ],
+      "area_sqft": 1625.0,
+      "asking_rent_bdt": 35000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Banasree",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Block D",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-f0a85bccab680e16b0928ee2",
+    "pair_id": "pair-98f3a68be17cc4e3df994b25",
+    "profile_id": "tenant-03-20",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Lalmatia",
+      "micro_area": "Lalmatia"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 2050.0,
+      "asking_rent_bdt": 53000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 4,
+      "broad_area": "Bashundhara R/A",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Block C",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-011b827ce9c32b1b0dff11e4",
+    "pair_id": "pair-9d8cb65622e695b4d9f88bd1",
+    "profile_id": "tenant-03-20",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Gas Connection"
+      ],
+      "area_sqft": 1520.0,
+      "asking_rent_bdt": 19000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 4,
+      "broad_area": "Bashundhara R/A",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Block C",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 30000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 800.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-281043809f0b935f2d00784f",
+    "pair_id": "pair-9e13df8d5a17fec41219a599",
+    "profile_id": "tenant-08-02",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Lalmatia",
+      "micro_area": "Lalmatia"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 1850.0,
+      "asking_rent_bdt": 41000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Rampura",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "East Rampura",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-318bd127a66d6b5396fb867a",
+    "pair_id": "pair-a4a33efd5846e80bf7e5f387",
+    "profile_id": "tenant-03-20",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Lift"
+      ],
+      "area_sqft": 955.0,
+      "asking_rent_bdt": 15500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 2,
+      "broad_area": "Rampura",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "East Rampura",
+      "property_type": "sublet"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 40000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1000.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-44880de9e11a176eaccb1902",
+    "pair_id": "pair-a9305be0f8b1bd864b778e28",
+    "profile_id": "tenant-04-04",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Gas Connection",
+        "Generator",
+        "Parking"
+      ],
+      "area_sqft": 1715.0,
+      "asking_rent_bdt": 40000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 4,
+      "broad_area": "Dhanmondi",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Dhanmondi",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 40000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1000.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-84659e31851a20df8a388614",
+    "pair_id": "pair-aa22fad04ee72944bb416f61",
+    "profile_id": "tenant-04-04",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Lalmatia",
+      "micro_area": "Lalmatia"
+    },
+    "dwelling": {
+      "amenities": [
+        "Gas Connection",
+        "Generator",
+        "Parking"
+      ],
+      "area_sqft": 2005.0,
+      "asking_rent_bdt": 58500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Banani",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Banani",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-2198b5233eae3b252d3d59f7",
+    "pair_id": "pair-b0f5893f5a581f34fb73dc0b",
+    "profile_id": "tenant-03-20",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 2130.0,
+      "asking_rent_bdt": 45000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Motijheel",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Naya Paltan",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-12-01",
+      "furnishing_statuses": [
+        "semi_furnished"
+      ],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 45000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Balcony"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1200.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-02f986309b9309971b7ca2ae",
+    "pair_id": "pair-b6fd0b7cc76b59e01639efe6",
+    "profile_id": "tenant-04-12",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Balcony",
+        "Lift",
+        "Rooftop Access"
+      ],
+      "area_sqft": 2005.0,
+      "asking_rent_bdt": 45000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Motijheel",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Naya Paltan",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-12-01",
+      "furnishing_statuses": [
+        "semi_furnished"
+      ],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 45000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Balcony"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1200.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-2ebec125451ccca15bee7c65",
+    "pair_id": "pair-bc93c19ec35d77b44b63f123",
+    "profile_id": "tenant-04-12",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Lift",
+        "Rooftop Access"
+      ],
+      "area_sqft": 1200.0,
+      "asking_rent_bdt": 21500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 3,
+      "broad_area": "Bashundhara R/A",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Block C",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-12-01",
+      "furnishing_statuses": [
+        "semi_furnished"
+      ],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 45000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Balcony"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1200.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-ca2ed1e50473cae17f125494",
+    "pair_id": "pair-c5f248d1b69a3a3bb58d2230",
+    "profile_id": "tenant-04-12",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Backup Water Supply",
+        "Generator",
+        "Security Guard"
+      ],
+      "area_sqft": 2595.0,
+      "asking_rent_bdt": 30000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 5,
+      "bedrooms": 6,
+      "broad_area": "Mirpur",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Pallabi",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 30000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 800.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-a41e3606e1f7028bc13c70a6",
+    "pair_id": "pair-c7bc08d7205539e8b1622c8e",
+    "profile_id": "tenant-08-02",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access"
+      ],
+      "area_sqft": 1690.0,
+      "asking_rent_bdt": 37500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 3,
+      "broad_area": "Rampura",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "East Rampura",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": null,
+      "furnishing_statuses": [
+        "furnished"
+      ],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 37500.0,
+      "minimum_area_sqft": 480.0,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": 4000.0,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1100.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-27bacbc99906c60884965f17",
+    "pair_id": "pair-c8fe1b3727fc42c5a5ea8d0b",
+    "profile_id": "tenant-08-14",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "CCTV",
+        "Gas Connection",
+        "Lift",
+        "Parking",
+        "Security Guard"
+      ],
+      "area_sqft": 785.0,
+      "asking_rent_bdt": 19000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 2,
+      "broad_area": "Uttara",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Sector 7",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 40000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1000.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-aa931230492401d3e5e60319",
+    "pair_id": "pair-d7db63e98c777e4e3380d1ee",
+    "profile_id": "tenant-04-04",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mohammadpur",
+      "micro_area": "Tajmahal Road"
+    },
+    "dwelling": {
+      "amenities": [
+        "Gas Connection",
+        "Generator",
+        "Parking"
+      ],
+      "area_sqft": 2005.0,
+      "asking_rent_bdt": 58500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Banani",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Banani",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2027-01-01",
+      "furnishing_statuses": [],
+      "household_size": 4,
+      "maximum_area_sqft": 2900.0,
+      "maximum_rent_bdt": 60000.0,
+      "minimum_area_sqft": 870.0,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 3,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Backup Water Supply"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1850.0,
+      "property_types": [
+        "apartment",
+        "house"
+      ]
+    },
+    "listing_id": "listing-2198b5233eae3b252d3d59f7",
+    "pair_id": "pair-d8e450cd0088708fa0a84b95",
+    "profile_id": "tenant-03-17",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Balcony",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Parking",
+        "Rooftop Access",
+        "Security Guard"
+      ],
+      "area_sqft": 2055.0,
+      "asking_rent_bdt": 36500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 4,
+      "broad_area": "Mirpur",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Pallabi",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 40000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1000.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-d0e8816b232455adb92b133d",
+    "pair_id": "pair-dde415f05dcf99cb2ae2fd32",
+    "profile_id": "tenant-04-04",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Mirpur",
+      "micro_area": "Pallabi"
+    },
+    "dwelling": {
+      "amenities": [
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Parking",
+        "Security Guard"
+      ],
+      "area_sqft": 1695.0,
+      "asking_rent_bdt": 28500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 3,
+      "bedrooms": 4,
+      "broad_area": "Rampura",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "East Rampura",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-12-01",
+      "furnishing_statuses": [
+        "semi_furnished"
+      ],
+      "household_size": 3,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 45000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 2,
+      "minimum_bedrooms": 2,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [
+        "Balcony"
+      ],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 10,
+      "preferred_area_sqft": 1200.0,
+      "property_types": [
+        "apartment",
+        "sublet"
+      ]
+    },
+    "listing_id": "listing-0759911632011d021b912b6a",
+    "pair_id": "pair-ea0c801c141299f6384f2222",
+    "profile_id": "tenant-04-12",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Gas Connection"
+      ],
+      "area_sqft": 1830.0,
+      "asking_rent_bdt": 30000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Motijheel",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Naya Paltan",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 30000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 800.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-0eba275ef0774c1d206ade21",
+    "pair_id": "pair-f12f17e619a2b09818f75a85",
+    "profile_id": "tenant-08-02",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Backup Water Supply",
+        "Parking"
+      ],
+      "area_sqft": 635.0,
+      "asking_rent_bdt": 12000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 1,
+      "bedrooms": 1,
+      "broad_area": "Dhanmondi",
+      "furnishing_status": "semi_furnished",
+      "model_micro_area": "Dhanmondi",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 30000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 800.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-33f65e5428bbc4e6e774c0f3",
+    "pair_id": "pair-f5b3cd4b44265f60859b0af3",
+    "profile_id": "tenant-08-02",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Backup Water Supply",
+        "Balcony",
+        "Parking"
+      ],
+      "area_sqft": 2005.0,
+      "asking_rent_bdt": 37500.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 4,
+      "bedrooms": 5,
+      "broad_area": "Khilgaon",
+      "furnishing_status": "furnished",
+      "model_micro_area": "Tilpapara",
+      "property_type": "apartment"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": null,
+      "furnishing_statuses": [
+        "furnished"
+      ],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 37500.0,
+      "minimum_area_sqft": 480.0,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": 4000.0,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 1100.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-3c30b996f7ca5ae9d803324a",
+    "pair_id": "pair-f6a97db4501119885283d881",
+    "profile_id": "tenant-08-14",
+    "task": "dwelling_suitability_without_commute"
+  },
+  {
+    "data_source": "synthetic_scenario_and_academic_synthetic",
+    "declared_neighborhood_preference": {
+      "broad_area": "Motijheel",
+      "micro_area": "Naya Paltan"
+    },
+    "dwelling": {
+      "amenities": [
+        "Air Conditioning",
+        "Balcony",
+        "CCTV",
+        "Gas Connection",
+        "Generator",
+        "Lift",
+        "Security Guard"
+      ],
+      "area_sqft": 1285.0,
+      "asking_rent_bdt": 30000.0,
+      "available_from": "2026-10-05",
+      "bathrooms": 2,
+      "bedrooms": 2,
+      "broad_area": "Banasree",
+      "furnishing_status": "unfurnished",
+      "model_micro_area": "Block D",
+      "property_type": "house"
+    },
+    "dwelling_requirements": {
+      "desired_move_in_date": "2026-11-01",
+      "furnishing_statuses": [],
+      "household_size": 1,
+      "maximum_area_sqft": null,
+      "maximum_rent_bdt": 30000.0,
+      "minimum_area_sqft": null,
+      "minimum_bathrooms": 1,
+      "minimum_bedrooms": 1,
+      "minimum_rent_bdt": null,
+      "must_have_amenities": [],
+      "nice_to_have_amenities": [
+        "Lift",
+        "Parking",
+        "CCTV"
+      ],
+      "over_budget_percent": 0,
+      "preferred_area_sqft": 800.0,
+      "property_types": [
+        "apartment",
+        "sublet",
+        "room"
+      ]
+    },
+    "listing_id": "listing-90829507bbf6d1efeda38e10",
+    "pair_id": "pair-f70525925a3ec329a2b1c828",
+    "profile_id": "tenant-08-02",
+    "task": "dwelling_suitability_without_commute"
+  }
+]

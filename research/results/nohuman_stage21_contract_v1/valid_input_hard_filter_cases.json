@@ -1,0 +1,170 @@
+{
+  "cases": [
+    {
+      "actual": true,
+      "expected": true,
+      "id": "equal_all",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "rent_min_equal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "rent_below_min",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "rent_above_max",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "flex5_equal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "flex5_outside",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "flex10_equal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "flex10_outside",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "bedrooms_below",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "bedrooms_above",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "bathrooms_below",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "bathrooms_above",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "size_min_equal",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "size_max_equal",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "size_below",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "size_above",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "size_unbounded_positive",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "small_positive_rent",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "wrong_type",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "wrong_furnishing",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "no_furnishing_constraint",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "movein_late",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "movein_early",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "movein_optional",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "missing_must_have",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "no_nice_to_have",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "multiple_constraints",
+      "passed": true
+    }
+  ],
+  "claim": "Hard-filter correctness CONDITIONAL on structural validity and upstream approved/available selection; scoring provenance tested separately",
+  "failed": 0,
+  "passed": 27,
+  "total": 27
+}

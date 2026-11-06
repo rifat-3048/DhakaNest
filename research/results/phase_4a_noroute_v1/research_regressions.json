@@ -1,0 +1,21 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "research.tests.test_annotation_pool",
+    "research.tests.test_benchmark_generation",
+    "research.tests.test_benchmark_integrity",
+    "research.tests.test_candidate_construction",
+    "research.tests.test_literature",
+    "research.tests.test_manifest",
+    "research.tests.test_offline_fixture",
+    "research.tests.test_phase3b",
+    "research.tests.test_phase3c",
+    "research.tests.test_protocol_validation"
+  ],
+  "exit_code": 0,
+  "stderr": "............................................................................................................................\n----------------------------------------------------------------------\nRan 124 tests in 13.189s\n\nOK\n",
+  "stdout": ""
+}

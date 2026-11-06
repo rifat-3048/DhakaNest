@@ -1,0 +1,23 @@
+DHAKANEST FINAL SUPERVISOR DOCUMENT REVISION (V2)
+
+This is a focused revision of the preserved v1 final sources, not a replacement experiment.
+Report:39 pages;19 figures;14 numbered tables;12 equations.
+Paper:18 pages;11 figures;7 numbered tables;12 equations.
+
+CHANGES
+1. Added highlighted editable author, student-ID, supervisor, department and institution fields; no official identities inferred from notebook account metadata.
+2. Strengthened the paper's motivation, bounded novelty, related-work synthesis, hybrid rationale, design/control justification, QC interpretation, KNN/WSM discussion and adverse runtime interpretation.
+3. Replaced code-like equations with vector mathematics in PDF and structured editable OMML fractions/subscripts/sums in DOCX. Added one explanatory notation table to each document.
+4. Corrected DOI spacing corruption for app11167502 and WI-IAT59888; preserved numbered citation style and separate E01-E35 audit mapping.
+5. Standardized original ML figure captions, clarified log-target curve units, repaired prose list punctuation and compacted front-matter lists to remove a near-empty spill page.
+
+PRESERVED
+All original empirical table values, embedded figure order,29 visual source assets, metric evidence, frozen datasets, ORS measurements, production source and the original delivered ZIP remain unchanged.
+No new experiments, routing, model inference, heldout rankings, human judgments or approvals were generated.
+
+QA
+150 tests passed:22 revision checks and128 backend regressions.1999 protected files reverified. Both DOCX files reopen through python-docx and pass XML/object checks.
+All57 PDF pages rendered and checked. Native Microsoft Word layout rendering is not verified.
+
+REMAINING
+Fill the five editable identification fields using verified official details. Native Word layout verification remains a declared limitation. PolicyB/provider-protocol and final-heldout approvals remain separately pending.

@@ -1,0 +1,103 @@
+{
+  "QC": {
+    "A_CONSERVATIVE": {
+      "confirmed_violating_total": 2559,
+      "feasible_total": 23848,
+      "uncertain_total": 4921,
+      "zero_verified_profiles": 10
+    },
+    "B_METADATA_AWARE": {
+      "confirmed_violating_total": 2560,
+      "feasible_total": 28545,
+      "uncertain_total": 223,
+      "zero_verified_profiles": 0
+    },
+    "C_RELAXED_200": {
+      "confirmed_violating_total": 2588,
+      "feasible_total": 28713,
+      "uncertain_total": 27,
+      "zero_verified_profiles": 0
+    },
+    "C_RELAXED_250": {
+      "confirmed_violating_total": 2588,
+      "feasible_total": 28725,
+      "uncertain_total": 15,
+      "zero_verified_profiles": 0
+    },
+    "C_STRICT_100": {
+      "confirmed_violating_total": 2519,
+      "feasible_total": 28194,
+      "uncertain_total": 615,
+      "zero_verified_profiles": 0
+    },
+    "Z_MODELED_ZERO": {
+      "confirmed_violating_total": 2562,
+      "feasible_total": 28558,
+      "uncertain_total": 208,
+      "zero_verified_profiles": 0
+    }
+  },
+  "ablation_tie_limit": "Main controlled arms use registered ID ties while full production uses similarity/input ties; supplemental ID-tie no-removal control separates this confound. No sealed main output changed.",
+  "all_ablation_order_changes_vs_full_production": {
+    "CONTROLLED_DROP_AMENITIES": 34,
+    "CONTROLLED_DROP_BUDGET": 51,
+    "CONTROLLED_DROP_LOCATION": 60,
+    "CONTROLLED_DROP_RENT_FAIRNESS": 57,
+    "CONTROLLED_DROP_SPACE": 50,
+    "DISABLE_KNN": 60,
+    "NO_MAX_COMMUTE_END_TO_END": 6,
+    "NO_PREFERRED_SIZE_COMPONENT": 50
+  },
+  "controlled_ablation_checks": 300,
+  "controlled_order_changes_vs_tie_matched_no_removal": {
+    "CONTROLLED_DROP_AMENITIES": 34,
+    "CONTROLLED_DROP_BUDGET": 51,
+    "CONTROLLED_DROP_LOCATION": 60,
+    "CONTROLLED_DROP_RENT_FAIRNESS": 57,
+    "CONTROLLED_DROP_SPACE": 50
+  },
+  "development_profiles": 60,
+  "fair_timing_limits": [
+    "Prepared warm kernel, no cold start/IO/routing/DB",
+    "Production hybrid includes response/reason/affordability construction; WSM-all uses pure scalar scoring",
+    "KNN-ID adapter includes raw Dwelling projections whereas matched/full kernels reuse prepared Pydantic views",
+    "Different codepath costs are observed, not isolated complexity or scalability proofs",
+    "NR full-adapter timings have a separate non-route universe",
+    "Working-set highwater is cumulative process memory, not method allocation"
+  ],
+  "heldout_rankings": 0,
+  "independent_Location_cells_and_component_rows_checked": 28545,
+  "literal_expected_input_readiness_failures": 5,
+  "main_manifest_sha256": "2002ad26540f6533778651497f9ab2d2cec20971e6f97b19a33a949e9539c32a",
+  "main_peak_bytes": 496005120,
+  "main_runtime_seconds": 198.5,
+  "postcheck_source_sha256": "8a0be2c96cb019a3b6819bf7c6b273f129515f9dcc5ed5d8c069a76d0a887796",
+  "robustness_order_changes": {
+    "K_15": 60,
+    "K_5": 60,
+    "STRUCTURAL_BLOCK_ZEROED": 60,
+    "budget_x0.95": 15,
+    "budget_x1.05": 16,
+    "destination_equal": 29,
+    "destination_reverse": 34,
+    "preferred_size_x0.95": 19,
+    "preferred_size_x1.05": 15,
+    "priority_amenities_+1": 20,
+    "priority_amenities_-1": 22,
+    "priority_budget_+1": 44,
+    "priority_budget_-1": 42,
+    "priority_location_+1": 11,
+    "priority_location_-1": 38,
+    "priority_rent_fairness_+1": 40,
+    "priority_rent_fairness_-1": 43,
+    "priority_space_+1": 15,
+    "priority_space_-1": 31
+  },
+  "sealed_members_verified": 147,
+  "stage2_scientific_verdict": "PARTIAL",
+  "tests_failed": 0,
+  "tests_passed": 207,
+  "timing_records": 1260,
+  "verification_verdict": "PASS",
+  "weighted_order_profiles_checked": 60
+}

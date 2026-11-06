@@ -1,0 +1,23 @@
+{
+  "component_ablations": {
+    "NR_NO_AMENITIES_v1": [
+      "amenities"
+    ],
+    "NR_NO_KNN_v1": "NR_WSM_v1",
+    "NR_NO_RENT_FAIRNESS_v1": [
+      "rent_fairness"
+    ],
+    "NR_NO_WSM_v1": "NR_KNN_v1"
+  },
+  "heldout_purpose": "New overlay retains original partition; old rank guard unchanged",
+  "methods": [
+    "NR_RANDOM_v1",
+    "NR_FILTER_v1",
+    "NR_KNN_v1",
+    "NR_WSM_v1",
+    "NR_HYBRID_v1",
+    "NR_AREA_FIRST_v1"
+  ],
+  "production_modified": false,
+  "status": "PASS"
+}

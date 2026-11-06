@@ -1,0 +1,6379 @@
+{
+  "approval_pending": true,
+  "controlled_rankings_INTERNAL": {
+    "NR_AREA_FIRST_v1": [
+      "listing-0f4978a0af5a8276f2d906a3",
+      "listing-26eed10c0f69cef75bba0e0d",
+      "listing-44880de9e11a176eaccb1902",
+      "listing-1d6c6a6c1196591b83d0fccc",
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-cc7167b6e457dfc1019b13ab",
+      "listing-4c2ca9f0f15dcec9a72b229e",
+      "listing-859678e59614ca283ebce0d1",
+      "listing-8db7f7d203ec0c8703fb3b6c",
+      "listing-fe59f7db5bdeb42b4686d6a7"
+    ],
+    "NR_FILTER_v1": [
+      "listing-015ff13eb03a1885f514fe3c",
+      "listing-046643d73880f4161bcc9833",
+      "listing-047d8ab28910220728405fd1",
+      "listing-0cbf336f4a215feeff28fb92",
+      "listing-0f4978a0af5a8276f2d906a3",
+      "listing-1007fa5bdfdd460677141232",
+      "listing-151b1da82dd6e8fb0b319ebf",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-19491fb7c99f922713ba7332",
+      "listing-1a804fd823ae406b57c433cf"
+    ],
+    "NR_HYBRID_v1": [
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-6d84072765d358778deeb344",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-2ef6484c9f992d70a515cdda"
+    ],
+    "NR_KNN_v1": [
+      "listing-6d84072765d358778deeb344",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-2ef6484c9f992d70a515cdda",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468",
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-fe5339ea1a7560e7864403d0"
+    ],
+    "NR_NO_AMENITIES_v1": [
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-6d84072765d358778deeb344",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-2ef6484c9f992d70a515cdda"
+    ],
+    "NR_NO_RENT_FAIRNESS_v1": [
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-2ef6484c9f992d70a515cdda",
+      "listing-6d84072765d358778deeb344",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468"
+    ],
+    "NR_RANDOM_v1": [
+      "listing-1007fa5bdfdd460677141232",
+      "listing-a7567331a0f46f8998813b27",
+      "listing-262b2567cb84856b7dec0803",
+      "listing-1a804fd823ae406b57c433cf",
+      "listing-b479b1605cdb2763a6e3ab50",
+      "listing-25c01d68964e4fffefe3ae51",
+      "listing-046643d73880f4161bcc9833",
+      "listing-26eed10c0f69cef75bba0e0d",
+      "listing-348699c1b4940819ef5805db",
+      "listing-0f4978a0af5a8276f2d906a3"
+    ],
+    "NR_WSM_v1": [
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-cc7167b6e457dfc1019b13ab",
+      "listing-6d84072765d358778deeb344",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-4968f1730b18accaf00c8447",
+      "listing-e3376b461eefed9ff5a7222c",
+      "listing-262b2567cb84856b7dec0803"
+    ]
+  },
+  "eligible_pool_ids": [
+    "listing-015ff13eb03a1885f514fe3c",
+    "listing-046643d73880f4161bcc9833",
+    "listing-047d8ab28910220728405fd1",
+    "listing-0cbf336f4a215feeff28fb92",
+    "listing-0f4978a0af5a8276f2d906a3",
+    "listing-1007fa5bdfdd460677141232",
+    "listing-151b1da82dd6e8fb0b319ebf",
+    "listing-169e85ccf78c607b352b7de1",
+    "listing-19491fb7c99f922713ba7332",
+    "listing-1a804fd823ae406b57c433cf",
+    "listing-1d6c6a6c1196591b83d0fccc",
+    "listing-25c01d68964e4fffefe3ae51",
+    "listing-262b2567cb84856b7dec0803",
+    "listing-26eed10c0f69cef75bba0e0d",
+    "listing-29a1ad4060337f9625500908",
+    "listing-2d45f6a38e9a142214b2b4a6",
+    "listing-2ef6484c9f992d70a515cdda",
+    "listing-348699c1b4940819ef5805db",
+    "listing-3df8389bc9b7b6bcd2200f50",
+    "listing-3eb06743a2acc1f49ea9db14",
+    "listing-44880de9e11a176eaccb1902",
+    "listing-474f56e4a73a71249f73082d",
+    "listing-4968f1730b18accaf00c8447",
+    "listing-4c2ca9f0f15dcec9a72b229e",
+    "listing-5252c819e372f70a798462de",
+    "listing-5982d93557f62f9b9a149103",
+    "listing-6185e7f5c54e80df6fd86e59",
+    "listing-6d84072765d358778deeb344",
+    "listing-7c507083c84fc267e37682e5",
+    "listing-7f02748e2a226b87a9f70618",
+    "listing-859678e59614ca283ebce0d1",
+    "listing-8db7f7d203ec0c8703fb3b6c",
+    "listing-9e427c46164b7ba54a67dd7b",
+    "listing-a0b09211e74901576114d187",
+    "listing-a2a9717056743fdb77ea93e8",
+    "listing-a2cd7675b5531709c6a35468",
+    "listing-a7567331a0f46f8998813b27",
+    "listing-a8b4962b89011616d2bdb6ff",
+    "listing-ac516fb867cad34dccb5f474",
+    "listing-b479b1605cdb2763a6e3ab50",
+    "listing-b8e9d0139c9e533ecd899e90",
+    "listing-c3bfb5af52348cb7dab0ea39",
+    "listing-c3d191852c9a523fb7aca791",
+    "listing-cc7167b6e457dfc1019b13ab",
+    "listing-ccb7d2164f370cb4c81bbcde",
+    "listing-df9ef0f8d00d81ceebe6b066",
+    "listing-e3376b461eefed9ff5a7222c",
+    "listing-fe5339ea1a7560e7864403d0",
+    "listing-fe59f7db5bdeb42b4686d6a7"
+  ],
+  "family": "budget_constrained",
+  "human_labels": null,
+  "inventory_nominations_INTERNAL": {
+    "NR_AREA_FIRST_v1": [
+      "listing-0f4978a0af5a8276f2d906a3",
+      "listing-26eed10c0f69cef75bba0e0d",
+      "listing-44880de9e11a176eaccb1902",
+      "listing-1d6c6a6c1196591b83d0fccc",
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-cc7167b6e457dfc1019b13ab",
+      "listing-4c2ca9f0f15dcec9a72b229e",
+      "listing-859678e59614ca283ebce0d1",
+      "listing-8db7f7d203ec0c8703fb3b6c",
+      "listing-fe59f7db5bdeb42b4686d6a7"
+    ],
+    "NR_FILTER_v1": [
+      "listing-015ff13eb03a1885f514fe3c",
+      "listing-046643d73880f4161bcc9833",
+      "listing-047d8ab28910220728405fd1",
+      "listing-0cbf336f4a215feeff28fb92",
+      "listing-0f4978a0af5a8276f2d906a3",
+      "listing-1007fa5bdfdd460677141232",
+      "listing-151b1da82dd6e8fb0b319ebf",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-19491fb7c99f922713ba7332",
+      "listing-1a804fd823ae406b57c433cf"
+    ],
+    "NR_HYBRID_v1": [
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-6d84072765d358778deeb344",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-2ef6484c9f992d70a515cdda"
+    ],
+    "NR_KNN_v1": [
+      "listing-6d84072765d358778deeb344",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-2ef6484c9f992d70a515cdda",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468",
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-fe5339ea1a7560e7864403d0"
+    ],
+    "NR_NO_AMENITIES_v1": [
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-6d84072765d358778deeb344",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-2ef6484c9f992d70a515cdda"
+    ],
+    "NR_NO_RENT_FAIRNESS_v1": [
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-ac516fb867cad34dccb5f474",
+      "listing-2ef6484c9f992d70a515cdda",
+      "listing-6d84072765d358778deeb344",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-a2a9717056743fdb77ea93e8",
+      "listing-a2cd7675b5531709c6a35468"
+    ],
+    "NR_RANDOM_v1": [
+      "listing-5982d93557f62f9b9a149103",
+      "listing-7c507083c84fc267e37682e5",
+      "listing-348699c1b4940819ef5805db",
+      "listing-5252c819e372f70a798462de",
+      "listing-19491fb7c99f922713ba7332",
+      "listing-25c01d68964e4fffefe3ae51",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-26eed10c0f69cef75bba0e0d",
+      "listing-3eb06743a2acc1f49ea9db14",
+      "listing-a8b4962b89011616d2bdb6ff"
+    ],
+    "NR_WSM_v1": [
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-cc7167b6e457dfc1019b13ab",
+      "listing-6d84072765d358778deeb344",
+      "listing-2d45f6a38e9a142214b2b4a6",
+      "listing-6185e7f5c54e80df6fd86e59",
+      "listing-169e85ccf78c607b352b7de1",
+      "listing-fe5339ea1a7560e7864403d0",
+      "listing-4968f1730b18accaf00c8447",
+      "listing-e3376b461eefed9ff5a7222c",
+      "listing-262b2567cb84856b7dec0803"
+    ]
+  },
+  "listing_to_pair": {
+    "listing-015ff13eb03a1885f514fe3c": "pair-cb4b2e709f76a93de9b044f0",
+    "listing-046643d73880f4161bcc9833": "pair-a2c38697b3ea7476d8f1e394",
+    "listing-047d8ab28910220728405fd1": "pair-d0ad1d37843804441b7928fb",
+    "listing-04db02870a5b1b281d360dab": "pair-483bc8698e9ea82e6a5a876f",
+    "listing-0a993541961abc96ff7897df": "pair-2ca8695c57dc0761ed18af98",
+    "listing-0add939bc3a1ab1f86579a5b": "pair-427a41d655886abf380f4855",
+    "listing-0cbf336f4a215feeff28fb92": "pair-d5481351bc952c71bceb5a07",
+    "listing-0f4978a0af5a8276f2d906a3": "pair-ae04f345924aa807dc100c4e",
+    "listing-1007fa5bdfdd460677141232": "pair-2793fc4a933e1e0aa94f0616",
+    "listing-151b1da82dd6e8fb0b319ebf": "pair-639836432cd56299e33bbde7",
+    "listing-169e85ccf78c607b352b7de1": "pair-3b32b2f939f2cbfe8e6d33e7",
+    "listing-19491fb7c99f922713ba7332": "pair-4914d5d6d0d883776391e7a3",
+    "listing-1a804fd823ae406b57c433cf": "pair-83a4e03c90c758f04482be33",
+    "listing-1d6c6a6c1196591b83d0fccc": "pair-f1e4a8b5853ce45eca9f02b7",
+    "listing-25c01d68964e4fffefe3ae51": "pair-4ccbf816dd62166e156980b5",
+    "listing-262b2567cb84856b7dec0803": "pair-a3036e1894a7258b35d2ac20",
+    "listing-26eed10c0f69cef75bba0e0d": "pair-3439865d2eb4181fa0b52ee5",
+    "listing-29a1ad4060337f9625500908": "pair-e0e7179d31ab4b5709bd946d",
+    "listing-2d45f6a38e9a142214b2b4a6": "pair-2911fcdec170c647802d9de3",
+    "listing-2ef6484c9f992d70a515cdda": "pair-98c573b0f3516010aa5ac71f",
+    "listing-348699c1b4940819ef5805db": "pair-6c665d5c29f35dc40dab1d95",
+    "listing-3df8389bc9b7b6bcd2200f50": "pair-db008773ab9503dc8cd8f07b",
+    "listing-3eb06743a2acc1f49ea9db14": "pair-8faf82f57433a04399fa9f32",
+    "listing-44880de9e11a176eaccb1902": "pair-cbed524ec0d7ee5148027d2f",
+    "listing-474f56e4a73a71249f73082d": "pair-54021c7e694fc63627707b1c",
+    "listing-4968f1730b18accaf00c8447": "pair-28e12067bbe5aaa6d311ded5",
+    "listing-4c2ca9f0f15dcec9a72b229e": "pair-6dd3b130e88a8c867c6a75cb",
+    "listing-5252c819e372f70a798462de": "pair-6615a9a1c080a5c9bd98ad64",
+    "listing-5982d93557f62f9b9a149103": "pair-e631355e5461afa7d4057650",
+    "listing-6185e7f5c54e80df6fd86e59": "pair-32f27604bf4201274ef9f967",
+    "listing-6d84072765d358778deeb344": "pair-7dbe67ed10b9ecd72e28051a",
+    "listing-7c507083c84fc267e37682e5": "pair-08630e6d6c8c72b9eabf4efd",
+    "listing-7f02748e2a226b87a9f70618": "pair-3b8c422fb4395f76aaee2f1b",
+    "listing-859678e59614ca283ebce0d1": "pair-b93cd32aa81fa71904aa4e23",
+    "listing-8db7f7d203ec0c8703fb3b6c": "pair-2383074ab4a0d221130b1b9d",
+    "listing-9e427c46164b7ba54a67dd7b": "pair-39de3e1a0726fc61429a761e",
+    "listing-a0b09211e74901576114d187": "pair-2a5be984b41bdcf4de95c9b4",
+    "listing-a2a9717056743fdb77ea93e8": "pair-29cb5fffed193b97917f21a0",
+    "listing-a2cd7675b5531709c6a35468": "pair-7af8f136189307b482d1dd7e",
+    "listing-a7567331a0f46f8998813b27": "pair-88fc2681af4aa798637dbee0",
+    "listing-a8b4962b89011616d2bdb6ff": "pair-47b66b22c62d19d4b4a543a1",
+    "listing-ac516fb867cad34dccb5f474": "pair-123ccd602763b2ca8f4b3105",
+    "listing-b479b1605cdb2763a6e3ab50": "pair-7472498ce0d17b1f5bd87de4",
+    "listing-b8e9d0139c9e533ecd899e90": "pair-c901f4ac37fd656412458a04",
+    "listing-c3bfb5af52348cb7dab0ea39": "pair-eb47b769a82a4cb5e7b66fb1",
+    "listing-c3d191852c9a523fb7aca791": "pair-0c8ec71c3135a4e39777dd7d",
+    "listing-cc7167b6e457dfc1019b13ab": "pair-17d033c32a4378350875ec45",
+    "listing-ccb7d2164f370cb4c81bbcde": "pair-b0261697473702bc40a177bc",
+    "listing-df9ef0f8d00d81ceebe6b066": "pair-f1a9bc842de91af5e236d9f3",
+    "listing-e3376b461eefed9ff5a7222c": "pair-8d7beae9bcdcf0762b43a923",
+    "listing-fe5339ea1a7560e7864403d0": "pair-b7df483c44979c9c32cf6f61",
+    "listing-fe59f7db5bdeb42b4686d6a7": "pair-a4b27bc2c7cb0a249923f5af"
+  },
+  "nominations_complete": true,
+  "partition": "final_held_out",
+  "presentation_mapping_INTERNAL": [
+    {
+      "pair_id": "pair-3439865d2eb4181fa0b52ee5",
+      "presentation_id": "presentation-c38eb2f57359a50249bacec4",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-db008773ab9503dc8cd8f07b",
+      "presentation_id": "presentation-016f547ef9431d3bb73992b1",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-6615a9a1c080a5c9bd98ad64",
+      "presentation_id": "presentation-6406daa8f1c38e6f21142baa",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-123ccd602763b2ca8f4b3105",
+      "presentation_id": "presentation-de2df203cb23d0c6c4e8efea",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-54021c7e694fc63627707b1c",
+      "presentation_id": "presentation-4ce21f603aa9bee9f414c766",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-47b66b22c62d19d4b4a543a1",
+      "presentation_id": "presentation-7117b090a5577f249ccfd9c7",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-32f27604bf4201274ef9f967",
+      "presentation_id": "presentation-5b8c56893e137ea37d4a8f1c",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-e631355e5461afa7d4057650",
+      "presentation_id": "presentation-6280a20323fd3a9b99953906",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-7472498ce0d17b1f5bd87de4",
+      "presentation_id": "presentation-aed5ee40118353dc47b8bc2e",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-08630e6d6c8c72b9eabf4efd",
+      "presentation_id": "presentation-818eceebb12f07d6891a7bdc",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-3b8c422fb4395f76aaee2f1b",
+      "presentation_id": "presentation-6c5e442517d910a7cc4fe6fa",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-c901f4ac37fd656412458a04",
+      "presentation_id": "presentation-fdba4d3ea3a8735fcff49cf3",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-39de3e1a0726fc61429a761e",
+      "presentation_id": "presentation-d6f9cd186d72bc6ce02ee7dc",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-8d7beae9bcdcf0762b43a923",
+      "presentation_id": "presentation-999189e89058dbcbade6b1f8",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-6c665d5c29f35dc40dab1d95",
+      "presentation_id": "presentation-7d7b9cda759df3bd43380ea5",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-eb47b769a82a4cb5e7b66fb1",
+      "presentation_id": "presentation-40a06277547cccfeca309461",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-2793fc4a933e1e0aa94f0616",
+      "presentation_id": "presentation-1814cfe4df24b8fa1c80947c",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-483bc8698e9ea82e6a5a876f",
+      "presentation_id": "presentation-e23e69aa46a3743bc5237809",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-d0ad1d37843804441b7928fb",
+      "presentation_id": "presentation-db0ca5a63a997aea29603a09",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-b7df483c44979c9c32cf6f61",
+      "presentation_id": "presentation-bfde41ab1ebe8883ed04fbca",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-17d033c32a4378350875ec45",
+      "presentation_id": "presentation-8337f63d268f5b11136a3404",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-cb4b2e709f76a93de9b044f0",
+      "presentation_id": "presentation-de750900c14c8dd3a52616ab",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-b93cd32aa81fa71904aa4e23",
+      "presentation_id": "presentation-7ee54c9aedd18bd19fe14781",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-f1a9bc842de91af5e236d9f3",
+      "presentation_id": "presentation-23192536a22244c5a1f9005e",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-f1e4a8b5853ce45eca9f02b7",
+      "presentation_id": "presentation-f1df1291f4c7c0e330b9dcbc",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-e0e7179d31ab4b5709bd946d",
+      "presentation_id": "presentation-b82993383a590e7ce5dfdab3",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-98c573b0f3516010aa5ac71f",
+      "presentation_id": "presentation-e6bafe45484cb586ede84696",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-ae04f345924aa807dc100c4e",
+      "presentation_id": "presentation-f8e6fbf9dd014a4d78240a6c",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-7af8f136189307b482d1dd7e",
+      "presentation_id": "presentation-894361a8609377f5cf9a0faa",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-a2c38697b3ea7476d8f1e394",
+      "presentation_id": "presentation-eac9669ee5f3a5598ff36d36",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-4914d5d6d0d883776391e7a3",
+      "presentation_id": "presentation-d312b2829a71d65f744f008f",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-83a4e03c90c758f04482be33",
+      "presentation_id": "presentation-5e0148672dc3f716678d1992",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-8faf82f57433a04399fa9f32",
+      "presentation_id": "presentation-886bad7ec25f1c6aef058f5e",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-4ccbf816dd62166e156980b5",
+      "presentation_id": "presentation-bd0fbf54c078fe3995e01d0c",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-2a5be984b41bdcf4de95c9b4",
+      "presentation_id": "presentation-5ec5e3e17a2c19ad807e8fe3",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-2ca8695c57dc0761ed18af98",
+      "presentation_id": "presentation-d0b14e7f52391afa14370b56",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-b0261697473702bc40a177bc",
+      "presentation_id": "presentation-d5e8a72230150fe12266fdd7",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-0c8ec71c3135a4e39777dd7d",
+      "presentation_id": "presentation-c680a38947decea8a440334a",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-639836432cd56299e33bbde7",
+      "presentation_id": "presentation-48dc732dbe078119714aea11",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-cbed524ec0d7ee5148027d2f",
+      "presentation_id": "presentation-9536b222dee15afdd98b7d8b",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-3b32b2f939f2cbfe8e6d33e7",
+      "presentation_id": "presentation-ba4452fe1416554390eb0b57",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-28e12067bbe5aaa6d311ded5",
+      "presentation_id": "presentation-d182c43d7433470d172ec4bc",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-2383074ab4a0d221130b1b9d",
+      "presentation_id": "presentation-24b659597141215417c99ed6",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-d5481351bc952c71bceb5a07",
+      "presentation_id": "presentation-66d56f6a14e2168929f5e6e6",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-427a41d655886abf380f4855",
+      "presentation_id": "presentation-5cc668ca8dce0d92266da1d1",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-2911fcdec170c647802d9de3",
+      "presentation_id": "presentation-5306bf8fb4420d469243c085",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-a3036e1894a7258b35d2ac20",
+      "presentation_id": "presentation-a2f3da621564e410efcc0992",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-29cb5fffed193b97917f21a0",
+      "presentation_id": "presentation-14a9427a3c3b48b0945fc473",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-88fc2681af4aa798637dbee0",
+      "presentation_id": "presentation-29841bc0ec0142a023a2922f",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-7dbe67ed10b9ecd72e28051a",
+      "presentation_id": "presentation-c528a35f0591d16fc9d92583",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-6dd3b130e88a8c867c6a75cb",
+      "presentation_id": "presentation-064b7cdc60a5f80f93b682cb",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-a4b27bc2c7cb0a249923f5af",
+      "presentation_id": "presentation-dbc88e0961c228fe0020e729",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-2793fc4a933e1e0aa94f0616",
+      "presentation_id": "presentation-2332900034562dd3d7bbc7a4",
+      "repeat": true
+    }
+  ],
+  "presentation_preview": [
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 965.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-c38eb2f57359a50249bacec4",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 1030.0,
+        "asking_rent_bdt": 17000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-016f547ef9431d3bb73992b1",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 445.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-6406daa8f1c38e6f21142baa",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Parking"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 11000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banasree",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block D",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-de2df203cb23d0c6c4e8efea",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 610.0,
+        "asking_rent_bdt": 11500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-4ce21f603aa9bee9f414c766",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 530.0,
+        "asking_rent_bdt": 12500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-7117b090a5577f249ccfd9c7",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Security Guard"
+        ],
+        "area_sqft": 555.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-5b8c56893e137ea37d4a8f1c",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Rooftop Access"
+        ],
+        "area_sqft": 760.0,
+        "asking_rent_bdt": 16500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Motijheel",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-6280a20323fd3a9b99953906",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 1060.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-aed5ee40118353dc47b8bc2e",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Parking"
+        ],
+        "area_sqft": 620.0,
+        "asking_rent_bdt": 11500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-818eceebb12f07d6891a7bdc",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 560.0,
+        "asking_rent_bdt": 14500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-6c5e442517d910a7cc4fe6fa",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Gas Connection",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-fdba4d3ea3a8735fcff49cf3",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 685.0,
+        "asking_rent_bdt": 12000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Uttara",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-d6f9cd186d72bc6ce02ee7dc",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Gas Connection",
+          "Lift",
+          "Security Guard"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-999189e89058dbcbade6b1f8",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Lift"
+        ],
+        "area_sqft": 745.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-7d7b9cda759df3bd43380ea5",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator"
+        ],
+        "area_sqft": 520.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-40a06277547cccfeca309461",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 1060.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-1814cfe4df24b8fa1c80947c",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Parking"
+        ],
+        "area_sqft": 1250.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 3,
+        "bedrooms": 3,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-e23e69aa46a3743bc5237809",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 580.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-db0ca5a63a997aea29603a09",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 560.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-bfde41ab1ebe8883ed04fbca",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Generator",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 485.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-8337f63d268f5b11136a3404",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 1045.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Banani",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Banani",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-de750900c14c8dd3a52616ab",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Parking"
+        ],
+        "area_sqft": 1050.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Banasree",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block D",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-7ee54c9aedd18bd19fe14781",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Generator"
+        ],
+        "area_sqft": 490.0,
+        "asking_rent_bdt": 12500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-23192536a22244c5a1f9005e",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 785.0,
+        "asking_rent_bdt": 14500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-f1df1291f4c7c0e330b9dcbc",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "Gas Connection",
+          "Security Guard"
+        ],
+        "area_sqft": 975.0,
+        "asking_rent_bdt": 16500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Banasree",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block D",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-b82993383a590e7ce5dfdab3",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 695.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-e6bafe45484cb586ede84696",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Security Guard"
+        ],
+        "area_sqft": 995.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-f8e6fbf9dd014a4d78240a6c",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 755.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-894361a8609377f5cf9a0faa",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 690.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-eac9669ee5f3a5598ff36d36",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 540.0,
+        "asking_rent_bdt": 12500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-d312b2829a71d65f744f008f",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Rooftop Access"
+        ],
+        "area_sqft": 795.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-5e0148672dc3f716678d1992",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 710.0,
+        "asking_rent_bdt": 9500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-886bad7ec25f1c6aef058f5e",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Gas Connection",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 650.0,
+        "asking_rent_bdt": 14500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-bd0fbf54c078fe3995e01d0c",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 575.0,
+        "asking_rent_bdt": 7500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-5ec5e3e17a2c19ad807e8fe3",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Rooftop Access"
+        ],
+        "area_sqft": 930.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Banani",
+        "furnishing_status": "furnished",
+        "model_micro_area": "Banani",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-d0b14e7f52391afa14370b56",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Lift"
+        ],
+        "area_sqft": 785.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-d5e8a72230150fe12266fdd7",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 990.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Banani",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Banani",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-c680a38947decea8a440334a",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Gas Connection"
+        ],
+        "area_sqft": 755.0,
+        "asking_rent_bdt": 15500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-48dc732dbe078119714aea11",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift"
+        ],
+        "area_sqft": 955.0,
+        "asking_rent_bdt": 15500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-9536b222dee15afdd98b7d8b",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-ba4452fe1416554390eb0b57",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 430.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-d182c43d7433470d172ec4bc",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 475.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Banani",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Banani",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-24b659597141215417c99ed6",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV"
+        ],
+        "area_sqft": 630.0,
+        "asking_rent_bdt": 12000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-66d56f6a14e2168929f5e6e6",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Generator",
+          "Parking"
+        ],
+        "area_sqft": 950.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-5cc668ca8dce0d92266da1d1",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 650.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-5306bf8fb4420d469243c085",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 655.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-a2f3da621564e410efcc0992",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 605.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-14a9427a3c3b48b0945fc473",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Generator"
+        ],
+        "area_sqft": 390.0,
+        "asking_rent_bdt": 12000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-29841bc0ec0142a023a2922f",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 605.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-c528a35f0591d16fc9d92583",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 815.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-064b7cdc60a5f80f93b682cb",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 625.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Uttara",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-dbc88e0961c228fe0020e729",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 1060.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "presentation_id": "presentation-2332900034562dd3d7bbc7a4",
+      "task": "dwelling_suitability_without_commute"
+    }
+  ],
+  "profile_id": "tenant-06-10",
+  "records": [
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Parking"
+        ],
+        "area_sqft": 620.0,
+        "asking_rent_bdt": 11500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-7c507083c84fc267e37682e5",
+      "pair_id": "pair-08630e6d6c8c72b9eabf4efd",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 990.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Banani",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Banani",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-c3d191852c9a523fb7aca791",
+      "pair_id": "pair-0c8ec71c3135a4e39777dd7d",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Parking"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 11000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banasree",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block D",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-ac516fb867cad34dccb5f474",
+      "pair_id": "pair-123ccd602763b2ca8f4b3105",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Generator",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 485.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-cc7167b6e457dfc1019b13ab",
+      "pair_id": "pair-17d033c32a4378350875ec45",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 475.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Banani",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Banani",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-8db7f7d203ec0c8703fb3b6c",
+      "pair_id": "pair-2383074ab4a0d221130b1b9d",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 1060.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-1007fa5bdfdd460677141232",
+      "pair_id": "pair-2793fc4a933e1e0aa94f0616",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 430.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-4968f1730b18accaf00c8447",
+      "pair_id": "pair-28e12067bbe5aaa6d311ded5",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 650.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-2d45f6a38e9a142214b2b4a6",
+      "pair_id": "pair-2911fcdec170c647802d9de3",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 605.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-a2a9717056743fdb77ea93e8",
+      "pair_id": "pair-29cb5fffed193b97917f21a0",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 575.0,
+        "asking_rent_bdt": 7500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-a0b09211e74901576114d187",
+      "pair_id": "pair-2a5be984b41bdcf4de95c9b4",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Rooftop Access"
+        ],
+        "area_sqft": 930.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Banani",
+        "furnishing_status": "furnished",
+        "model_micro_area": "Banani",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-0a993541961abc96ff7897df",
+      "pair_id": "pair-2ca8695c57dc0761ed18af98",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Security Guard"
+        ],
+        "area_sqft": 555.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-6185e7f5c54e80df6fd86e59",
+      "pair_id": "pair-32f27604bf4201274ef9f967",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 965.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-26eed10c0f69cef75bba0e0d",
+      "pair_id": "pair-3439865d2eb4181fa0b52ee5",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 685.0,
+        "asking_rent_bdt": 12000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Uttara",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-9e427c46164b7ba54a67dd7b",
+      "pair_id": "pair-39de3e1a0726fc61429a761e",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-169e85ccf78c607b352b7de1",
+      "pair_id": "pair-3b32b2f939f2cbfe8e6d33e7",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 560.0,
+        "asking_rent_bdt": 14500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-7f02748e2a226b87a9f70618",
+      "pair_id": "pair-3b8c422fb4395f76aaee2f1b",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Generator",
+          "Parking"
+        ],
+        "area_sqft": 950.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-0add939bc3a1ab1f86579a5b",
+      "pair_id": "pair-427a41d655886abf380f4855",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 530.0,
+        "asking_rent_bdt": 12500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-a8b4962b89011616d2bdb6ff",
+      "pair_id": "pair-47b66b22c62d19d4b4a543a1",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Parking"
+        ],
+        "area_sqft": 1250.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 3,
+        "bedrooms": 3,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-04db02870a5b1b281d360dab",
+      "pair_id": "pair-483bc8698e9ea82e6a5a876f",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 540.0,
+        "asking_rent_bdt": 12500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-19491fb7c99f922713ba7332",
+      "pair_id": "pair-4914d5d6d0d883776391e7a3",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Gas Connection",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 650.0,
+        "asking_rent_bdt": 14500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-25c01d68964e4fffefe3ae51",
+      "pair_id": "pair-4ccbf816dd62166e156980b5",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 610.0,
+        "asking_rent_bdt": 11500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-474f56e4a73a71249f73082d",
+      "pair_id": "pair-54021c7e694fc63627707b1c",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Gas Connection"
+        ],
+        "area_sqft": 755.0,
+        "asking_rent_bdt": 15500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-151b1da82dd6e8fb0b319ebf",
+      "pair_id": "pair-639836432cd56299e33bbde7",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 445.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-5252c819e372f70a798462de",
+      "pair_id": "pair-6615a9a1c080a5c9bd98ad64",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Lift"
+        ],
+        "area_sqft": 745.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-348699c1b4940819ef5805db",
+      "pair_id": "pair-6c665d5c29f35dc40dab1d95",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 815.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-4c2ca9f0f15dcec9a72b229e",
+      "pair_id": "pair-6dd3b130e88a8c867c6a75cb",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 1060.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-b479b1605cdb2763a6e3ab50",
+      "pair_id": "pair-7472498ce0d17b1f5bd87de4",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 755.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-a2cd7675b5531709c6a35468",
+      "pair_id": "pair-7af8f136189307b482d1dd7e",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 605.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-6d84072765d358778deeb344",
+      "pair_id": "pair-7dbe67ed10b9ecd72e28051a",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Rooftop Access"
+        ],
+        "area_sqft": 795.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-1a804fd823ae406b57c433cf",
+      "pair_id": "pair-83a4e03c90c758f04482be33",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Generator"
+        ],
+        "area_sqft": 390.0,
+        "asking_rent_bdt": 12000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-a7567331a0f46f8998813b27",
+      "pair_id": "pair-88fc2681af4aa798637dbee0",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Gas Connection",
+          "Lift",
+          "Security Guard"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-e3376b461eefed9ff5a7222c",
+      "pair_id": "pair-8d7beae9bcdcf0762b43a923",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 710.0,
+        "asking_rent_bdt": 9500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-3eb06743a2acc1f49ea9db14",
+      "pair_id": "pair-8faf82f57433a04399fa9f32",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 695.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-2ef6484c9f992d70a515cdda",
+      "pair_id": "pair-98c573b0f3516010aa5ac71f",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 690.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-046643d73880f4161bcc9833",
+      "pair_id": "pair-a2c38697b3ea7476d8f1e394",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 655.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-262b2567cb84856b7dec0803",
+      "pair_id": "pair-a3036e1894a7258b35d2ac20",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 625.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Uttara",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-fe59f7db5bdeb42b4686d6a7",
+      "pair_id": "pair-a4b27bc2c7cb0a249923f5af",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Security Guard"
+        ],
+        "area_sqft": 995.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-0f4978a0af5a8276f2d906a3",
+      "pair_id": "pair-ae04f345924aa807dc100c4e",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Lift"
+        ],
+        "area_sqft": 785.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-ccb7d2164f370cb4c81bbcde",
+      "pair_id": "pair-b0261697473702bc40a177bc",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 560.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-fe5339ea1a7560e7864403d0",
+      "pair_id": "pair-b7df483c44979c9c32cf6f61",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Parking"
+        ],
+        "area_sqft": 1050.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Banasree",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block D",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-859678e59614ca283ebce0d1",
+      "pair_id": "pair-b93cd32aa81fa71904aa4e23",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Gas Connection",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-b8e9d0139c9e533ecd899e90",
+      "pair_id": "pair-c901f4ac37fd656412458a04",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony"
+        ],
+        "area_sqft": 1045.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Banani",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Banani",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-015ff13eb03a1885f514fe3c",
+      "pair_id": "pair-cb4b2e709f76a93de9b044f0",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift"
+        ],
+        "area_sqft": 955.0,
+        "asking_rent_bdt": 15500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-44880de9e11a176eaccb1902",
+      "pair_id": "pair-cbed524ec0d7ee5148027d2f",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 580.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-047d8ab28910220728405fd1",
+      "pair_id": "pair-d0ad1d37843804441b7928fb",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV"
+        ],
+        "area_sqft": 630.0,
+        "asking_rent_bdt": 12000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Gulshan",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-0cbf336f4a215feeff28fb92",
+      "pair_id": "pair-d5481351bc952c71bceb5a07",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 1030.0,
+        "asking_rent_bdt": 17000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-3df8389bc9b7b6bcd2200f50",
+      "pair_id": "pair-db008773ab9503dc8cd8f07b",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "Gas Connection",
+          "Security Guard"
+        ],
+        "area_sqft": 975.0,
+        "asking_rent_bdt": 16500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Banasree",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block D",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-29a1ad4060337f9625500908",
+      "pair_id": "pair-e0e7179d31ab4b5709bd946d",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "Rooftop Access"
+        ],
+        "area_sqft": 760.0,
+        "asking_rent_bdt": 16500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Motijheel",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-5982d93557f62f9b9a149103",
+      "pair_id": "pair-e631355e5461afa7d4057650",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator"
+        ],
+        "area_sqft": 520.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Block C",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-c3bfb5af52348cb7dab0ea39",
+      "pair_id": "pair-eb47b769a82a4cb5e7b66fb1",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "Generator"
+        ],
+        "area_sqft": 490.0,
+        "asking_rent_bdt": 12500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-df9ef0f8d00d81ceebe6b066",
+      "pair_id": "pair-f1a9bc842de91af5e236d9f3",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Rampura",
+        "micro_area": "East Rampura"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 785.0,
+        "asking_rent_bdt": 14500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-12-01",
+        "furnishing_statuses": [
+          "semi_furnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 17500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": null,
+        "must_have_amenities": [
+          "Balcony"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking",
+          "CCTV"
+        ],
+        "over_budget_percent": 0,
+        "preferred_area_sqft": 700.0,
+        "property_types": [
+          "room",
+          "sublet",
+          "apartment"
+        ]
+      },
+      "listing_id": "listing-1d6c6a6c1196591b83d0fccc",
+      "pair_id": "pair-f1e4a8b5853ce45eca9f02b7",
+      "profile_id": "tenant-06-10",
+      "task": "dwelling_suitability_without_commute"
+    }
+  ]
+}

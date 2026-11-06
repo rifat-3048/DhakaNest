@@ -1,0 +1,40 @@
+{
+  "all_survivor_location_scores": {},
+  "all_survivor_wsm_scores": {},
+  "checks": {
+    "determinism": true,
+    "equal_destination_knn_invariance": true,
+    "five_criteria": true,
+    "knn_cosine": true,
+    "raw_score_order": true,
+    "travel_cost_rank_invariance": true
+  },
+  "full_components": {},
+  "full_exact_scores": {},
+  "full_ranked_top10": [],
+  "held_out_rankings_accessed": false,
+  "knn_k": 10,
+  "knn_selected_ids": [],
+  "methods": {
+    "ORS_AREA_FIRST_v1": [],
+    "ORS_EQUAL_DESTINATIONS_v1": [],
+    "ORS_FILTER_v1": [],
+    "ORS_HYBRID_v1": [],
+    "ORS_KNN_ONLY_v1": [],
+    "ORS_NO_FAIRNESS_v1": [],
+    "ORS_RANDOM_TRIAL0_v1": [],
+    "ORS_WSM_ONLY_v1": []
+  },
+  "nonconfirmatory": true,
+  "partition": "development",
+  "profile_id": "tenant-03-05",
+  "purpose": "development_engineering",
+  "random_baseline": "Single seed-42 engineering trial only; not the registered 1000-trial effectiveness evaluation",
+  "weights": {
+    "amenities": 0.21052631578947367,
+    "budget": 0.15789473684210525,
+    "location": 0.21052631578947367,
+    "rent_fairness": 0.15789473684210525,
+    "space": 0.2631578947368421
+  }
+}

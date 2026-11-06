@@ -1,0 +1,67 @@
+{
+  "affected_claims_blocked": [
+    "Unconditional raw malformed-record hard-filter correctness"
+  ],
+  "frozen_valid_inputs_affected": false,
+  "inapplicable": [
+    "Human relevance/Precision/NDCG, satisfaction and H1-H4 superiority",
+    "New-coordinate routing perturbations without additional data",
+    "Formal H5 chance-reference/H6 subgroup significance (no frozen inferential design)",
+    "Cold-start HTTP/database timing or isolated per-method allocation peaks"
+  ],
+  "production_modified": false,
+  "raw_input_readiness_failures": [
+    {
+      "actual": "ACCEPT",
+      "boundary": true,
+      "expected": "REJECT",
+      "fixture_type": "SOFTWARE_TEST_ONLY",
+      "id": "nonpositive_rent_zero",
+      "mechanism": "Base eligibility + Part1 raw-record filter",
+      "passed": false,
+      "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+    },
+    {
+      "actual": "ACCEPT",
+      "boundary": true,
+      "expected": "REJECT",
+      "fixture_type": "SOFTWARE_TEST_ONLY",
+      "id": "nonpositive_rent_negative",
+      "mechanism": "Base eligibility + Part1 raw-record filter",
+      "passed": false,
+      "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+    },
+    {
+      "actual": "ACCEPT",
+      "boundary": false,
+      "expected": "REJECT",
+      "fixture_type": "SOFTWARE_TEST_ONLY",
+      "id": "missing_area_unbounded",
+      "mechanism": "Base eligibility + Part1 raw-record filter",
+      "passed": false,
+      "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+    },
+    {
+      "actual": "ACCEPT",
+      "boundary": false,
+      "expected": "REJECT",
+      "fixture_type": "SOFTWARE_TEST_ONLY",
+      "id": "negative_area_unbounded",
+      "mechanism": "Base eligibility + Part1 raw-record filter",
+      "passed": false,
+      "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+    },
+    {
+      "actual": "ACCEPT",
+      "boundary": false,
+      "expected": "REJECT",
+      "fixture_type": "SOFTWARE_TEST_ONLY",
+      "id": "nonfinite_area_unbounded",
+      "mechanism": "Base eligibility + Part1 raw-record filter",
+      "passed": false,
+      "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+    }
+  ],
+  "scientific_approval": false,
+  "skipped_audits": "Full26000-file historical scan not repeated: Stage1 full scan + verified sealed parent manifests/critical source/ML/data hashes reused; no writes outside new research package/results"
+}

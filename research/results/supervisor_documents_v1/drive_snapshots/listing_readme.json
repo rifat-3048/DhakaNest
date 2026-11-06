@@ -1,0 +1,6 @@
+{
+  "source_url": "https://drive.google.com/file/d/1ZwwI-uMZYbp47LLIT6DEogwiAiE98G8w/view",
+  "title": "README.md",
+  "mime_type": "text/markdown",
+  "content": "# DhakaNest ML Workspace\n\nThis directory contains the complete machine-learning workflow for the\nDhakaNest rent-prediction system.\n\n## Dataset\n\nThe original dataset is stored at:\n\ndata/raw/houserentdhaka.csv\n\nThe raw dataset must never be edited manually.\n\n## Notebooks\n\n- 00_DhakaNest_Data_Preparation.ipynb\n- 01_DhakaNest_Random_Forest.ipynb\n- 02_DhakaNest_XGBoost.ipynb\n- 03_DhakaNest_CatBoost.ipynb\n- 04_DhakaNest_Model_Comparison_and_Export.ipynb\n\n## Evaluation Metrics\n\nRent-prediction candidates are evaluated using:\n\n- MAE\n- RMSE\n- R²\n- MAPE\n- Median Absolute Error\n- P90 Absolute Error\n\n## Fixed Configuration\n\n- Random state: 42\n- Training split: 70%\n- Validation split: 15%\n- Test split: 15%\n"
+}

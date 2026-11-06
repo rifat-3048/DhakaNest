@@ -1,0 +1,51 @@
+{
+  "candidate_is_production_refit": false,
+  "candidate_model_sha256": "df6e32779624e35f06e926faa6bdd9ee07317e8f4606d20661d1be47cd60cc5e",
+  "interpretation": "Historical held-out dataset asking-rent targets, NOT independently surveyed current market values",
+  "metrics_recomputed_from_frozen_predictions": {
+    "mae_bdt": 3193.6925590871465,
+    "mape_percent": 11.88352547382473,
+    "median_absolute_error_bdt": 1594.6683021346034,
+    "p90_absolute_error_bdt": 6070.577794003042,
+    "r2": 0.9000871520980268,
+    "rmse_bdt": 7667.502100825345
+  },
+  "model_loaded": false,
+  "new_inference": false,
+  "not_claimed": [
+    "New model inference or test access for tuning",
+    "Production-refit error equal to candidate error",
+    "Current-market accuracy or fairness",
+    "RQ6/H6 subgroup hypothesis tested"
+  ],
+  "prediction_export_omitted_nonfeature_metadata": [
+    "duplicate_group_id"
+  ],
+  "predictions_sha256": "a3671315f7ec4c2f542a76c29055d9b24546054a006475003930e8cb3cc9349b",
+  "production_primary_model_sha256": "e63b4c21791a285dba4a3902799358964f3559c4fc73b8eb04479fdcaf9ebbc9",
+  "production_refit_test_rows_used": 0,
+  "recorded_test_use": {
+    "official_evaluation_count": 1,
+    "test_used_for_hyperparameter_tuning": false,
+    "test_used_for_model_selection": false
+  },
+  "records": 2291,
+  "split_separation": {
+    "train": {
+      "rows": 10668,
+      "sha256": "41036273c98520726badbbb22903f37aa1e99591bb33d1238d12014da30d1a87",
+      "test_duplicate_group_overlap": 0,
+      "test_record_id_overlap": 0
+    },
+    "validation": {
+      "rows": 2289,
+      "sha256": "a984aaadede9d6568c339523c3f2479a6f0282debcab840639318bf4258de07f",
+      "test_duplicate_group_overlap": 0,
+      "test_record_id_overlap": 0
+    }
+  },
+  "subgroup_analysis_executed": false,
+  "targets_independent_of_predictions_in_saved_records": true,
+  "test_sha256": "05de67d08b0eeca17c7916324ce5a2e1cec1fe1fa060c5d54d1ea08787784f13",
+  "verdict": "PASS"
+}

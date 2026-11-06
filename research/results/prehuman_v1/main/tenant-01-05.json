@@ -1,0 +1,5728 @@
+{
+  "approval_pending": true,
+  "controlled_rankings_INTERNAL": {
+    "NR_AREA_FIRST_v1": [
+      "listing-df27b851b498b5f68a26435e",
+      "listing-5594bedfb1ec2c8b42233b51",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3cd013fdcc85af570a6b0ddc",
+      "listing-44a7a004b0c8191aa0e85527",
+      "listing-4a64f259e2c28de9df32f8d8",
+      "listing-698963811dd082686a3b3c58",
+      "listing-8ed92877ec9c26112fe60ada",
+      "listing-c071a1029a1435bad0077583"
+    ],
+    "NR_FILTER_v1": [
+      "listing-0c7082f33ecd89597d75a24c",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-1483cc52ca2377010084bd6a",
+      "listing-14ced8e72e212ebe4c6db5fe",
+      "listing-1dacb4e580bbe5971f93a092",
+      "listing-21053426cc702249a3a33e7f",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-23992fbceb4595a39011d63f",
+      "listing-2c257e25fdc97754d5f2b67d",
+      "listing-38d9b2f869effaea41f91006"
+    ],
+    "NR_HYBRID_v1": [
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-c498f4531204086973df69f2",
+      "listing-62cb9b01924b0ab3fe983900",
+      "listing-7a6b35a2a496ba393cba6c34"
+    ],
+    "NR_KNN_v1": [
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-7a6b35a2a496ba393cba6c34",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-c498f4531204086973df69f2",
+      "listing-62cb9b01924b0ab3fe983900"
+    ],
+    "NR_NO_AMENITIES_v1": [
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-c498f4531204086973df69f2",
+      "listing-62cb9b01924b0ab3fe983900",
+      "listing-7a6b35a2a496ba393cba6c34"
+    ],
+    "NR_NO_RENT_FAIRNESS_v1": [
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-c498f4531204086973df69f2",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-62cb9b01924b0ab3fe983900",
+      "listing-7a6b35a2a496ba393cba6c34"
+    ],
+    "NR_RANDOM_v1": [
+      "listing-6d9413238ae36107e2d82356",
+      "listing-3981e2b2add8be28c0b07979",
+      "listing-c071a1029a1435bad0077583",
+      "listing-de4058d9636cf1e8a2ca872d",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-cba834d6e3bea26ee51b1c93",
+      "listing-21053426cc702249a3a33e7f",
+      "listing-bcdd828a7953d69339160f02",
+      "listing-0c7082f33ecd89597d75a24c",
+      "listing-abe3d5a9764d9a52560e2c01"
+    ],
+    "NR_WSM_v1": [
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-3cd013fdcc85af570a6b0ddc",
+      "listing-70cd0a52292c26c75dccc4cd",
+      "listing-887b349bf10af23b340056cb",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-44a7a004b0c8191aa0e85527",
+      "listing-604997b0f2c2a3b8f4bc8a96",
+      "listing-3e7da0b81b6b3eea298b8090"
+    ]
+  },
+  "eligible_pool_ids": [
+    "listing-0c7082f33ecd89597d75a24c",
+    "listing-0de8e290d1224c2df51917c8",
+    "listing-1483cc52ca2377010084bd6a",
+    "listing-14ced8e72e212ebe4c6db5fe",
+    "listing-1dacb4e580bbe5971f93a092",
+    "listing-21053426cc702249a3a33e7f",
+    "listing-21ce03376a485b37fa90d4b7",
+    "listing-23992fbceb4595a39011d63f",
+    "listing-2c257e25fdc97754d5f2b67d",
+    "listing-38d9b2f869effaea41f91006",
+    "listing-3981e2b2add8be28c0b07979",
+    "listing-3cd013fdcc85af570a6b0ddc",
+    "listing-3e7da0b81b6b3eea298b8090",
+    "listing-3fb7030bc3723d1d4ac606d1",
+    "listing-44a7a004b0c8191aa0e85527",
+    "listing-4a64f259e2c28de9df32f8d8",
+    "listing-5296126c6e2603c0377fa271",
+    "listing-52ae6327fe5e0ffbc93f0c7b",
+    "listing-5594bedfb1ec2c8b42233b51",
+    "listing-604997b0f2c2a3b8f4bc8a96",
+    "listing-62cb9b01924b0ab3fe983900",
+    "listing-698963811dd082686a3b3c58",
+    "listing-6d9413238ae36107e2d82356",
+    "listing-70cd0a52292c26c75dccc4cd",
+    "listing-74b2fc0d441e0dad6378d48f",
+    "listing-77bceea8935b05f71dae0b2f",
+    "listing-7a6b35a2a496ba393cba6c34",
+    "listing-85a9f87d40e30ac15e82c413",
+    "listing-887b349bf10af23b340056cb",
+    "listing-8c233cfb6d54ad8d60772877",
+    "listing-8ed92877ec9c26112fe60ada",
+    "listing-9f819ea912dc9e96ddafc770",
+    "listing-a9d6e8f9013817ada82dc8fc",
+    "listing-abe3d5a9764d9a52560e2c01",
+    "listing-b2747a0256626837f9e6e845",
+    "listing-bcdd828a7953d69339160f02",
+    "listing-bd49347f586a49e7ffafe1df",
+    "listing-c071a1029a1435bad0077583",
+    "listing-c498f4531204086973df69f2",
+    "listing-cba834d6e3bea26ee51b1c93",
+    "listing-de4058d9636cf1e8a2ca872d",
+    "listing-df27b851b498b5f68a26435e",
+    "listing-dfcdc98ab120692a1b5f8a93",
+    "listing-f40b4c198604ceddc7f4501d"
+  ],
+  "family": "student",
+  "human_labels": null,
+  "inventory_nominations_INTERNAL": {
+    "NR_AREA_FIRST_v1": [
+      "listing-df27b851b498b5f68a26435e",
+      "listing-5594bedfb1ec2c8b42233b51",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3cd013fdcc85af570a6b0ddc",
+      "listing-44a7a004b0c8191aa0e85527",
+      "listing-4a64f259e2c28de9df32f8d8",
+      "listing-698963811dd082686a3b3c58",
+      "listing-8ed92877ec9c26112fe60ada",
+      "listing-c071a1029a1435bad0077583"
+    ],
+    "NR_FILTER_v1": [
+      "listing-0c7082f33ecd89597d75a24c",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-1483cc52ca2377010084bd6a",
+      "listing-14ced8e72e212ebe4c6db5fe",
+      "listing-1dacb4e580bbe5971f93a092",
+      "listing-21053426cc702249a3a33e7f",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-23992fbceb4595a39011d63f",
+      "listing-2c257e25fdc97754d5f2b67d",
+      "listing-38d9b2f869effaea41f91006"
+    ],
+    "NR_HYBRID_v1": [
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-c498f4531204086973df69f2",
+      "listing-62cb9b01924b0ab3fe983900",
+      "listing-7a6b35a2a496ba393cba6c34"
+    ],
+    "NR_KNN_v1": [
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-7a6b35a2a496ba393cba6c34",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-c498f4531204086973df69f2",
+      "listing-62cb9b01924b0ab3fe983900"
+    ],
+    "NR_NO_AMENITIES_v1": [
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-c498f4531204086973df69f2",
+      "listing-62cb9b01924b0ab3fe983900",
+      "listing-7a6b35a2a496ba393cba6c34"
+    ],
+    "NR_NO_RENT_FAIRNESS_v1": [
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-c498f4531204086973df69f2",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-62cb9b01924b0ab3fe983900",
+      "listing-7a6b35a2a496ba393cba6c34"
+    ],
+    "NR_RANDOM_v1": [
+      "listing-38d9b2f869effaea41f91006",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-8ed92877ec9c26112fe60ada",
+      "listing-dfcdc98ab120692a1b5f8a93",
+      "listing-3981e2b2add8be28c0b07979",
+      "listing-abe3d5a9764d9a52560e2c01",
+      "listing-3cd013fdcc85af570a6b0ddc",
+      "listing-3e7da0b81b6b3eea298b8090",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-74b2fc0d441e0dad6378d48f"
+    ],
+    "NR_WSM_v1": [
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-3cd013fdcc85af570a6b0ddc",
+      "listing-70cd0a52292c26c75dccc4cd",
+      "listing-887b349bf10af23b340056cb",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-44a7a004b0c8191aa0e85527",
+      "listing-604997b0f2c2a3b8f4bc8a96",
+      "listing-3e7da0b81b6b3eea298b8090"
+    ]
+  },
+  "listing_to_pair": {
+    "listing-00be8d5d41eaec62fef9be9a": "pair-900f3dfa008f5c3c11512d0e",
+    "listing-022c356af0bbe3dc99c370b3": "pair-13274427267c92533ed292c2",
+    "listing-0c7082f33ecd89597d75a24c": "pair-6416b6189a292edb480deb2c",
+    "listing-0de8e290d1224c2df51917c8": "pair-78aabb362dc203b8412f507c",
+    "listing-1483cc52ca2377010084bd6a": "pair-1585e3b3356634233512d54d",
+    "listing-14ced8e72e212ebe4c6db5fe": "pair-9b5826264bf5637aeb40dec7",
+    "listing-1dacb4e580bbe5971f93a092": "pair-7b4029feb1d12699bff6996c",
+    "listing-1ef6df30c21849072c8ae6c4": "pair-3e2bcf73023409a381f75bfe",
+    "listing-21053426cc702249a3a33e7f": "pair-b2eeee6f3f0be9c3d022c8e5",
+    "listing-21ce03376a485b37fa90d4b7": "pair-5523979b8c10711de60fff80",
+    "listing-23992fbceb4595a39011d63f": "pair-d44059765cc486e1f8f561e2",
+    "listing-2c257e25fdc97754d5f2b67d": "pair-7fa6bef374fd76cc6c25a281",
+    "listing-38d9b2f869effaea41f91006": "pair-80b477b9fd5d935427d84962",
+    "listing-3981e2b2add8be28c0b07979": "pair-2929b3858a74a2046f6b117b",
+    "listing-3cd013fdcc85af570a6b0ddc": "pair-19e5f3fbeb6ef847da6f9f7e",
+    "listing-3e7da0b81b6b3eea298b8090": "pair-fe8f71dedd841792f7916f54",
+    "listing-3fb7030bc3723d1d4ac606d1": "pair-88ffddc250e846fecdea6dc4",
+    "listing-44a7a004b0c8191aa0e85527": "pair-5fe127be3af1e9f0459f7e3c",
+    "listing-4a64f259e2c28de9df32f8d8": "pair-d2a6aeb4fa9071fafa7e2279",
+    "listing-5296126c6e2603c0377fa271": "pair-517aee307c8e49add9ac6bd7",
+    "listing-52ae6327fe5e0ffbc93f0c7b": "pair-9f7b4693c2d124c0ed817d05",
+    "listing-5594bedfb1ec2c8b42233b51": "pair-651abb0f0f42c32563c3eaaf",
+    "listing-604997b0f2c2a3b8f4bc8a96": "pair-6b33184efbdbda5a56babd4b",
+    "listing-62cb9b01924b0ab3fe983900": "pair-2ce612eb5de538e2a3d4022b",
+    "listing-698963811dd082686a3b3c58": "pair-ce1ef5db457dea2dc2e96b39",
+    "listing-6d9413238ae36107e2d82356": "pair-19473b1ecb39c993c92ab571",
+    "listing-70cd0a52292c26c75dccc4cd": "pair-38fcac42a743811014ac94d5",
+    "listing-74b2fc0d441e0dad6378d48f": "pair-05739f2b769288a339902370",
+    "listing-77bceea8935b05f71dae0b2f": "pair-dac5092ac8b2a72e5d570678",
+    "listing-7a6b35a2a496ba393cba6c34": "pair-966a886ce39e44134d12e930",
+    "listing-85a9f87d40e30ac15e82c413": "pair-80050c9b776e71cfd5e17468",
+    "listing-887b349bf10af23b340056cb": "pair-67a0fe521a685de393c5a7fe",
+    "listing-8c233cfb6d54ad8d60772877": "pair-76484bbb36d36e8b4d2e0df4",
+    "listing-8ed92877ec9c26112fe60ada": "pair-f4175fb70df5b86628e431b1",
+    "listing-9f819ea912dc9e96ddafc770": "pair-a426d2212ea596b700de7f74",
+    "listing-a9d6e8f9013817ada82dc8fc": "pair-3a952685811ec514cf159eeb",
+    "listing-abe3d5a9764d9a52560e2c01": "pair-deb6e92c9e050279dd65e76b",
+    "listing-b2747a0256626837f9e6e845": "pair-84f5ed8d676112fd01eff248",
+    "listing-bcdd828a7953d69339160f02": "pair-25df689a72abab34e25babd1",
+    "listing-bd49347f586a49e7ffafe1df": "pair-bdf4bb74234f87437a37a335",
+    "listing-c071a1029a1435bad0077583": "pair-d34aaf3503a45d46d2aef734",
+    "listing-c498f4531204086973df69f2": "pair-4dcba453cd7e31f6cabd3315",
+    "listing-cba834d6e3bea26ee51b1c93": "pair-5c71a7485e82e46b7b4a9043",
+    "listing-de4058d9636cf1e8a2ca872d": "pair-be8e37bde25b7309a9a7bff4",
+    "listing-df27b851b498b5f68a26435e": "pair-c3ace9458f432f4e20bfe14e",
+    "listing-dfcdc98ab120692a1b5f8a93": "pair-1b7808bf7ce2bbb002be4665",
+    "listing-f40b4c198604ceddc7f4501d": "pair-33ea11bf95d7f68075956426"
+  },
+  "nominations_complete": true,
+  "partition": "final_held_out",
+  "presentation_mapping_INTERNAL": [
+    {
+      "pair_id": "pair-2929b3858a74a2046f6b117b",
+      "presentation_id": "presentation-0eaad736b8059436f2d8340b",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-7b4029feb1d12699bff6996c",
+      "presentation_id": "presentation-ff8de3e83422bec22e05d5ac",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-f4175fb70df5b86628e431b1",
+      "presentation_id": "presentation-cab4423b13feed926390d7a5",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-5fe127be3af1e9f0459f7e3c",
+      "presentation_id": "presentation-54b3fca5f1772e3076931c8a",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-d44059765cc486e1f8f561e2",
+      "presentation_id": "presentation-4ad208f847d1cfc9d680b35c",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-88ffddc250e846fecdea6dc4",
+      "presentation_id": "presentation-32d64fcf4878e04faf3eafd5",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-c3ace9458f432f4e20bfe14e",
+      "presentation_id": "presentation-4c8f74067f65e07364b7edfd",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-900f3dfa008f5c3c11512d0e",
+      "presentation_id": "presentation-4fb9acea7f304176f8b8a9b9",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-651abb0f0f42c32563c3eaaf",
+      "presentation_id": "presentation-38bb5c9d1bc12b1739b5a9b3",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-be8e37bde25b7309a9a7bff4",
+      "presentation_id": "presentation-4da8f20fca5dfafdeb6aeb4e",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-84f5ed8d676112fd01eff248",
+      "presentation_id": "presentation-fcb3b926c3b0485f55a06cd6",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-6b33184efbdbda5a56babd4b",
+      "presentation_id": "presentation-a98c792bbb384be42423b898",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-517aee307c8e49add9ac6bd7",
+      "presentation_id": "presentation-c51b0926c7781b5ecfb213d2",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-d2a6aeb4fa9071fafa7e2279",
+      "presentation_id": "presentation-b26d94e35af6bbc525b63f1f",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-b2eeee6f3f0be9c3d022c8e5",
+      "presentation_id": "presentation-8915b1fa9d8c8ff978cc18e1",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-25df689a72abab34e25babd1",
+      "presentation_id": "presentation-bf591c142793a0b3202a0ec2",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-80b477b9fd5d935427d84962",
+      "presentation_id": "presentation-5ed01b69c807698c9a3f945c",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-13274427267c92533ed292c2",
+      "presentation_id": "presentation-81f260b0e31534c7065852ed",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-9f7b4693c2d124c0ed817d05",
+      "presentation_id": "presentation-82b15408dfa920ccb7031cb3",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-5c71a7485e82e46b7b4a9043",
+      "presentation_id": "presentation-9f50c8ad07733913e1099733",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-67a0fe521a685de393c5a7fe",
+      "presentation_id": "presentation-42644fd224791aaf5f7e5e91",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-76484bbb36d36e8b4d2e0df4",
+      "presentation_id": "presentation-6ab0752273049fe612073716",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-19e5f3fbeb6ef847da6f9f7e",
+      "presentation_id": "presentation-25eb3e1afe9d35915dcf3cdc",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-5523979b8c10711de60fff80",
+      "presentation_id": "presentation-8e5aeba3ed16379f36120a7d",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-80050c9b776e71cfd5e17468",
+      "presentation_id": "presentation-8c7df10e945d02488e4b5308",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-d34aaf3503a45d46d2aef734",
+      "presentation_id": "presentation-9dd24b80edd52b2fb0eef6ea",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-3a952685811ec514cf159eeb",
+      "presentation_id": "presentation-82359d1766f6cf3112bfc22b",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-dac5092ac8b2a72e5d570678",
+      "presentation_id": "presentation-a1aa8145dfdc5672b98d3dfc",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-4dcba453cd7e31f6cabd3315",
+      "presentation_id": "presentation-8afdbf9e7e709a2161456bf9",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-7fa6bef374fd76cc6c25a281",
+      "presentation_id": "presentation-f3cb285b06457e5781154040",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-3e2bcf73023409a381f75bfe",
+      "presentation_id": "presentation-8f5636f18227b7bc723de107",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-6416b6189a292edb480deb2c",
+      "presentation_id": "presentation-60de212c7b8dbcbf7660de0b",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-2ce612eb5de538e2a3d4022b",
+      "presentation_id": "presentation-0d444d5becf0057b7f0ba810",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-9b5826264bf5637aeb40dec7",
+      "presentation_id": "presentation-a2cfe6797307e1ae18832521",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-38fcac42a743811014ac94d5",
+      "presentation_id": "presentation-2f04319b325d2d3d7f51d27e",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-78aabb362dc203b8412f507c",
+      "presentation_id": "presentation-207847e2923e5bea934197d3",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-1585e3b3356634233512d54d",
+      "presentation_id": "presentation-f7eebc0611e3e27734a2eb2e",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-a426d2212ea596b700de7f74",
+      "presentation_id": "presentation-7782507d1e252738bcf902e0",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-1b7808bf7ce2bbb002be4665",
+      "presentation_id": "presentation-ebcb7202affe6848acd096b4",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-deb6e92c9e050279dd65e76b",
+      "presentation_id": "presentation-06dc336515d66931c83253f8",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-19473b1ecb39c993c92ab571",
+      "presentation_id": "presentation-3d1a4ca9974ff25c23a11574",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-33ea11bf95d7f68075956426",
+      "presentation_id": "presentation-7ac85e7b022a261d3d385c6a",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-ce1ef5db457dea2dc2e96b39",
+      "presentation_id": "presentation-7c492cc60dbd882438da2610",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-966a886ce39e44134d12e930",
+      "presentation_id": "presentation-e399376edd41133edb107415",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-fe8f71dedd841792f7916f54",
+      "presentation_id": "presentation-5ac0b5558ad1cbc38c7f7212",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-05739f2b769288a339902370",
+      "presentation_id": "presentation-d79ce66cf50006a1126441c9",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-bdf4bb74234f87437a37a335",
+      "presentation_id": "presentation-3a7d0c2145250aeb57a5faf0",
+      "repeat": false
+    },
+    {
+      "pair_id": "pair-76484bbb36d36e8b4d2e0df4",
+      "presentation_id": "presentation-3581c9156608703df8862ef1",
+      "repeat": true
+    }
+  ],
+  "presentation_preview": [
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV"
+        ],
+        "area_sqft": 355.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-0eaad736b8059436f2d8340b",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 555.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Uttara",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-ff8de3e83422bec22e05d5ac",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 500.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-cab4423b13feed926390d7a5",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift"
+        ],
+        "area_sqft": 435.0,
+        "asking_rent_bdt": 9500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-54b3fca5f1772e3076931c8a",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Security Guard"
+        ],
+        "area_sqft": 495.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-4ad208f847d1cfc9d680b35c",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 655.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-32d64fcf4878e04faf3eafd5",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 1100.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-4c8f74067f65e07364b7edfd",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 1220.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "house"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-4fb9acea7f304176f8b8a9b9",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Rooftop Access"
+        ],
+        "area_sqft": 950.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-38bb5c9d1bc12b1739b5a9b3",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection"
+        ],
+        "area_sqft": 1040.0,
+        "asking_rent_bdt": 14000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-4da8f20fca5dfafdeb6aeb4e",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 680.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-fcb3b926c3b0485f55a06cd6",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Parking"
+        ],
+        "area_sqft": 765.0,
+        "asking_rent_bdt": 12000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-a98c792bbb384be42423b898",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection"
+        ],
+        "area_sqft": 735.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-c51b0926c7781b5ecfb213d2",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 705.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-b26d94e35af6bbc525b63f1f",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 890.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block C",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-8915b1fa9d8c8ff978cc18e1",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 680.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-bf591c142793a0b3202a0ec2",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Security Guard"
+        ],
+        "area_sqft": 600.0,
+        "asking_rent_bdt": 8500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-5ed01b69c807698c9a3f945c",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Generator",
+          "Rooftop Access"
+        ],
+        "area_sqft": 1340.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 3,
+        "bedrooms": 3,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-81f260b0e31534c7065852ed",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 645.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banasree",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block D",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-82b15408dfa920ccb7031cb3",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 720.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-9f50c8ad07733913e1099733",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift"
+        ],
+        "area_sqft": 655.0,
+        "asking_rent_bdt": 11000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-42644fd224791aaf5f7e5e91",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 540.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-6ab0752273049fe612073716",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 560.0,
+        "asking_rent_bdt": 9500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-25eb3e1afe9d35915dcf3cdc",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Uttara",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-8e5aeba3ed16379f36120a7d",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV"
+        ],
+        "area_sqft": 350.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-8c7df10e945d02488e4b5308",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 605.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block C",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-9dd24b80edd52b2fb0eef6ea",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 630.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-82359d1766f6cf3112bfc22b",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 650.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-a1aa8145dfdc5672b98d3dfc",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 525.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-8afdbf9e7e709a2161456bf9",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 720.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Gulshan",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-f3cb285b06457e5781154040",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Generator"
+        ],
+        "area_sqft": 1840.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 4,
+        "bedrooms": 5,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-8f5636f18227b7bc723de107",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Security Guard"
+        ],
+        "area_sqft": 675.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-60de212c7b8dbcbf7660de0b",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 715.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Gulshan",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-0d444d5becf0057b7f0ba810",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Security Guard"
+        ],
+        "area_sqft": 770.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banani",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Banani",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-a2cfe6797307e1ae18832521",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 630.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-2f04319b325d2d3d7f51d27e",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 520.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-207847e2923e5bea934197d3",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Gas Connection",
+          "Generator"
+        ],
+        "area_sqft": 555.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-f7eebc0611e3e27734a2eb2e",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 615.0,
+        "asking_rent_bdt": 16500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banasree",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block D",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-7782507d1e252738bcf902e0",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 595.0,
+        "asking_rent_bdt": 14000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-ebcb7202affe6848acd096b4",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection"
+        ],
+        "area_sqft": 550.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-06dc336515d66931c83253f8",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Generator"
+        ],
+        "area_sqft": 935.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-3d1a4ca9974ff25c23a11574",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 690.0,
+        "asking_rent_bdt": 17000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banasree",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block D",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-7ac85e7b022a261d3d385c6a",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 515.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-7c492cc60dbd882438da2610",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 535.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-e399376edd41133edb107415",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection",
+          "Lift"
+        ],
+        "area_sqft": 560.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Uttara",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-5ac0b5558ad1cbc38c7f7212",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 815.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-d79ce66cf50006a1126441c9",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 475.0,
+        "asking_rent_bdt": 18000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-3a7d0c2145250aeb57a5faf0",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 540.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "presentation_id": "presentation-3581c9156608703df8862ef1",
+      "task": "dwelling_suitability_without_commute"
+    }
+  ],
+  "profile_id": "tenant-01-05",
+  "records": [
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 815.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-74b2fc0d441e0dad6378d48f",
+      "pair_id": "pair-05739f2b769288a339902370",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Generator",
+          "Rooftop Access"
+        ],
+        "area_sqft": 1340.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 3,
+        "bedrooms": 3,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-022c356af0bbe3dc99c370b3",
+      "pair_id": "pair-13274427267c92533ed292c2",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Gas Connection",
+          "Generator"
+        ],
+        "area_sqft": 555.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-1483cc52ca2377010084bd6a",
+      "pair_id": "pair-1585e3b3356634233512d54d",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Generator"
+        ],
+        "area_sqft": 935.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-6d9413238ae36107e2d82356",
+      "pair_id": "pair-19473b1ecb39c993c92ab571",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 560.0,
+        "asking_rent_bdt": 9500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-3cd013fdcc85af570a6b0ddc",
+      "pair_id": "pair-19e5f3fbeb6ef847da6f9f7e",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 595.0,
+        "asking_rent_bdt": 14000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-dfcdc98ab120692a1b5f8a93",
+      "pair_id": "pair-1b7808bf7ce2bbb002be4665",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 680.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-bcdd828a7953d69339160f02",
+      "pair_id": "pair-25df689a72abab34e25babd1",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV"
+        ],
+        "area_sqft": 355.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-3981e2b2add8be28c0b07979",
+      "pair_id": "pair-2929b3858a74a2046f6b117b",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 715.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Gulshan",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-62cb9b01924b0ab3fe983900",
+      "pair_id": "pair-2ce612eb5de538e2a3d4022b",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 690.0,
+        "asking_rent_bdt": 17000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banasree",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block D",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-f40b4c198604ceddc7f4501d",
+      "pair_id": "pair-33ea11bf95d7f68075956426",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 630.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-70cd0a52292c26c75dccc4cd",
+      "pair_id": "pair-38fcac42a743811014ac94d5",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 630.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-a9d6e8f9013817ada82dc8fc",
+      "pair_id": "pair-3a952685811ec514cf159eeb",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Generator"
+        ],
+        "area_sqft": 1840.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 4,
+        "bedrooms": 5,
+        "broad_area": "Mirpur",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "apartment"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-1ef6df30c21849072c8ae6c4",
+      "pair_id": "pair-3e2bcf73023409a381f75bfe",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 525.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-c498f4531204086973df69f2",
+      "pair_id": "pair-4dcba453cd7e31f6cabd3315",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection"
+        ],
+        "area_sqft": 735.0,
+        "asking_rent_bdt": 13000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Lalmatia",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Lalmatia",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-5296126c6e2603c0377fa271",
+      "pair_id": "pair-517aee307c8e49add9ac6bd7",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 635.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Uttara",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-21ce03376a485b37fa90d4b7",
+      "pair_id": "pair-5523979b8c10711de60fff80",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 720.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-cba834d6e3bea26ee51b1c93",
+      "pair_id": "pair-5c71a7485e82e46b7b4a9043",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift"
+        ],
+        "area_sqft": 435.0,
+        "asking_rent_bdt": 9500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-44a7a004b0c8191aa0e85527",
+      "pair_id": "pair-5fe127be3af1e9f0459f7e3c",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Security Guard"
+        ],
+        "area_sqft": 675.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-0c7082f33ecd89597d75a24c",
+      "pair_id": "pair-6416b6189a292edb480deb2c",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Rooftop Access"
+        ],
+        "area_sqft": 950.0,
+        "asking_rent_bdt": 13500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-5594bedfb1ec2c8b42233b51",
+      "pair_id": "pair-651abb0f0f42c32563c3eaaf",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift"
+        ],
+        "area_sqft": 655.0,
+        "asking_rent_bdt": 11000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-887b349bf10af23b340056cb",
+      "pair_id": "pair-67a0fe521a685de393c5a7fe",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Parking"
+        ],
+        "area_sqft": 765.0,
+        "asking_rent_bdt": 12000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-604997b0f2c2a3b8f4bc8a96",
+      "pair_id": "pair-6b33184efbdbda5a56babd4b",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 540.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-8c233cfb6d54ad8d60772877",
+      "pair_id": "pair-76484bbb36d36e8b4d2e0df4",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 520.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-0de8e290d1224c2df51917c8",
+      "pair_id": "pair-78aabb362dc203b8412f507c",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 555.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Uttara",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-1dacb4e580bbe5971f93a092",
+      "pair_id": "pair-7b4029feb1d12699bff6996c",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 720.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Gulshan",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Gulshan 2",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-2c257e25fdc97754d5f2b67d",
+      "pair_id": "pair-7fa6bef374fd76cc6c25a281",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV"
+        ],
+        "area_sqft": 350.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-85a9f87d40e30ac15e82c413",
+      "pair_id": "pair-80050c9b776e71cfd5e17468",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Security Guard"
+        ],
+        "area_sqft": 600.0,
+        "asking_rent_bdt": 8500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-38d9b2f869effaea41f91006",
+      "pair_id": "pair-80b477b9fd5d935427d84962",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Parking",
+          "Security Guard"
+        ],
+        "area_sqft": 680.0,
+        "asking_rent_bdt": 17500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-b2747a0256626837f9e6e845",
+      "pair_id": "pair-84f5ed8d676112fd01eff248",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 655.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-3fb7030bc3723d1d4ac606d1",
+      "pair_id": "pair-88ffddc250e846fecdea6dc4",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 1220.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Rampura",
+        "furnishing_status": "semi_furnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "house"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-00be8d5d41eaec62fef9be9a",
+      "pair_id": "pair-900f3dfa008f5c3c11512d0e",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 535.0,
+        "asking_rent_bdt": 19000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Motijheel",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Naya Paltan",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-7a6b35a2a496ba393cba6c34",
+      "pair_id": "pair-966a886ce39e44134d12e930",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Lift",
+          "Security Guard"
+        ],
+        "area_sqft": 770.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banani",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Banani",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-14ced8e72e212ebe4c6db5fe",
+      "pair_id": "pair-9b5826264bf5637aeb40dec7",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 645.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banasree",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block D",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-52ae6327fe5e0ffbc93f0c7b",
+      "pair_id": "pair-9f7b4693c2d124c0ed817d05",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 615.0,
+        "asking_rent_bdt": 16500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Banasree",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block D",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-9f819ea912dc9e96ddafc770",
+      "pair_id": "pair-a426d2212ea596b700de7f74",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "CCTV",
+          "Parking",
+          "Rooftop Access"
+        ],
+        "area_sqft": 890.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 2,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block C",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-21053426cc702249a3a33e7f",
+      "pair_id": "pair-b2eeee6f3f0be9c3d022c8e5",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 475.0,
+        "asking_rent_bdt": 18000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Dhanmondi",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Dhanmondi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-bd49347f586a49e7ffafe1df",
+      "pair_id": "pair-bdf4bb74234f87437a37a335",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection"
+        ],
+        "area_sqft": 1040.0,
+        "asking_rent_bdt": 14000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Rampura",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "East Rampura",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-de4058d9636cf1e8a2ca872d",
+      "pair_id": "pair-be8e37bde25b7309a9a7bff4",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Lift",
+          "Rooftop Access"
+        ],
+        "area_sqft": 1100.0,
+        "asking_rent_bdt": 16000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 2,
+        "bedrooms": 3,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "sublet"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-df27b851b498b5f68a26435e",
+      "pair_id": "pair-c3ace9458f432f4e20bfe14e",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 515.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-698963811dd082686a3b3c58",
+      "pair_id": "pair-ce1ef5db457dea2dc2e96b39",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Lift",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 705.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-4a64f259e2c28de9df32f8d8",
+      "pair_id": "pair-d2a6aeb4fa9071fafa7e2279",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 605.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Bashundhara R/A",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Block C",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-c071a1029a1435bad0077583",
+      "pair_id": "pair-d34aaf3503a45d46d2aef734",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Generator",
+          "Security Guard"
+        ],
+        "area_sqft": 495.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Khilgaon",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tilpapara",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-23992fbceb4595a39011d63f",
+      "pair_id": "pair-d44059765cc486e1f8f561e2",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "CCTV",
+          "Generator",
+          "Lift",
+          "Parking"
+        ],
+        "area_sqft": 650.0,
+        "asking_rent_bdt": 10000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mirpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Pallabi",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-77bceea8935b05f71dae0b2f",
+      "pair_id": "pair-dac5092ac8b2a72e5d570678",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection"
+        ],
+        "area_sqft": 550.0,
+        "asking_rent_bdt": 10500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-abe3d5a9764d9a52560e2c01",
+      "pair_id": "pair-deb6e92c9e050279dd65e76b",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "Balcony",
+          "CCTV",
+          "Gas Connection",
+          "Generator",
+          "Parking",
+          "Rooftop Access",
+          "Security Guard"
+        ],
+        "area_sqft": 500.0,
+        "asking_rent_bdt": 18500.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 2,
+        "broad_area": "Mohammadpur",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Tajmahal Road",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-8ed92877ec9c26112fe60ada",
+      "pair_id": "pair-f4175fb70df5b86628e431b1",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    },
+    {
+      "data_source": "synthetic_scenario_and_academic_synthetic",
+      "declared_neighborhood_preference": {
+        "broad_area": "Mirpur",
+        "micro_area": "Pallabi"
+      },
+      "dwelling": {
+        "amenities": [
+          "Air Conditioning",
+          "Backup Water Supply",
+          "CCTV",
+          "Gas Connection",
+          "Lift"
+        ],
+        "area_sqft": 560.0,
+        "asking_rent_bdt": 15000.0,
+        "available_from": "2026-10-05",
+        "bathrooms": 1,
+        "bedrooms": 1,
+        "broad_area": "Uttara",
+        "furnishing_status": "unfurnished",
+        "model_micro_area": "Sector 7",
+        "property_type": "room"
+      },
+      "dwelling_requirements": {
+        "desired_move_in_date": "2026-11-15",
+        "furnishing_statuses": [
+          "unfurnished"
+        ],
+        "household_size": 1,
+        "maximum_area_sqft": null,
+        "maximum_rent_bdt": 18500.0,
+        "minimum_area_sqft": null,
+        "minimum_bathrooms": 1,
+        "minimum_bedrooms": 1,
+        "minimum_rent_bdt": 4000.0,
+        "must_have_amenities": [
+          "CCTV"
+        ],
+        "nice_to_have_amenities": [
+          "Lift",
+          "Parking"
+        ],
+        "over_budget_percent": 5,
+        "preferred_area_sqft": 650.0,
+        "property_types": [
+          "room",
+          "sublet"
+        ]
+      },
+      "listing_id": "listing-3e7da0b81b6b3eea298b8090",
+      "pair_id": "pair-fe8f71dedd841792f7916f54",
+      "profile_id": "tenant-01-05",
+      "task": "dwelling_suitability_without_commute"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "approval_inferred": false,
+  "changed_outputs": 0,
+  "development_replay_profiles": 60,
+  "gate_denied_without_approval": "Explicit subsequent user authorization missing",
+  "heldout_rankings": 0,
+  "historical_evidence": "Initial failed harness/source snapshot and original Stage2 preserved",
+  "production_tracked_diff": "Empty; independently checked by git diff --stat",
+  "protected_gate_evidence_hashes_reverified": 1726,
+  "raw_contract_rejections": 5,
+  "sealed_members": {
+    "attempt1": 11,
+    "completed": 21
+  },
+  "source_files_verified": 9,
+  "stage21_checksums_sha256": "7b6b6b1a21a08e204a841c2dc7fe45ee1e4da9ffa0ea784edb440d686cefffe3",
+  "tests_passed": 388,
+  "valid_filter_cases": 27,
+  "verdict": "PASS"
+}

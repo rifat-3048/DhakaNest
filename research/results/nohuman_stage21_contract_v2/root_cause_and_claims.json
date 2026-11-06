@@ -1,0 +1,182 @@
+{
+  "entry": "research.nohuman_stage2.engine.prepare passed homes directly into pure filter after run-level positive-value assertion, not reusable schema boundary",
+  "frozen_data_affected": false,
+  "historical_cases": "Original54 cases unchanged and still49/54 at production-raw level; full frozen-assessment provenance intentionally not asserted for software-only mutated fixtures",
+  "production": {
+    "input_assumptions": "Raw filter expects preselected validated storage records; RecommendationCandidate is permissive response schema, not complete ingestion contract",
+    "passes_area": "Both hard bounds None returns True before reading area; missing/negative/infinite survives",
+    "passes_budget": "_number rejects nonnumeric/bool but not positivity; absent min means zero/negative <=max passes"
+  },
+  "raw_validity": "All five counterexamples now rejected at research boundary; historical production raw behavior retained",
+  "repair": "New research.nohuman_stage21.adapter.prepare validates full inventory and request before invoking unchanged kernel; fails entire invocation instead of silently dropping records",
+  "valid_input_correctness": {
+    "cases": [
+      {
+        "actual": true,
+        "expected": true,
+        "id": "equal_all",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "rent_min_equal",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "rent_below_min",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "rent_above_max",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "flex5_equal",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "flex5_outside",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "flex10_equal",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "flex10_outside",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "bedrooms_below",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "bedrooms_above",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "bathrooms_below",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "bathrooms_above",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "size_min_equal",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "size_max_equal",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "size_below",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "size_above",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "size_unbounded_positive",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "small_positive_rent",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "wrong_type",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "wrong_furnishing",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "no_furnishing_constraint",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "movein_late",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "movein_early",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "movein_optional",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "missing_must_have",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "no_nice_to_have",
+        "passed": true
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "id": "multiple_constraints",
+        "passed": true
+      }
+    ],
+    "claim": "Hard-filter correctness CONDITIONAL on structural validity and upstream approved/available selection; scoring provenance tested separately",
+    "failed": 0,
+    "passed": 27,
+    "total": 27
+  }
+}

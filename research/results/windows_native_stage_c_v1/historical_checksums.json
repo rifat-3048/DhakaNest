@@ -1,0 +1,13 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import json; from research.routing.osrm_colab.workflow import historical; print(json.dumps(historical()))"
+  ],
+  "cwd": "D:\\DhakaNest",
+  "elapsed_seconds": 1.2660000000614673,
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "{\"sealed_phases\": {\"phase_3d_hashes_verified\": 26, \"historical\": {\"phase_3c_hashes_verified\": 30, \"historical\": {\"phase_3b_output_hashes_verified\": 52, \"historical\": {\"manifest_revision\": 2, \"phase_3_output_hashes_verified\": 51, \"prior_output_hashes_verified\": 44}}}}, \"recovery_outputs_verified\": 9}\n"
+}

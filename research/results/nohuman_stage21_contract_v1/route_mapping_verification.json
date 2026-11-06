@@ -1,0 +1,45 @@
+{
+  "distance_unit": "m per saved request",
+  "duration_unit": "seconds per ORS Matrix contract",
+  "engines": {
+    "3ac2677a79f88dd0e11ed7d787b908df85251998efb11800123f02eb495f5373": {
+      "build_date": "2026-08-13T11:53:14Z",
+      "graph_date": "2026-09-21T10:31:27Z",
+      "osm_date": "2026-09-13T23:59:59Z",
+      "version": "9.10.0"
+    }
+  },
+  "http_requests": 27,
+  "independent_scalar_replay": true,
+  "inputs": {
+    "coordinates": 2512,
+    "destinations": 12,
+    "logical_pairs": 30000,
+    "origins": 2500,
+    "physical_routes": 30000,
+    "read_only": true,
+    "source_sha256": {
+      "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+      "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+    },
+    "statuses": {
+      "missing": 30000
+    }
+  },
+  "logical_pairs": 30000,
+  "new_api_requests": 0,
+  "physical_keys": 30000,
+  "raw_body_hash_note": "Original byte hashes retained; semantic JSON replay does not reconstruct original wire formatting",
+  "seals_verified": {
+    "ors_commute_acquisition_v1": 15,
+    "ors_commute_acquisition_v2": 97,
+    "ors_commute_review_v1": 1,
+    "ors_commute_verification_v2": 5
+  },
+  "stage_cells": {
+    "bulk": 29880,
+    "smoke": 4,
+    "validation": 120
+  },
+  "verdict": "PASS"
+}

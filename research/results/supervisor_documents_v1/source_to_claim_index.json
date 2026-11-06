@@ -1,0 +1,177 @@
+{
+  "E01": {
+    "label": "Original ML dataset",
+    "path": "ml/evidence/manifests/raw_dataset_manifest.json",
+    "sha256": "3bf5870efeeb3aafd2499a30d448d3b7254c1e3e411daa5c9ae8ffd4f3f61cbb"
+  },
+  "E02": {
+    "label": "Cleaning and frozen split",
+    "path": "ml/evidence/manifests/data_preparation_manifest.json",
+    "sha256": "bdb49dd46c48e7719397a744b8513ee7ccc61f8eb08af14f9102e9a82071b369"
+  },
+  "E03": {
+    "label": "Preprocessing notebook",
+    "path": "ml/notebooks/00_DhakaNest_Data_Preparation.ipynb",
+    "sha256": "87249077961eb1b396ec57370bea046d4df93e5e46cfb5b6b1e3cc04004ee80f"
+  },
+  "E04": {
+    "label": "Random Forest development",
+    "path": "ml/evidence/metrics/random_forest_metrics.json",
+    "sha256": "abe2daea06f5748e7c43a8974a5241fef45a9b0bce75a693e7817e34a457f709"
+  },
+  "E05": {
+    "label": "XGBoost development",
+    "path": "ml/evidence/metrics/xgboost_metrics.json",
+    "sha256": "6378fda9ea845bf6a0d01ab1e9970ad1ebb3b05f753fd5106cd12c57a643857b"
+  },
+  "E06": {
+    "label": "CatBoost development",
+    "path": "ml/evidence/metrics/catboost_metrics.json",
+    "sha256": "f19c9e55abe687c879a0b924407565fb55b775152b99b7e5bd137b6e274812be"
+  },
+  "E07": {
+    "label": "Validation-based winner selection",
+    "path": "ml/evidence/manifests/winner_selection_manifest.json",
+    "sha256": "502c6b80a21f94a086cd8ec01712d1d8750c61f22d98395eeadd1aee738d1894"
+  },
+  "E08": {
+    "label": "Official tested XGBoost candidate",
+    "path": "ml/evidence/metrics/xgboost_official_test_metrics.json",
+    "sha256": "964f9672243c13533717a93b7bd683469e5098da283ea58c0f9e812df6652633"
+  },
+  "E09": {
+    "label": "Frozen official-test prediction rows",
+    "path": "ml/evidence/metrics/xgboost_official_test_predictions.csv",
+    "sha256": "a3671315f7ec4c2f542a76c29055d9b24546054a006475003930e8cb3cc9349b"
+  },
+  "E10": {
+    "label": "Production refit/export",
+    "path": "ml/evidence/manifests/final_production_manifest.json",
+    "sha256": "21800644f502a65a78a31e089dcaaab35a33658091f3e7b3a1c56ede3bab6551"
+  },
+  "E11": {
+    "label": "Drive/local reconciliation",
+    "path": "research/results/supervisor_documents_v1/source_reconciliation.json",
+    "sha256": "69725d5c46a49bc95c2f42c538af91e86c3f01467886f44ea0d7f483b01870a2"
+  },
+  "E12": {
+    "label": "ORS genuine acquisition",
+    "path": "research/results/ors_commute_acquisition_v2/acquisition_report.json",
+    "sha256": "f1d3b12336e7a5e68a892d701f1291bac70881ae4d57e2a7c0d5db44894642e9"
+  },
+  "E13": {
+    "label": "Six QC-policy scenarios",
+    "path": "research/results/ors_qc_resolution_v1/qc_policy_comparison.json",
+    "sha256": "848e0965b8a76ea88b1b5e7d02b2648b2f7d7336735f316bf15e183d9c1f4f49"
+  },
+  "E14": {
+    "label": "Independent snap-coordinate separation",
+    "path": "research/results/ors_qc_resolution_v1/coordinate_offset_validation.json",
+    "sha256": "5e1b9eaf666f06e0cbddce67f9b9ba3e00dad80ce5faee1665e9448abf491a1a"
+  },
+  "E15": {
+    "label": "Development experiment specification",
+    "path": "research/results/nohuman_stage2_development_v1/experiment_configuration.json",
+    "sha256": "b130f12318d59655caaa6e4a592ea919e430c5ba0cd83dbd80f01c3c579f9731"
+  },
+  "E16": {
+    "label": "Independent development-output verification",
+    "path": "research/results/nohuman_stage2_development_delivery_v1/independent_verification.json",
+    "sha256": "7d4480c72fba7e68128f6c55862c8fab0a8be8cedc4342822f1821ede6c8e2bf"
+  },
+  "E17": {
+    "label": "KNN measured candidate reduction",
+    "path": "research/results/nohuman_stage2_development_v1/KNN_summary.json",
+    "sha256": "523114b45022d6d59446e12e1d4f4cee6cf6a95cbdbb3744711755a5b4edbc68"
+  },
+  "E18": {
+    "label": "Measured ranking-kernel times",
+    "path": "research/results/nohuman_stage2_development_v1/efficiency_summary.json",
+    "sha256": "c027729d8e84c45b616a0dff92be7cd0ad8ce0e91185b2e2e9401823e805b5ea"
+  },
+  "E19": {
+    "label": "Development robustness records",
+    "path": "research/results/nohuman_stage2_development_v1/weight_and_robustness_results.json",
+    "sha256": "82019c67a0843ff41a9eb2a772cc62b19bdd70208667a40c10905d1755f0a228"
+  },
+  "E20": {
+    "label": "Controlled ablation records",
+    "path": "research/results/nohuman_stage2_development_v1/ablation_results.json",
+    "sha256": "8dfc88398622095696aeff68b38372839bd605410f6c28d4b0b7d29019e27f6c"
+  },
+  "E21": {
+    "label": "Stage2.1 contract/verification",
+    "path": "research/results/nohuman_stage21_contract_v2/final_stage21_report.json",
+    "sha256": "e8430b0433bb2d7fd3e0753ae269fa5d38559fb5ca8557f32ba3ac91de48ea8a"
+  },
+  "E22": {
+    "label": "Held-out authorization and candidate freeze hashes",
+    "path": "research/results/nohuman_stage21_contract_v2/heldout_readiness.json",
+    "sha256": "2dbf41efc5430a387feaa975b8a63ec43561d45144d9d4c72341129d8086ce8b"
+  },
+  "E23": {
+    "label": "Drive official-test rent subgroups",
+    "path": "research/results/supervisor_documents_v1/readable_drive/xgboost_test_by_rent_range.csv.json",
+    "sha256": "c4b60438432340e54cd6a40788a0e06a8a65d69b70ec4ad2a552cf0b137b0757"
+  },
+  "E24": {
+    "label": "WSM implementation",
+    "path": "backend/app/services/wsm_service.py",
+    "sha256": "3ec00ffe40b2306763fab63b5aab47a87573dbf70426ff9a944d2397e2599df4"
+  },
+  "E25": {
+    "label": "KNN feature/selection implementation",
+    "path": "backend/app/services/property_knn_service.py",
+    "sha256": "32d65fcf10605534472805abb72136ac4f0d8426e06e134e7da5193d5bf46c8e"
+  },
+  "E26": {
+    "label": "Synthetic benchmark provenance",
+    "path": "research/datasets/benchmark_v1_1/dataset_manifest.json",
+    "sha256": "73f22971fded832e6a69518bc3fd1e1ce5f91770dd1e29e8f47cb669f758c70a"
+  },
+  "E27": {
+    "label": "Registered research questions",
+    "path": "research/protocols/research_questions.json",
+    "sha256": "effadaec0ac66f12b7e545a8b1f15a1401387502ffa6a2a26964b593c314ec72"
+  },
+  "E28": {
+    "label": "Documented local-map validation blockers",
+    "path": "research/results/windows_native_stage_c_v1/stage_c_report.json",
+    "sha256": "63d4e865bd3e404c7fc1344f872d316b111b2c139d26189cee55cd94cff1bc2a"
+  },
+  "E29": {
+    "label": "Historical candidate test audit",
+    "path": "research/results/nohuman_stage1_audit_v1/xgboost_frozen_evidence_audit.json",
+    "sha256": "25011e33d28df7761adba4a13304815cb562373a8a24e05bbf58306b96d9e91e"
+  },
+  "E30": {
+    "label": "Stored admin rent assessment",
+    "path": "backend/app/services/rent_fairness_service.py",
+    "sha256": "db3f316ab4b979aa79dac5245cf5011e172d94fe1b9550fa96fd2936cc1a3d98"
+  },
+  "E31": {
+    "label": "Research commute adapter",
+    "path": "research/ors_integration/adapter.py",
+    "sha256": "1a01d2d33cde83277d5ba8bc3a22596d3c123fb31a8eae7bc09c9594a545dc7e"
+  },
+  "E32": {
+    "label": "Literature review matrix",
+    "path": "research/literature/literature_matrix.csv",
+    "sha256": "99a618887d2e6b0cb65fcb7cddc1f7aef122108c21f7e476a9f2aa685616585e"
+  },
+  "E33": {
+    "label": "Raw-input regression counterexamples",
+    "path": "research/results/nohuman_stage2_development_v1/hard_filter_validation.json",
+    "sha256": "4f95043d043ce2318acc90fa5d1f8c94fae12d4664188c50da942e6d60aa8061"
+  },
+  "E34": {
+    "label": "Prospective research boundary",
+    "path": "research/nohuman_stage21/adapter.py",
+    "sha256": "6ac13c765bf1bf8e4d4068595d4fdd3455e30993468ad5b90dad7f53adf598dd"
+  },
+  "E35": {
+    "label": "Backend architecture",
+    "path": "backend/app/main.py",
+    "sha256": "da443cfddfa098d19266125ec0b1e89ad6172683b203814a79f8921c979f8709"
+  }
+}

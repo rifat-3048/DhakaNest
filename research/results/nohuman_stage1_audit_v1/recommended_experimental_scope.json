@@ -1,0 +1,39 @@
+{
+  "annotation_20_profile_cap_applied": false,
+  "approval": false,
+  "can_process_all_200": "Technically feasible with per-profile bounded allocations and frozen30000-cell matrix; future runtime measured only when authorized",
+  "current_execution": "No new rankings or perturbation experiments in Stage1; only audits and protocol generation",
+  "evidence": [
+    "Prior 200-profile readiness artifacts exist",
+    "Prior six-policy x60 development runs completed in363.859 seconds including audits/tests",
+    "No local road graph, new data or annotation required"
+  ],
+  "future_controls": {
+    "available_memory_stop_mib": 256,
+    "concurrency": 1,
+    "data": "30000 fixed cells, 2500 homes, one profile at a time; existing data fit laptop; prior all-200 readiness and 360 development policy runs establish technical plausibility, not a measured future run",
+    "future_stage_budget_minutes": 45,
+    "numeric_threads": 1,
+    "policy": "Bound allocations and checkpoint; stop rather than load maps, launch unbounded grids or silently truncate profiles",
+    "working_memory_stop_mib": 600
+  },
+  "held_out_unlock": false,
+  "options": [
+    {
+      "id": "FULL_200_COMPUTATIONAL",
+      "limit": "140 held-out ranks remain gated; only seven held-out families, not200 independent people",
+      "strength": "All existing synthetic scenarios, no annotation burden; full computational distributions"
+    },
+    {
+      "id": "FAMILY_BALANCED_SUBSTUDY",
+      "limit": "Unnecessarily discards available computational cases if used alone; no equivalence to200",
+      "strength": "Cheap detailed illustration"
+    },
+    {
+      "id": "COMBINED",
+      "limit": "Case study not outcome-selected or independent relevance evidence",
+      "strength": "Full computational coverage after authorization plus fixed input-selected detailed cases"
+    }
+  ],
+  "recommendation": "COMBINED_FULL_COMPUTATIONAL_PLUS_INPUT_SELECTED_CASE_STUDY"
+}

@@ -1,0 +1,18 @@
+{
+  "all_200_proposed_pools_valid": true,
+  "archive_members_sha256_verified": 713,
+  "archive_sha256": "b82669435f7cfb473be64cb21853c2612731edf3ec4d39252cd82b1235f34070",
+  "checksummed_artifacts": 702,
+  "cli_exit_code": 1,
+  "cli_stderr": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"D:\\DhakaNest\\research\\preassessment\\evaluate.py\", line 200, in <module>\n    main()\n  File \"D:\\DhakaNest\\research\\preassessment\\evaluate.py\", line 130, in main\n    approval_gate(approvals, sha(manifest_path))  # No labels read before approval gate.\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DhakaNest\\research\\preassessment\\evaluate.py\", line 25, in approval_gate\n    raise PermissionError(\"Verified human approval and exact artifact binding required\")\nPermissionError: Verified human approval and exact artifact binding required\n",
+  "final_cli_rejects_draft_approval_before_reading_missing_annotations": true,
+  "heldout_preparation_profiles": 140,
+  "historical_source_and_model_files_verified": 93,
+  "no_human_judgments_or_final_effectiveness_generated": true,
+  "preserved_prior_files_verified": 205,
+  "public_blinding_valid": true,
+  "resume_smoke": "Executed separately: verified completed artifacts with no experiments repeated",
+  "source_files_verified": 13,
+  "status": "PASS",
+  "zip_extraction_smoke": "PASS"
+}

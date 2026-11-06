@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "research.preassessment.tests.EvaluationTests",
+    "-v"
+  ],
+  "count": 7,
+  "exit_code": 0,
+  "stderr": "test_agreement_known_reference_fixture (research.preassessment.tests.EvaluationTests.test_agreement_known_reference_fixture) ... ok\ntest_complete_fixture_profile_and_aggregate_pipeline (research.preassessment.tests.EvaluationTests.test_complete_fixture_profile_and_aggregate_pipeline) ... ok\ntest_exact_family_permutation_and_holm_reference (research.preassessment.tests.EvaluationTests.test_exact_family_permutation_and_holm_reference) ... ok\ntest_family_clustering_not_profile_pseudoreplication (research.preassessment.tests.EvaluationTests.test_family_clustering_not_profile_pseudoreplication) ... ok\ntest_future_cli_rejects_draft_or_mismatched_approval (research.preassessment.tests.EvaluationTests.test_future_cli_rejects_draft_or_mismatched_approval) ... ok\ntest_incomplete_and_zero_relevance (research.preassessment.tests.EvaluationTests.test_incomplete_and_zero_relevance) ... ok\ntest_perfect_reversed_equal_and_empty (research.preassessment.tests.EvaluationTests.test_perfect_reversed_equal_and_empty) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.138s\n\nOK\n",
+  "stdout": "PREHUMAN_TEST_MEMORY={\"available_bytes\": 1005076480, \"peak_working_bytes\": 160296960, \"total_bytes\": 8344559616, \"working_bytes\": 160296960}\n"
+}

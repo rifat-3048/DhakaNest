@@ -1,0 +1,36 @@
+{
+  "actual": {
+    "OSM_date_provider_reported": "2026-09-13T23:59:59Z",
+    "engine": "9.10.0",
+    "graph_date": "2026-09-21T10:31:27Z",
+    "profile": "driving-car",
+    "provider": "openrouteservice"
+  },
+  "affected_hypotheses": [
+    "Original H1/H2 and full-method H4 require provider amendment and independent relevance evidence for their original claims",
+    "H5 computational chance-reference test needs a frozen approved design",
+    "Workflow H3 remains human-evidence-dependent"
+  ],
+  "approval_and_final_docs": "No approval or final two documents generated in Stage1",
+  "approved": false,
+  "id": "stage1-nohuman-ORS-provider-QC-amendment-v1",
+  "interpretation_limits": [
+    "Synthetic rental points and area anchors",
+    "Modeled car times, not observed traffic or doorstep access",
+    "ORS not OSRM-equivalent",
+    "Frozen stored rents do not validate market fairness"
+  ],
+  "measurements": 30000,
+  "metadata": "Destination03 derived WGS84 separation0.0325244m is NOT its absent ORS offset; known-destination/ODE validation supports a caveated proposal",
+  "new_scope": "Independent computational assertions and sensitivity, not renamed successes for original relevance hypotheses",
+  "no_human_collection": true,
+  "proposed_B": {
+    "ACCEPTED": 27283,
+    "ACCEPTED_WITH_CAVEAT": 2481,
+    "REVIEW_REQUIRED": 236
+  },
+  "ranking_impact": "QC changes candidate universe and min-max Location normalization; no silent criterion/weight change; frozen v4 components and KNN unchanged",
+  "registered_provider": "OSRM",
+  "review": "228 long-snap pairs plus8 modeled-road-zero pairs. Unknown quality never automatically feasible/infeasible; preserve provider zeros and original coordinates",
+  "status": "DRAFT - SUPERVISOR APPROVAL PENDING"
+}

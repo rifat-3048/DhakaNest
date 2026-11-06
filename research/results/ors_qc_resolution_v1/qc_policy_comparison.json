@@ -1,0 +1,186 @@
+{
+  "A_CONSERVATIVE": {
+    "accepted_or_caveat_routes": 27283,
+    "approved": false,
+    "common_location_scores_changed": 0,
+    "feasible_candidate_distribution": {
+      "count": 60,
+      "five_to_nine": 0,
+      "max": 1249,
+      "median": 277.0,
+      "min": 0,
+      "one_to_four": 0,
+      "ten_or_more": 50,
+      "zero": 10
+    },
+    "hybrid_top10_members_changed_profiles_vs_A": 0,
+    "hybrid_top10_order_changed_profiles_vs_A": 0,
+    "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+    "profiles_with_uncertainty": 47,
+    "profiles_with_zero_verified_candidates": [
+      "tenant-03-01",
+      "tenant-03-05",
+      "tenant-03-09",
+      "tenant-03-13",
+      "tenant-03-17",
+      "tenant-04-03",
+      "tenant-04-11",
+      "tenant-04-15",
+      "tenant-08-08",
+      "tenant-08-20"
+    ],
+    "review_required_routes": 2717,
+    "route_status_counts": {
+      "ACCEPTED": 27283,
+      "REVIEW_REQUIRED": 2717
+    },
+    "total_feasible_profile_listing_pairs": 23848,
+    "total_uncertain_profile_listing_pairs": 4921,
+    "zero_verified_all_uncertain": 10
+  },
+  "B_METADATA_AWARE": {
+    "accepted_or_caveat_routes": 29764,
+    "approved": false,
+    "common_location_scores_changed": 0,
+    "feasible_candidate_distribution": {
+      "count": 60,
+      "five_to_nine": 0,
+      "max": 1249,
+      "median": 424.0,
+      "min": 143,
+      "one_to_four": 0,
+      "ten_or_more": 60,
+      "zero": 0
+    },
+    "hybrid_top10_members_changed_profiles_vs_A": 10,
+    "hybrid_top10_order_changed_profiles_vs_A": 10,
+    "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+    "profiles_with_uncertainty": 44,
+    "profiles_with_zero_verified_candidates": [],
+    "review_required_routes": 236,
+    "route_status_counts": {
+      "ACCEPTED": 27283,
+      "ACCEPTED_WITH_CAVEAT": 2481,
+      "REVIEW_REQUIRED": 236
+    },
+    "total_feasible_profile_listing_pairs": 28545,
+    "total_uncertain_profile_listing_pairs": 223,
+    "zero_verified_all_uncertain": 0
+  },
+  "C_RELAXED_200": {
+    "accepted_or_caveat_routes": 29968,
+    "approved": false,
+    "common_location_scores_changed": 0,
+    "feasible_candidate_distribution": {
+      "count": 60,
+      "five_to_nine": 0,
+      "max": 1249,
+      "median": 430.0,
+      "min": 143,
+      "one_to_four": 0,
+      "ten_or_more": 60,
+      "zero": 0
+    },
+    "hybrid_top10_members_changed_profiles_vs_A": 13,
+    "hybrid_top10_order_changed_profiles_vs_A": 13,
+    "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+    "profiles_with_uncertainty": 16,
+    "profiles_with_zero_verified_candidates": [],
+    "review_required_routes": 32,
+    "route_status_counts": {
+      "ACCEPTED": 27470,
+      "ACCEPTED_WITH_CAVEAT": 2498,
+      "REVIEW_REQUIRED": 32
+    },
+    "total_feasible_profile_listing_pairs": 28713,
+    "total_uncertain_profile_listing_pairs": 27,
+    "zero_verified_all_uncertain": 0
+  },
+  "C_RELAXED_250": {
+    "accepted_or_caveat_routes": 29992,
+    "approved": false,
+    "common_location_scores_changed": 0,
+    "feasible_candidate_distribution": {
+      "count": 60,
+      "five_to_nine": 0,
+      "max": 1249,
+      "median": 430.0,
+      "min": 143,
+      "one_to_four": 0,
+      "ten_or_more": 60,
+      "zero": 0
+    },
+    "hybrid_top10_members_changed_profiles_vs_A": 13,
+    "hybrid_top10_order_changed_profiles_vs_A": 13,
+    "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+    "profiles_with_uncertainty": 6,
+    "profiles_with_zero_verified_candidates": [],
+    "review_required_routes": 8,
+    "route_status_counts": {
+      "ACCEPTED": 27492,
+      "ACCEPTED_WITH_CAVEAT": 2500,
+      "REVIEW_REQUIRED": 8
+    },
+    "total_feasible_profile_listing_pairs": 28725,
+    "total_uncertain_profile_listing_pairs": 15,
+    "zero_verified_all_uncertain": 0
+  },
+  "C_STRICT_100": {
+    "accepted_or_caveat_routes": 29440,
+    "approved": false,
+    "common_location_scores_changed": 240,
+    "feasible_candidate_distribution": {
+      "count": 60,
+      "five_to_nine": 0,
+      "max": 1249,
+      "median": 419.0,
+      "min": 142,
+      "one_to_four": 0,
+      "ten_or_more": 60,
+      "zero": 0
+    },
+    "hybrid_top10_members_changed_profiles_vs_A": 20,
+    "hybrid_top10_order_changed_profiles_vs_A": 20,
+    "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+    "profiles_with_uncertainty": 60,
+    "profiles_with_zero_verified_candidates": [],
+    "review_required_routes": 560,
+    "route_status_counts": {
+      "ACCEPTED": 26986,
+      "ACCEPTED_WITH_CAVEAT": 2454,
+      "REVIEW_REQUIRED": 560
+    },
+    "total_feasible_profile_listing_pairs": 28194,
+    "total_uncertain_profile_listing_pairs": 615,
+    "zero_verified_all_uncertain": 0
+  },
+  "Z_MODELED_ZERO": {
+    "accepted_or_caveat_routes": 29772,
+    "approved": false,
+    "common_location_scores_changed": 2633,
+    "feasible_candidate_distribution": {
+      "count": 60,
+      "five_to_nine": 0,
+      "max": 1249,
+      "median": 424.0,
+      "min": 143,
+      "one_to_four": 0,
+      "ten_or_more": 60,
+      "zero": 0
+    },
+    "hybrid_top10_members_changed_profiles_vs_A": 10,
+    "hybrid_top10_order_changed_profiles_vs_A": 10,
+    "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+    "profiles_with_uncertainty": 44,
+    "profiles_with_zero_verified_candidates": [],
+    "review_required_routes": 228,
+    "route_status_counts": {
+      "ACCEPTED": 27283,
+      "ACCEPTED_WITH_CAVEAT": 2489,
+      "REVIEW_REQUIRED": 228
+    },
+    "total_feasible_profile_listing_pairs": 28558,
+    "total_uncertain_profile_listing_pairs": 208,
+    "zero_verified_all_uncertain": 0
+  }
+}

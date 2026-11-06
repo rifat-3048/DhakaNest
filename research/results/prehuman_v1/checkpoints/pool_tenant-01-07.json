@@ -1,0 +1,5841 @@
+{
+  "binding": "914d25ffc008f64dee1a8d08feb0b8503ba7b818179f46a77ccd4148c85168a3",
+  "payload": {
+    "approval_pending": true,
+    "controlled_rankings_INTERNAL": {
+      "NR_AREA_FIRST_v1": [
+        "listing-14ced8e72e212ebe4c6db5fe",
+        "listing-4a64f259e2c28de9df32f8d8",
+        "listing-698963811dd082686a3b3c58",
+        "listing-8ed92877ec9c26112fe60ada",
+        "listing-c071a1029a1435bad0077583",
+        "listing-deb1c742d0a6fe9a0b5b3048",
+        "listing-2c257e25fdc97754d5f2b67d",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34",
+        "listing-899ecc8de972871f9264d259"
+      ],
+      "NR_FILTER_v1": [
+        "listing-0c7082f33ecd89597d75a24c",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-1483cc52ca2377010084bd6a",
+        "listing-14ced8e72e212ebe4c6db5fe",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-21053426cc702249a3a33e7f",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-23992fbceb4595a39011d63f",
+        "listing-2c257e25fdc97754d5f2b67d",
+        "listing-38d9b2f869effaea41f91006"
+      ],
+      "NR_HYBRID_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_KNN_v1": [
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-7a6b35a2a496ba393cba6c34",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900"
+      ],
+      "NR_NO_AMENITIES_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_NO_RENT_FAIRNESS_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-c498f4531204086973df69f2",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_RANDOM_v1": [
+        "listing-df27b851b498b5f68a26435e",
+        "listing-ab594c4916009fa056fed57b",
+        "listing-2c257e25fdc97754d5f2b67d",
+        "listing-8c233cfb6d54ad8d60772877",
+        "listing-ce68205efde1a299f2c5d149",
+        "listing-8ed92877ec9c26112fe60ada",
+        "listing-1483cc52ca2377010084bd6a",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-44a7a004b0c8191aa0e85527",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_WSM_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-3cd013fdcc85af570a6b0ddc",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-887b349bf10af23b340056cb",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-44a7a004b0c8191aa0e85527",
+        "listing-604997b0f2c2a3b8f4bc8a96",
+        "listing-3e7da0b81b6b3eea298b8090"
+      ]
+    },
+    "eligible_pool_ids": [
+      "listing-0c7082f33ecd89597d75a24c",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-1483cc52ca2377010084bd6a",
+      "listing-14ced8e72e212ebe4c6db5fe",
+      "listing-1dacb4e580bbe5971f93a092",
+      "listing-21053426cc702249a3a33e7f",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-23992fbceb4595a39011d63f",
+      "listing-2c257e25fdc97754d5f2b67d",
+      "listing-38d9b2f869effaea41f91006",
+      "listing-3981e2b2add8be28c0b07979",
+      "listing-3cd013fdcc85af570a6b0ddc",
+      "listing-3e7da0b81b6b3eea298b8090",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-44a7a004b0c8191aa0e85527",
+      "listing-4a64f259e2c28de9df32f8d8",
+      "listing-5296126c6e2603c0377fa271",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-604997b0f2c2a3b8f4bc8a96",
+      "listing-62cb9b01924b0ab3fe983900",
+      "listing-698963811dd082686a3b3c58",
+      "listing-70cd0a52292c26c75dccc4cd",
+      "listing-7573ae8ffe4a17c7d16bf9c4",
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-7a6b35a2a496ba393cba6c34",
+      "listing-887b349bf10af23b340056cb",
+      "listing-899ecc8de972871f9264d259",
+      "listing-8c233cfb6d54ad8d60772877",
+      "listing-8ed92877ec9c26112fe60ada",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-a316d7b4628c3bcbee1201fa",
+      "listing-a76f8a651f61c76bb43705f8",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-ab594c4916009fa056fed57b",
+      "listing-abb081476cd4dac0501cb700",
+      "listing-abe3d5a9764d9a52560e2c01",
+      "listing-c071a1029a1435bad0077583",
+      "listing-c498f4531204086973df69f2",
+      "listing-c9eddd205e0e7d1f466f82d2",
+      "listing-ce68205efde1a299f2c5d149",
+      "listing-deb1c742d0a6fe9a0b5b3048",
+      "listing-df27b851b498b5f68a26435e",
+      "listing-e4bf99090d3ddc2f2634840d",
+      "listing-ec4dcf76a6d9c44d47e5982a",
+      "listing-f40b4c198604ceddc7f4501d"
+    ],
+    "family": "student",
+    "human_labels": null,
+    "inventory_nominations_INTERNAL": {
+      "NR_AREA_FIRST_v1": [
+        "listing-14ced8e72e212ebe4c6db5fe",
+        "listing-4a64f259e2c28de9df32f8d8",
+        "listing-698963811dd082686a3b3c58",
+        "listing-8ed92877ec9c26112fe60ada",
+        "listing-c071a1029a1435bad0077583",
+        "listing-deb1c742d0a6fe9a0b5b3048",
+        "listing-2c257e25fdc97754d5f2b67d",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34",
+        "listing-899ecc8de972871f9264d259"
+      ],
+      "NR_FILTER_v1": [
+        "listing-0c7082f33ecd89597d75a24c",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-1483cc52ca2377010084bd6a",
+        "listing-14ced8e72e212ebe4c6db5fe",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-21053426cc702249a3a33e7f",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-23992fbceb4595a39011d63f",
+        "listing-2c257e25fdc97754d5f2b67d",
+        "listing-38d9b2f869effaea41f91006"
+      ],
+      "NR_HYBRID_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_KNN_v1": [
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-7a6b35a2a496ba393cba6c34",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900"
+      ],
+      "NR_NO_AMENITIES_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_NO_RENT_FAIRNESS_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-c498f4531204086973df69f2",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_RANDOM_v1": [
+        "listing-7573ae8ffe4a17c7d16bf9c4",
+        "listing-8ed92877ec9c26112fe60ada",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-c9eddd205e0e7d1f466f82d2",
+        "listing-abe3d5a9764d9a52560e2c01",
+        "listing-ce68205efde1a299f2c5d149",
+        "listing-44a7a004b0c8191aa0e85527",
+        "listing-f40b4c198604ceddc7f4501d",
+        "listing-7a6b35a2a496ba393cba6c34",
+        "listing-3cd013fdcc85af570a6b0ddc"
+      ],
+      "NR_WSM_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-3cd013fdcc85af570a6b0ddc",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-887b349bf10af23b340056cb",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-44a7a004b0c8191aa0e85527",
+        "listing-604997b0f2c2a3b8f4bc8a96",
+        "listing-3e7da0b81b6b3eea298b8090"
+      ]
+    },
+    "listing_to_pair": {
+      "listing-00be8d5d41eaec62fef9be9a": "pair-2c82279c7077a940dbfe3d44",
+      "listing-022c356af0bbe3dc99c370b3": "pair-f8c8d75cc31770937529ccd1",
+      "listing-0c7082f33ecd89597d75a24c": "pair-50e21bab23ae0abc22db9136",
+      "listing-0de8e290d1224c2df51917c8": "pair-7b045beacfecf0fc01c86c1d",
+      "listing-1483cc52ca2377010084bd6a": "pair-ffbb74b9d7e8b09dbb05dc9b",
+      "listing-14ced8e72e212ebe4c6db5fe": "pair-93f405b848e28b72cb34f778",
+      "listing-1dacb4e580bbe5971f93a092": "pair-fa7741136aeb7a5a010c9b26",
+      "listing-1ef6df30c21849072c8ae6c4": "pair-b16929c09ca6ab14a18ee1ee",
+      "listing-21053426cc702249a3a33e7f": "pair-f69fda0764e22ad3b591c6c0",
+      "listing-21ce03376a485b37fa90d4b7": "pair-e79cb9eb7534a88b2dec04d4",
+      "listing-23992fbceb4595a39011d63f": "pair-f4ad9805613e59c96771ead9",
+      "listing-2c257e25fdc97754d5f2b67d": "pair-4b47b34ab719fd2371134a0f",
+      "listing-38d9b2f869effaea41f91006": "pair-e142f57b516622217f9f0e35",
+      "listing-3981e2b2add8be28c0b07979": "pair-f12457319057e939c316bd5e",
+      "listing-3cd013fdcc85af570a6b0ddc": "pair-6490f5a371b35a1108ff8abe",
+      "listing-3e7da0b81b6b3eea298b8090": "pair-f93645c378950891142190fb",
+      "listing-3fb7030bc3723d1d4ac606d1": "pair-225917a59675b4d3d0d7cba4",
+      "listing-44a7a004b0c8191aa0e85527": "pair-ed0d37e864cbb54f09a67853",
+      "listing-4a64f259e2c28de9df32f8d8": "pair-9a791b0ae3f49b30738668df",
+      "listing-5296126c6e2603c0377fa271": "pair-ef9c8d290c6c5a2c748360a5",
+      "listing-52ae6327fe5e0ffbc93f0c7b": "pair-5aab897ab4dfd39ef3671446",
+      "listing-604997b0f2c2a3b8f4bc8a96": "pair-c86ac3613df48944be675e16",
+      "listing-62cb9b01924b0ab3fe983900": "pair-2312cbb0cff2aaf179365091",
+      "listing-698963811dd082686a3b3c58": "pair-b2c6f702dc4d505fc143debc",
+      "listing-70cd0a52292c26c75dccc4cd": "pair-d38fdb82171046d2a5584bf9",
+      "listing-7573ae8ffe4a17c7d16bf9c4": "pair-51364bb5c3d96d5ad248d71d",
+      "listing-77bceea8935b05f71dae0b2f": "pair-662cdfdad810e476086a6733",
+      "listing-7a6b35a2a496ba393cba6c34": "pair-19b45f63085cea5815e731d3",
+      "listing-887b349bf10af23b340056cb": "pair-35151d6608d9803077d79ec9",
+      "listing-899ecc8de972871f9264d259": "pair-adfe1ac76deaa794078a034a",
+      "listing-8c233cfb6d54ad8d60772877": "pair-442967e732a7e31d22ad7da9",
+      "listing-8ed92877ec9c26112fe60ada": "pair-211c99ce9ce67be347e53443",
+      "listing-9f819ea912dc9e96ddafc770": "pair-233db3d1334c51fec936ab7e",
+      "listing-a316d7b4628c3bcbee1201fa": "pair-c52483bb7cf64425f8eab914",
+      "listing-a76f8a651f61c76bb43705f8": "pair-0258a89bd4c484b9d8cfe9ab",
+      "listing-a9d6e8f9013817ada82dc8fc": "pair-fc5f4cf0f2181ce1d561c398",
+      "listing-ab594c4916009fa056fed57b": "pair-77f41d54db5bdf22ddf430a1",
+      "listing-abb081476cd4dac0501cb700": "pair-f476558460c666334455746c",
+      "listing-abe3d5a9764d9a52560e2c01": "pair-a4abb6218517eb5396ea9fea",
+      "listing-c071a1029a1435bad0077583": "pair-32a191ecfdc3dcb188467732",
+      "listing-c498f4531204086973df69f2": "pair-a007807c25bf2384a23860d4",
+      "listing-c9eddd205e0e7d1f466f82d2": "pair-84bfea7e01a900e39e12b892",
+      "listing-ce68205efde1a299f2c5d149": "pair-bc68fcd790357cc99b5b2fff",
+      "listing-deb1c742d0a6fe9a0b5b3048": "pair-9316591000ad15d50e5a699b",
+      "listing-df27b851b498b5f68a26435e": "pair-7ae4d3e858e1dec0de1127b1",
+      "listing-e4bf99090d3ddc2f2634840d": "pair-f83eeaee3a29c3b2e1af5279",
+      "listing-ec4dcf76a6d9c44d47e5982a": "pair-242f57dad87ec4daded505c7",
+      "listing-f40b4c198604ceddc7f4501d": "pair-8a47a4d8dab9fef05b3dabc0"
+    },
+    "nominations_complete": true,
+    "partition": "final_held_out",
+    "presentation_mapping_INTERNAL": [
+      {
+        "pair_id": "pair-93f405b848e28b72cb34f778",
+        "presentation_id": "presentation-360eaa496e4d5bb4feca51f4",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-442967e732a7e31d22ad7da9",
+        "presentation_id": "presentation-02072f71858e46e866e9601d",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-77f41d54db5bdf22ddf430a1",
+        "presentation_id": "presentation-62146a942cee6ba251cfbd6b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f12457319057e939c316bd5e",
+        "presentation_id": "presentation-b2717a34f7fce1ca67ef911d",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-32a191ecfdc3dcb188467732",
+        "presentation_id": "presentation-9e3336773da550e7fed4890a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f4ad9805613e59c96771ead9",
+        "presentation_id": "presentation-3dc06e66cc0eef6b67763d2c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-2c82279c7077a940dbfe3d44",
+        "presentation_id": "presentation-b5168a7c01553daba6ff4bc2",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-84bfea7e01a900e39e12b892",
+        "presentation_id": "presentation-228c7f769ca5f3c48a219c76",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-51364bb5c3d96d5ad248d71d",
+        "presentation_id": "presentation-b4beb083512ab478be5c3714",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-242f57dad87ec4daded505c7",
+        "presentation_id": "presentation-235e459b74b148b004bf5a6a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-fc5f4cf0f2181ce1d561c398",
+        "presentation_id": "presentation-5a20e0355f5931cde2b6c224",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-6490f5a371b35a1108ff8abe",
+        "presentation_id": "presentation-3d1bf8cdc05245704c7425b3",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-bc68fcd790357cc99b5b2fff",
+        "presentation_id": "presentation-bf0143a80f0546d0432e944b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f83eeaee3a29c3b2e1af5279",
+        "presentation_id": "presentation-06e256d9734f28dbf8dce997",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-adfe1ac76deaa794078a034a",
+        "presentation_id": "presentation-62634683488870b26f63e633",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d38fdb82171046d2a5584bf9",
+        "presentation_id": "presentation-eaa0486aff09b38d15fdaf05",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-7ae4d3e858e1dec0de1127b1",
+        "presentation_id": "presentation-e217c093b56562f32d66d59c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-4b47b34ab719fd2371134a0f",
+        "presentation_id": "presentation-e766ef9df8e401f22c8e7514",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-5aab897ab4dfd39ef3671446",
+        "presentation_id": "presentation-0280e431fd37819d1eb1ca77",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-ed0d37e864cbb54f09a67853",
+        "presentation_id": "presentation-80b3e3ff49988a4ac1326639",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-19b45f63085cea5815e731d3",
+        "presentation_id": "presentation-d1750644f04f1fb6e9962552",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-ffbb74b9d7e8b09dbb05dc9b",
+        "presentation_id": "presentation-f8d6266cc5523f3fd6e204bc",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e79cb9eb7534a88b2dec04d4",
+        "presentation_id": "presentation-44bb80bc7ebaf1f4e0fac53b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c86ac3613df48944be675e16",
+        "presentation_id": "presentation-1442187b3b399ba7b6c471bf",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f8c8d75cc31770937529ccd1",
+        "presentation_id": "presentation-ee1595fdfd5b18756dc33739",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-662cdfdad810e476086a6733",
+        "presentation_id": "presentation-a329aacf7a0eb913450ac9a8",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-8a47a4d8dab9fef05b3dabc0",
+        "presentation_id": "presentation-2bdbeabd6dc01c40eaea30f2",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9a791b0ae3f49b30738668df",
+        "presentation_id": "presentation-3bd9f205de950ce41d030a95",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9316591000ad15d50e5a699b",
+        "presentation_id": "presentation-5a747c6a5ae00069ac41b0d9",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f69fda0764e22ad3b591c6c0",
+        "presentation_id": "presentation-840f6ac4041ad5a6e47609ce",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c52483bb7cf64425f8eab914",
+        "presentation_id": "presentation-fdcdba5487f4e54ec0747bb0",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-0258a89bd4c484b9d8cfe9ab",
+        "presentation_id": "presentation-379bbb49dc3b4c096fc3e6c4",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-ef9c8d290c6c5a2c748360a5",
+        "presentation_id": "presentation-26fe12f541f34386ed798862",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-225917a59675b4d3d0d7cba4",
+        "presentation_id": "presentation-b96222298c3281a96d609e79",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-a4abb6218517eb5396ea9fea",
+        "presentation_id": "presentation-f2849da85104cb46127a1e59",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-233db3d1334c51fec936ab7e",
+        "presentation_id": "presentation-2d6db2e88301fedb5b68526a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-50e21bab23ae0abc22db9136",
+        "presentation_id": "presentation-631040463ecc9099d343d93b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f93645c378950891142190fb",
+        "presentation_id": "presentation-b5ad9ea97414e079c86aa508",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e142f57b516622217f9f0e35",
+        "presentation_id": "presentation-264e57184d3c7a6af4ddc73c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-7b045beacfecf0fc01c86c1d",
+        "presentation_id": "presentation-0b44952752b2769b7ed63107",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-211c99ce9ce67be347e53443",
+        "presentation_id": "presentation-cec4d0be8d30f44e79c35ceb",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-35151d6608d9803077d79ec9",
+        "presentation_id": "presentation-07c6c14cb991b5bb4a675125",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-b2c6f702dc4d505fc143debc",
+        "presentation_id": "presentation-97bfabc09b3eb4e27b31f6e6",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-a007807c25bf2384a23860d4",
+        "presentation_id": "presentation-ae670b3d086ab19b9b6a3d78",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-fa7741136aeb7a5a010c9b26",
+        "presentation_id": "presentation-501f0f25cbbf5a28c25140aa",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f476558460c666334455746c",
+        "presentation_id": "presentation-d01899afa50d34c7e1c229a1",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-b16929c09ca6ab14a18ee1ee",
+        "presentation_id": "presentation-7aecd85d3dcdb51bcd19b7c7",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-2312cbb0cff2aaf179365091",
+        "presentation_id": "presentation-4ea3631e43564cc80179fd09",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d38fdb82171046d2a5584bf9",
+        "presentation_id": "presentation-e6733e81ebfc4044c74a8e32",
+        "repeat": true
+      }
+    ],
+    "presentation_preview": [
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 770.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banani",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Banani",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-360eaa496e4d5bb4feca51f4",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 540.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-02072f71858e46e866e9601d",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 380.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-62146a942cee6ba251cfbd6b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 355.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-b2717a34f7fce1ca67ef911d",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 605.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-9e3336773da550e7fed4890a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 495.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-3dc06e66cc0eef6b67763d2c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 1220.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "house"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-b5168a7c01553daba6ff4bc2",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 440.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-228c7f769ca5f3c48a219c76",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-b4beb083512ab478be5c3714",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 930.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-235e459b74b148b004bf5a6a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-5a20e0355f5931cde2b6c224",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-3d1bf8cdc05245704c7425b3",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Parking"
+          ],
+          "area_sqft": 580.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-bf0143a80f0546d0432e944b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 920.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-06e256d9734f28dbf8dce997",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 495.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-62634683488870b26f63e633",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-eaa0486aff09b38d15fdaf05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1100.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-e217c093b56562f32d66d59c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 720.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-e766ef9df8e401f22c8e7514",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 645.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-0280e431fd37819d1eb1ca77",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 435.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-80b3e3ff49988a4ac1326639",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 535.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-d1750644f04f1fb6e9962552",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Generator"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-f8d6266cc5523f3fd6e204bc",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-44bb80bc7ebaf1f4e0fac53b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Parking"
+          ],
+          "area_sqft": 765.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-1442187b3b399ba7b6c471bf",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Generator",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1340.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 3,
+          "bedrooms": 3,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-ee1595fdfd5b18756dc33739",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-a329aacf7a0eb913450ac9a8",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 690.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-2bdbeabd6dc01c40eaea30f2",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-3bd9f205de950ce41d030a95",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 510.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-5a747c6a5ae00069ac41b0d9",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 890.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-840f6ac4041ad5a6e47609ce",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Lift"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-fdcdba5487f4e54ec0747bb0",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV"
+          ],
+          "area_sqft": 910.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-379bbb49dc3b4c096fc3e6c4",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 735.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-26fe12f541f34386ed798862",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-b96222298c3281a96d609e79",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 550.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-f2849da85104cb46127a1e59",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 16500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-2d6db2e88301fedb5b68526a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 675.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-631040463ecc9099d343d93b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-b5ad9ea97414e079c86aa508",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Security Guard"
+          ],
+          "area_sqft": 600.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-264e57184d3c7a6af4ddc73c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 520.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-0b44952752b2769b7ed63107",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 500.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-cec4d0be8d30f44e79c35ceb",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-07c6c14cb991b5bb4a675125",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 515.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-97bfabc09b3eb4e27b31f6e6",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 525.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-ae670b3d086ab19b9b6a3d78",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-501f0f25cbbf5a28c25140aa",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 490.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-d01899afa50d34c7e1c229a1",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Generator"
+          ],
+          "area_sqft": 1840.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 4,
+          "bedrooms": 5,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-7aecd85d3dcdb51bcd19b7c7",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 715.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-4ea3631e43564cc80179fd09",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-e6733e81ebfc4044c74a8e32",
+        "task": "dwelling_suitability_without_commute"
+      }
+    ],
+    "profile_id": "tenant-01-07",
+    "records": [
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV"
+          ],
+          "area_sqft": 910.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-a76f8a651f61c76bb43705f8",
+        "pair_id": "pair-0258a89bd4c484b9d8cfe9ab",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 535.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-7a6b35a2a496ba393cba6c34",
+        "pair_id": "pair-19b45f63085cea5815e731d3",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 500.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-8ed92877ec9c26112fe60ada",
+        "pair_id": "pair-211c99ce9ce67be347e53443",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-3fb7030bc3723d1d4ac606d1",
+        "pair_id": "pair-225917a59675b4d3d0d7cba4",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 715.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-62cb9b01924b0ab3fe983900",
+        "pair_id": "pair-2312cbb0cff2aaf179365091",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 16500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-9f819ea912dc9e96ddafc770",
+        "pair_id": "pair-233db3d1334c51fec936ab7e",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 930.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-ec4dcf76a6d9c44d47e5982a",
+        "pair_id": "pair-242f57dad87ec4daded505c7",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 1220.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "house"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-00be8d5d41eaec62fef9be9a",
+        "pair_id": "pair-2c82279c7077a940dbfe3d44",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 605.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-c071a1029a1435bad0077583",
+        "pair_id": "pair-32a191ecfdc3dcb188467732",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-887b349bf10af23b340056cb",
+        "pair_id": "pair-35151d6608d9803077d79ec9",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 540.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-8c233cfb6d54ad8d60772877",
+        "pair_id": "pair-442967e732a7e31d22ad7da9",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 720.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-2c257e25fdc97754d5f2b67d",
+        "pair_id": "pair-4b47b34ab719fd2371134a0f",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 675.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-0c7082f33ecd89597d75a24c",
+        "pair_id": "pair-50e21bab23ae0abc22db9136",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-7573ae8ffe4a17c7d16bf9c4",
+        "pair_id": "pair-51364bb5c3d96d5ad248d71d",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 645.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-52ae6327fe5e0ffbc93f0c7b",
+        "pair_id": "pair-5aab897ab4dfd39ef3671446",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-3cd013fdcc85af570a6b0ddc",
+        "pair_id": "pair-6490f5a371b35a1108ff8abe",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-77bceea8935b05f71dae0b2f",
+        "pair_id": "pair-662cdfdad810e476086a6733",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 380.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-ab594c4916009fa056fed57b",
+        "pair_id": "pair-77f41d54db5bdf22ddf430a1",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1100.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-df27b851b498b5f68a26435e",
+        "pair_id": "pair-7ae4d3e858e1dec0de1127b1",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 520.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-0de8e290d1224c2df51917c8",
+        "pair_id": "pair-7b045beacfecf0fc01c86c1d",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 440.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-c9eddd205e0e7d1f466f82d2",
+        "pair_id": "pair-84bfea7e01a900e39e12b892",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 690.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-f40b4c198604ceddc7f4501d",
+        "pair_id": "pair-8a47a4d8dab9fef05b3dabc0",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 510.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-deb1c742d0a6fe9a0b5b3048",
+        "pair_id": "pair-9316591000ad15d50e5a699b",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 770.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banani",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Banani",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-14ced8e72e212ebe4c6db5fe",
+        "pair_id": "pair-93f405b848e28b72cb34f778",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-4a64f259e2c28de9df32f8d8",
+        "pair_id": "pair-9a791b0ae3f49b30738668df",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 525.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-c498f4531204086973df69f2",
+        "pair_id": "pair-a007807c25bf2384a23860d4",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 550.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-abe3d5a9764d9a52560e2c01",
+        "pair_id": "pair-a4abb6218517eb5396ea9fea",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 495.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-899ecc8de972871f9264d259",
+        "pair_id": "pair-adfe1ac76deaa794078a034a",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Generator"
+          ],
+          "area_sqft": 1840.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 4,
+          "bedrooms": 5,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-1ef6df30c21849072c8ae6c4",
+        "pair_id": "pair-b16929c09ca6ab14a18ee1ee",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 515.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-698963811dd082686a3b3c58",
+        "pair_id": "pair-b2c6f702dc4d505fc143debc",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Parking"
+          ],
+          "area_sqft": 580.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-ce68205efde1a299f2c5d149",
+        "pair_id": "pair-bc68fcd790357cc99b5b2fff",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Lift"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-a316d7b4628c3bcbee1201fa",
+        "pair_id": "pair-c52483bb7cf64425f8eab914",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Parking"
+          ],
+          "area_sqft": 765.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-604997b0f2c2a3b8f4bc8a96",
+        "pair_id": "pair-c86ac3613df48944be675e16",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-70cd0a52292c26c75dccc4cd",
+        "pair_id": "pair-d38fdb82171046d2a5584bf9",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Security Guard"
+          ],
+          "area_sqft": 600.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-38d9b2f869effaea41f91006",
+        "pair_id": "pair-e142f57b516622217f9f0e35",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-21ce03376a485b37fa90d4b7",
+        "pair_id": "pair-e79cb9eb7534a88b2dec04d4",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 435.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-44a7a004b0c8191aa0e85527",
+        "pair_id": "pair-ed0d37e864cbb54f09a67853",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 735.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-5296126c6e2603c0377fa271",
+        "pair_id": "pair-ef9c8d290c6c5a2c748360a5",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 355.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-3981e2b2add8be28c0b07979",
+        "pair_id": "pair-f12457319057e939c316bd5e",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 490.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-abb081476cd4dac0501cb700",
+        "pair_id": "pair-f476558460c666334455746c",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 495.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-23992fbceb4595a39011d63f",
+        "pair_id": "pair-f4ad9805613e59c96771ead9",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 890.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-21053426cc702249a3a33e7f",
+        "pair_id": "pair-f69fda0764e22ad3b591c6c0",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 920.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-e4bf99090d3ddc2f2634840d",
+        "pair_id": "pair-f83eeaee3a29c3b2e1af5279",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Generator",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1340.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 3,
+          "bedrooms": 3,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-022c356af0bbe3dc99c370b3",
+        "pair_id": "pair-f8c8d75cc31770937529ccd1",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-3e7da0b81b6b3eea298b8090",
+        "pair_id": "pair-f93645c378950891142190fb",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-1dacb4e580bbe5971f93a092",
+        "pair_id": "pair-fa7741136aeb7a5a010c9b26",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-a9d6e8f9013817ada82dc8fc",
+        "pair_id": "pair-fc5f4cf0f2181ce1d561c398",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Banani",
+          "micro_area": "Banani"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Generator"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-1483cc52ca2377010084bd6a",
+        "pair_id": "pair-ffbb74b9d7e8b09dbb05dc9b",
+        "profile_id": "tenant-01-07",
+        "task": "dwelling_suitability_without_commute"
+      }
+    ]
+  },
+  "payload_sha256": "087d009aeb41b333eaf1122a7a62daeb68f9fd1bdfc98b326fe79c29b19da6b5"
+}

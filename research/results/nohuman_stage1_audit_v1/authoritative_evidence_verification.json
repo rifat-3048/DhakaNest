@@ -1,0 +1,112 @@
+{
+  "frozen_assessments": 2500,
+  "interpretation": "PASS means package/data integrity, not hypothesis or empirical relevance confirmation",
+  "literature": {
+    "access": {
+      "abstract_and_metadata_examined": 3,
+      "full_text_examined": 26,
+      "metadata_only": 2
+    },
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "deeply_analyzed_full_text": 26,
+    "doi_entries_checked_for_format_and_duplicates": 21,
+    "retained": 31,
+    "screened_records": 40,
+    "screening_decisions": {
+      "defer": 4,
+      "exclude": 5,
+      "include": 31
+    }
+  },
+  "parents": {
+    "final_pre_human_consolidation_delivery_v1": {
+      "manifest_sha256": "6a1b667823def9f0f5db516e226f8ec5042706d365245934692254c577c44443",
+      "verified_members": 4
+    },
+    "final_pre_human_consolidation_v1": {
+      "manifest_sha256": "a2cea77fbb8dc64175864c66193e7046945d80b0e207a54532e8c4f7de8eb509",
+      "verified_members": 17
+    },
+    "ors_commute_acquisition_v2": {
+      "manifest_sha256": "17b9992a3d3255107659e753785f2f5ebeac50f4b7ef370014f1221d4fd80a04",
+      "verified_members": 97
+    },
+    "ors_qc_resolution_delivery_v1": {
+      "manifest_sha256": "d1b553e1a49218a25b25dfa19abd86f8ad0c6698d4cb42c564d4e3d11da6ec16",
+      "verified_members": 2
+    },
+    "ors_qc_resolution_v1": {
+      "manifest_sha256": "1dbe3230afc41ad5a9ebd5613c5c8698d04dbcb85b2639535b0133ed4fcc99b9",
+      "verified_members": 393
+    },
+    "ors_scientific_validation_v1_1": {
+      "manifest_sha256": "6998f9f983bf5bbbc6fde541d59e95b8d111fb93a9113139db4ccf4d497bf170",
+      "verified_members": 65
+    },
+    "prehuman_postverification_v1": {
+      "manifest_sha256": "f514176b8c1819b85e38b47b18ae9b30396b8aa0f7f0fa922fe16e806480eb57",
+      "verified_members": 1
+    },
+    "prehuman_v1": {
+      "manifest_sha256": "17b0f9371f930621e0ca681f4b0b3fdd40fbdfee86a82ce880c67202ccc1777c",
+      "verified_members": 702
+    }
+  },
+  "prior_master": "research/results/final_pre_human_consolidation_v1/master_research_status.json",
+  "routing": {
+    "distance_unit": "m per saved request",
+    "duration_unit": "seconds per ORS Matrix contract",
+    "engines": {
+      "3ac2677a79f88dd0e11ed7d787b908df85251998efb11800123f02eb495f5373": {
+        "build_date": "2026-08-13T11:53:14Z",
+        "graph_date": "2026-09-21T10:31:27Z",
+        "osm_date": "2026-09-13T23:59:59Z",
+        "version": "9.10.0"
+      }
+    },
+    "http_requests": 27,
+    "independent_scalar_replay": true,
+    "inputs": {
+      "coordinates": 2512,
+      "destinations": 12,
+      "logical_pairs": 30000,
+      "origins": 2500,
+      "physical_routes": 30000,
+      "read_only": true,
+      "source_sha256": {
+        "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+        "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+      },
+      "statuses": {
+        "missing": 30000
+      }
+    },
+    "logical_pairs": 30000,
+    "new_api_requests": 0,
+    "physical_keys": 30000,
+    "raw_body_hash_note": "Original byte hashes retained; semantic JSON replay does not reconstruct original wire formatting",
+    "seals_verified": {
+      "ors_commute_acquisition_v1": 15,
+      "ors_commute_acquisition_v2": 97,
+      "ors_commute_review_v1": 1,
+      "ors_commute_verification_v2": 5
+    },
+    "stage_cells": {
+      "bulk": 29880,
+      "smoke": 4,
+      "validation": 120
+    },
+    "verdict": "PASS"
+  },
+  "split_sizes": {
+    "development": 60,
+    "final_held_out": 140
+  }
+}

@@ -1,0 +1,589 @@
+{
+  "counterexamples": [
+    {
+      "contract_actual": "REJECT",
+      "id": "nonpositive_rent_zero",
+      "original_actual": "ACCEPT",
+      "production_predicate": "passes_budget",
+      "validation_error": "property.asking_rent_bdt: strictly positive number required"
+    },
+    {
+      "contract_actual": "REJECT",
+      "id": "nonpositive_rent_negative",
+      "original_actual": "ACCEPT",
+      "production_predicate": "passes_budget",
+      "validation_error": "property.asking_rent_bdt: strictly positive number required"
+    },
+    {
+      "contract_actual": "REJECT",
+      "id": "missing_area_unbounded",
+      "original_actual": "ACCEPT",
+      "production_predicate": "passes_area",
+      "validation_error": "property.area_sqft: non-boolean numeric type required"
+    },
+    {
+      "contract_actual": "REJECT",
+      "id": "negative_area_unbounded",
+      "original_actual": "ACCEPT",
+      "production_predicate": "passes_area",
+      "validation_error": "property.area_sqft: strictly positive number required"
+    },
+    {
+      "contract_actual": "REJECT",
+      "id": "nonfinite_area_unbounded",
+      "original_actual": "ACCEPT",
+      "production_predicate": "passes_area",
+      "validation_error": "property.area_sqft: finite number required"
+    }
+  ],
+  "fixture_scope": "Structural raw-input contract; original hard-filter fixture has a copied stale assessment and is NOT a frozen ranking record",
+  "historical_failures_preserved": 5,
+  "original_suite": {
+    "blocked_claim_if_failed": "Unconditional raw-input validation correctness. All frozen valid-fixture experiments remain explicitly conditional; no production fix authorized.",
+    "boundary_failures": [
+      "nonpositive_rent_zero",
+      "nonpositive_rent_negative"
+    ],
+    "cases": [
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "all_simultaneous_equal_requirements",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_1",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_2",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_3",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_4",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_5",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_6",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_7",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "asking_rent_bdt_8",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bedrooms_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bedrooms_1",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bedrooms_2",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bedrooms_3",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bedrooms_4",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bedrooms_5",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bathrooms_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bathrooms_1",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bathrooms_2",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "bathrooms_3",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "area_sqft_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "area_sqft_1",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "area_sqft_2",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "area_sqft_3",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "area_sqft_4",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "area_sqft_5",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": false,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "amenities_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "amenities_1",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "amenities_2",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": false,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "available_from_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "available_from_1",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "available_from_2",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "available_from_3",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "furnishing_status_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "status_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "is_available_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "latitude_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "latitude_1",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "longitude_0",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "flex_5_exact",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "flex_5_outside",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "ACCEPT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "flex_10_exact",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "multiple_violations",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "REJECT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "wrong_type",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": true,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "nonpositive_rent_zero",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": false,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": true,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "nonpositive_rent_negative",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": false,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "missing_area_unbounded",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": false,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "negative_area_unbounded",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": false,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "ACCEPT",
+        "boundary": false,
+        "expected": "REJECT",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "nonfinite_area_unbounded",
+        "mechanism": "Base eligibility + Part1 raw-record filter",
+        "passed": false,
+        "scope": "Pure eligibility/Part1 functions on raw records; not API or validated listing-write schema"
+      },
+      {
+        "actual": "COMMUTE_FEASIBLE",
+        "boundary": true,
+        "expected": "COMMUTE_FEASIBLE",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "commute_all_equal",
+        "passed": true
+      },
+      {
+        "actual": "COMMUTE_VIOLATION",
+        "boundary": true,
+        "expected": "COMMUTE_VIOLATION",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "commute_first_outside",
+        "passed": true
+      },
+      {
+        "actual": "COMMUTE_VIOLATION",
+        "boundary": true,
+        "expected": "COMMUTE_VIOLATION",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "commute_second_outside",
+        "passed": true
+      },
+      {
+        "actual": "REVIEW_REQUIRED",
+        "boundary": true,
+        "expected": "REVIEW_REQUIRED",
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "commute_uncertain_not_failure",
+        "passed": true
+      },
+      {
+        "actual": 0,
+        "boundary": false,
+        "expected": 0,
+        "fixture_type": "SOFTWARE_TEST_ONLY",
+        "id": "empty_inventory",
+        "passed": true
+      }
+    ],
+    "failed": 5,
+    "passed": 49,
+    "total": 54,
+    "unsupported": [
+      "HTTP/API error translation not exercised",
+      "Database writes and listing-create schema not exercised"
+    ]
+  },
+  "production_function_repaired": false,
+  "raw_contract_rejected": 5
+}

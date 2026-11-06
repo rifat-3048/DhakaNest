@@ -1,0 +1,12 @@
+{
+  "protocol_version": "1.2.0-phase4-noroute",
+  "status": "DRAFT - SUPERVISOR / ETHICS APPROVAL PENDING",
+  "control": "NR_HYBRID_v1",
+  "definitions": [
+    {"id": "NR_NO_KNN_v1", "implemented_as": "NR_WSM_v1", "effect": "Rank all eligible input candidates, not the KNN shortlist; report quality/retention/runtime separately."},
+    {"id": "NR_NO_WSM_v1", "implemented_as": "NR_KNN_v1", "effect": "Same ten selected IDs, similarity order rather than WSM. At K=10, returned membership and Precision@10 must be identical; NDCG can differ."},
+    {"id": "NR_NO_RENT_FAIRNESS_v1", "adapter": "rank(..., method='NR_HYBRID_v1', omit=['rent_fairness'])", "effect": "Same KNN shortlist; remove only named criterion and renormalize other three original priorities."},
+    {"id": "NR_NO_AMENITIES_v1", "adapter": "rank(..., method='NR_HYBRID_v1', omit=['amenities'])", "effect": "Same shortlist; remove soft amenity criterion; must-have filters retained."}
+  ],
+  "frozen": "No location/destination/transport ablations are interpretable in this route-free task. Underlying production scalar functions never change."
+}

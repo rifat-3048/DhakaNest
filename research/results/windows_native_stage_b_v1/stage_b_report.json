@@ -1,0 +1,136 @@
+{
+  "at_utc": "2026-11-03T13:36:36.662207+00:00",
+  "backend_tests_passed": 104,
+  "core_research_tests_passed": 124,
+  "environment": {
+    "pip_check": "No broken requirements found.",
+    "verification": {
+      "prefix": "D:\\DhakaNest\\research\\routing\\windows_native\\runtime\\.venv",
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "versions": {
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "osmium": "4.3.2",
+        "pyproj": "3.8.0",
+        "scipy": "1.18.1",
+        "shapely": "2.2.0"
+      }
+    },
+    "windows_wheels_only": true
+  },
+  "frozen_inputs": {
+    "coordinates": 2512,
+    "destinations": 12,
+    "logical_pairs": 30000,
+    "origins": 2500,
+    "physical_routes": 30000,
+    "read_only": true,
+    "source_sha256": {
+      "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+      "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+    },
+    "statuses": {
+      "missing": 30000
+    }
+  },
+  "historical_checksums": {
+    "recovery_outputs_verified": 9,
+    "sealed_phases": {
+      "historical": {
+        "historical": {
+          "historical": {
+            "manifest_revision": 2,
+            "phase_3_output_hashes_verified": 51,
+            "prior_output_hashes_verified": 44
+          },
+          "phase_3b_output_hashes_verified": 52
+        },
+        "phase_3c_hashes_verified": 30
+      },
+      "phase_3d_hashes_verified": 26
+    }
+  },
+  "legacy_infrastructure_tests_excluded": "Do not run native OSRM/Colab toolchain suites in this Windows Python-only task",
+  "methodology_amendment_approved": false,
+  "new_tests": {
+    "errors": 0,
+    "failures": 0,
+    "full_acquisition_executed": false,
+    "memory": {
+      "available_bytes": 1261682688,
+      "peak_working_bytes": 290050048,
+      "total_bytes": 8344559616,
+      "working_bytes": 207097856
+    },
+    "real_map_processed": false,
+    "skipped": 0,
+    "source_type": "synthetic_tests_only",
+    "tests_run": 53
+  },
+  "real_benchmark_measurements": 0,
+  "real_map_downloads": 0,
+  "source_checksums": {
+    "research/routing/windows_native/.gitignore": "429a7ff8e3befe5ac528bb832881840115d63940883b125526b582eedcdcb7a9",
+    "research/routing/windows_native/METHODOLOGY_IMPACT_V1.md": "519561164f0f9a9ab9e7d9b681b81d4ad28dc384fd4e49f8cb344dcef942c586",
+    "research/routing/windows_native/README.md": "eec1e358e7a3a4fe45b3f8915dd4f01f0cafbc21492445646d17537c35088b37",
+    "research/routing/windows_native/__init__.py": "6726c713463197d134b6888bcabddaefc5ff908d4692a4d7b40bb66c6f3489eb",
+    "research/routing/windows_native/checkpoints.py": "b8a1b88dbdc445b5bb9d31e2ceb7c62f1f21429754ba789e9832fefa2fe786c3",
+    "research/routing/windows_native/environment-v1.json": "09a00bede3f7b4f3dde0d5c804399d115b814ac22e727f2dd9095d6657d2c768",
+    "research/routing/windows_native/graph.py": "82cdbc73415d26fb729c45d09ba3e727712c03ccaaa3bb73f5d0d8534cfd8822",
+    "research/routing/windows_native/integrity.py": "85c37d1d6b1376186651b18433848d65428103a62bdef662cf555d2d749d6a72",
+    "research/routing/windows_native/methodology-amendment-v1.json": "1480bfd43626690195342d47bbc611e62e9e50b880323a2b68c9a80012881df4",
+    "research/routing/windows_native/osm.py": "0820b1274ba89a55c5867ceb73aa6c2ac253d1c503fcc44dfaaeab061cb6372e",
+    "research/routing/windows_native/requirements-windows.lock.txt": "5d2ea35c6e9090d1fbb70f2c471a31d418476bb38c6791d0598518f30e43893d",
+    "research/routing/windows_native/requirements.in": "49779ee33dc49b736fbeb009f1a2c4cc00f0d08eec00609ce71572df0d0b28fc",
+    "research/routing/windows_native/routing.py": "133a788b0714356c75b8f2bc67bd2dc8a62f0affb41f55d94ac3fcd0fee4bb73",
+    "research/routing/windows_native/safety.py": "af0f36b0d2113ad58e38f87572618d56c627d46eeaadc89b0616fb170d3b6963",
+    "research/routing/windows_native/setup.py": "28b1236e6fe668618e89c4d1afa86e188ca224b6f774f7aef145420a682bb322",
+    "research/routing/windows_native/synthetic_demo.py": "295c165536bd1f8e8923ea79e0013374e4e72a2b58716ca9a9f261123af09d70",
+    "research/routing/windows_native/test_runner.py": "c07dd65752107e95329e0654ac4b98a86316ffd26dd8856701d0f49cfe567824",
+    "research/routing/windows_native/tests/__init__.py": "162f6cc2b34fc66fa1dee0ba8be1405cafdb1875dafc5db158c14519e2b44e08",
+    "research/routing/windows_native/tests/fixtures.py": "93ac0c01295611824ada4ab1528ff6948b84ad7e482bb1a783a08629fe3ec71e",
+    "research/routing/windows_native/tests/test_engine.py": "d4f5a1765304d570a8377e3d5055ad33bfc4f87ea5ca739d8c2611e5c2342b0a",
+    "research/routing/windows_native/verify_stage_b.py": "aa4a478caba9cc200a4d7452450970f2e6c1ff41d90cb6cdece583a38922c04b",
+    "research/routing/windows_native/wheel-provenance-v1.json": "8520596742c0bb263480b56b322204368525e7cc2d8b59041c257d10b33ed38e"
+  },
+  "stage_b_verdict": "PASS",
+  "stage_c_started": false,
+  "stage_d_authorized": false,
+  "synthetic_end_to_end": {
+    "graph_sha256": "9187c375a6c1345d9471ba16d3092a878aee32ae1a321c946e2cd9b841414b35",
+    "logical_pairs": 3,
+    "memory": {
+      "minimum_available_physical_bytes": 1367781376,
+      "monitor_failure": null,
+      "peak_process_working_bytes": 80867328,
+      "synthetic_bounded_exemption": true
+    },
+    "physical_pairs": 3,
+    "provenance": {
+      "complete": true,
+      "counts": {
+        "node": 4,
+        "relation": 1,
+        "way": 3
+      },
+      "coverage_uncertain": false,
+      "exclusions": {},
+      "format": ".pbf",
+      "source_bytes": 409,
+      "source_sha256": "bdbec7b818b46cea7974e186236995c49cd1b0611dd5724f0804fd377801b13e",
+      "source_type": "synthetic_fixture",
+      "unsupported": []
+    },
+    "real_benchmark_measurements_created": 0,
+    "result_sha256": "47cf6fb12a7518192b9362f9b5672069e31d608387ff81313a3267182657307b",
+    "resumption_identical": true,
+    "source_sha256": "bdbec7b818b46cea7974e186236995c49cd1b0611dd5724f0804fd377801b13e",
+    "statuses": {
+      "physical-0a2231e59c47af1e25d55066ccbb77361dbb0df47f330acbbf3bdd6ce0f72cde": "success",
+      "physical-45c62ed5382b760ed6c625d12ca85afb902d18a87d6ed775d7e3f30bb4c0ae94": "success",
+      "physical-bfebe82f04e9849520c4725421b9e366b853a2d1f594c17ff2d9d1b6784fd6dd": "no_route_in_modeled_network"
+    }
+  },
+  "tracked_diff": "empty",
+  "verified_wheels": 11
+}

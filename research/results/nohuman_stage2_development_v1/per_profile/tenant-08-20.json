@@ -1,0 +1,1492 @@
+{
+  "KNN": {
+    "ID_tie_comparator_boundary_differs": true,
+    "deterministic": true,
+    "input_candidates": 738,
+    "matched_control_same_members": true,
+    "reduction_percent": 98.6449864498645,
+    "relevance_retention": "NOT_MEASURED_NO_LABELS",
+    "shortlist": 10
+  },
+  "NR_SEPARATE": {
+    "candidate_count": 741,
+    "ids": [
+      "listing-bfddc1cb50c1e8ca1d2ea47e",
+      "listing-18a8fa295527bb65c2c98c49",
+      "listing-2d9f159d263cd30c102d3bda",
+      "listing-b8e9d0139c9e533ecd899e90",
+      "listing-caa61ef18988f8cbaabcc29e",
+      "listing-ee1c88baf4edf7505aa8c8fd",
+      "listing-545c6dff2d683e4fdc413d8e",
+      "listing-887b349bf10af23b340056cb",
+      "listing-90fd1ba33d557afc150d9ec6",
+      "listing-c360f33feb641447aad8af85"
+    ],
+    "no_commute_claim": true
+  },
+  "WSM": {
+    "checked": 738,
+    "independent_score_order_check": true,
+    "normalized_weights": {
+      "amenities": 0.14285714285714285,
+      "budget": 0.21428571428571427,
+      "location": 0.35714285714285715,
+      "rent_fairness": 0.14285714285714285,
+      "space": 0.14285714285714285
+    },
+    "travel_spending_rank_invariant": true
+  },
+  "ablations": {
+    "CONTROLLED_DROP_AMENITIES": {
+      "candidate_count": 10,
+      "ids": [
+        "listing-1c34ede618834fdd056672fb",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "score_semantics": "Explicit renormalized four-criterion research variant, not unchanged WSMv4",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.6750138888888889,
+        "listing-4459dcd37b05cf4b691ee86e": 0.4991111111111111,
+        "listing-4926a8a9575739dd19532f02": 0.44056944444444446,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.6247361111111112,
+        "listing-a316d7b4628c3bcbee1201fa": 0.5870555555555556,
+        "listing-b2747a0256626837f9e6e845": 0.5030138888888889,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.5384722222222222,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5114305555555555,
+        "listing-c0eabae45cf9a43df4c63f75": 0.6444305555555555,
+        "listing-e798b92042dab6ee6c6247ab": 0.38941666666666663
+      },
+      "seconds": 1.4899997040629387e-05,
+      "universe": "Exact production KNN shortlist; commute constraints retained even when Location removed",
+      "weights": {
+        "amenities": 0.0,
+        "budget": 0.25,
+        "location": 0.4166666666666667,
+        "rent_fairness": 0.16666666666666666,
+        "space": 0.16666666666666666
+      }
+    },
+    "CONTROLLED_DROP_BUDGET": {
+      "candidate_count": 10,
+      "ids": [
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "score_semantics": "Explicit renormalized four-criterion research variant, not unchanged WSMv4",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.6428181818181818,
+        "listing-4459dcd37b05cf4b691ee86e": 0.5763030303030303,
+        "listing-4926a8a9575739dd19532f02": 0.509030303030303,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.6997121212121212,
+        "listing-a316d7b4628c3bcbee1201fa": 0.5639090909090909,
+        "listing-b2747a0256626837f9e6e845": 0.5771515151515152,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.6056060606060606,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5351969696969697,
+        "listing-c0eabae45cf9a43df4c63f75": 0.6973333333333334,
+        "listing-e798b92042dab6ee6c6247ab": 0.35853030303030303
+      },
+      "seconds": 1.680001150816679e-05,
+      "universe": "Exact production KNN shortlist; commute constraints retained even when Location removed",
+      "weights": {
+        "amenities": 0.18181818181818182,
+        "budget": 0.0,
+        "location": 0.4545454545454546,
+        "rent_fairness": 0.18181818181818182,
+        "space": 0.18181818181818182
+      }
+    },
+    "CONTROLLED_DROP_LOCATION": {
+      "candidate_count": 10,
+      "ids": [
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "score_semantics": "Explicit renormalized four-criterion research variant, not unchanged WSMv4",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.6369444444444444,
+        "listing-4459dcd37b05cf4b691ee86e": 0.6254814814814815,
+        "listing-4926a8a9575739dd19532f02": 0.6313703703703705,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.6534814814814816,
+        "listing-a316d7b4628c3bcbee1201fa": 0.6312222222222222,
+        "listing-b2747a0256626837f9e6e845": 0.6320185185185185,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.6387407407407407,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.8338518518518518,
+        "listing-c0eabae45cf9a43df4c63f75": 0.6621296296296296,
+        "listing-e798b92042dab6ee6c6247ab": 0.6146481481481482
+      },
+      "seconds": 2.1999934688210487e-05,
+      "universe": "Exact production KNN shortlist; commute constraints retained even when Location removed",
+      "weights": {
+        "amenities": 0.22222222222222224,
+        "budget": 0.33333333333333337,
+        "location": 0.0,
+        "rent_fairness": 0.22222222222222224,
+        "space": 0.22222222222222224
+      }
+    },
+    "CONTROLLED_DROP_RENT_FAIRNESS": {
+      "candidate_count": 10,
+      "ids": [
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "score_semantics": "Explicit renormalized four-criterion research variant, not unchanged WSMv4",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.7275138888888889,
+        "listing-4459dcd37b05cf4b691ee86e": 0.6119444444444444,
+        "listing-4926a8a9575739dd19532f02": 0.5607916666666667,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.7290694444444444,
+        "listing-a316d7b4628c3bcbee1201fa": 0.6282222222222222,
+        "listing-b2747a0256626837f9e6e845": 0.6140694444444444,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.6538611111111111,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5179861111111111,
+        "listing-c0eabae45cf9a43df4c63f75": 0.7641527777777778,
+        "listing-e798b92042dab6ee6c6247ab": 0.4336388888888889
+      },
+      "seconds": 1.5199999324977398e-05,
+      "universe": "Exact production KNN shortlist; commute constraints retained even when Location removed",
+      "weights": {
+        "amenities": 0.16666666666666666,
+        "budget": 0.25,
+        "location": 0.4166666666666667,
+        "rent_fairness": 0.0,
+        "space": 0.16666666666666666
+      }
+    },
+    "CONTROLLED_DROP_SPACE": {
+      "candidate_count": 10,
+      "ids": [
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "score_semantics": "Explicit renormalized four-criterion research variant, not unchanged WSMv4",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.6750138888888889,
+        "listing-4459dcd37b05cf4b691ee86e": 0.5546666666666666,
+        "listing-4926a8a9575739dd19532f02": 0.48744444444444446,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.6802916666666666,
+        "listing-a316d7b4628c3bcbee1201fa": 0.5870555555555556,
+        "listing-b2747a0256626837f9e6e845": 0.5585694444444445,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.5940277777777777,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5669861111111111,
+        "listing-c0eabae45cf9a43df4c63f75": 0.6999861111111111,
+        "listing-e798b92042dab6ee6c6247ab": 0.38941666666666663
+      },
+      "seconds": 1.4999997802078724e-05,
+      "universe": "Exact production KNN shortlist; commute constraints retained even when Location removed",
+      "weights": {
+        "amenities": 0.16666666666666666,
+        "budget": 0.25,
+        "location": 0.4166666666666667,
+        "rent_fairness": 0.16666666666666666,
+        "space": 0.0
+      }
+    },
+    "DISABLE_KNN": {
+      "candidate_count": 738,
+      "ids": [
+        "listing-67d7071fc8637fae4f2564f9",
+        "listing-90fd1ba33d557afc150d9ec6",
+        "listing-caa61ef18988f8cbaabcc29e",
+        "listing-545c6dff2d683e4fdc413d8e",
+        "listing-928c459c4656d1b81c3e59e9",
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-887b349bf10af23b340056cb",
+        "listing-2d9f159d263cd30c102d3bda",
+        "listing-ffd59b1825f977ef59a7fa34",
+        "listing-13bf9bcd1e56713bbfff70d8"
+      ],
+      "score_semantics": "Five unchanged scalar components over ALL resolved commute survivors, ID ties, no KNN",
+      "scores": {
+        "listing-13bf9bcd1e56713bbfff70d8": 0.7033690476190476,
+        "listing-2d9f159d263cd30c102d3bda": 0.7076904761904761,
+        "listing-545c6dff2d683e4fdc413d8e": 0.7248095238095238,
+        "listing-67d7071fc8637fae4f2564f9": 0.7579523809523809,
+        "listing-887b349bf10af23b340056cb": 0.7079880952380952,
+        "listing-90fd1ba33d557afc150d9ec6": 0.7555,
+        "listing-928c459c4656d1b81c3e59e9": 0.7090952380952381,
+        "listing-b8e9d0139c9e533ecd899e90": 0.7089404761904762,
+        "listing-caa61ef18988f8cbaabcc29e": 0.7503849206349206,
+        "listing-ffd59b1825f977ef59a7fa34": 0.7059166666666666
+      },
+      "seconds": 0.007139599998481572,
+      "universe": "All resolved commute survivors"
+    },
+    "NO_MAX_COMMUTE_END_TO_END": {
+      "candidate_count": 738,
+      "changes_original_hard_constraint_intentionally": true,
+      "ids": [
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "original_constraint_violations_among_output": 0,
+      "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.6738,
+        "listing-4459dcd37b05cf4b691ee86e": 0.5707,
+        "listing-4926a8a9575739dd19532f02": 0.5205,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.6783,
+        "listing-a316d7b4628c3bcbee1201fa": 0.5984,
+        "listing-b2747a0256626837f9e6e845": 0.574,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.6044,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5812,
+        "listing-c0eabae45cf9a43df4c63f75": 0.6952,
+        "listing-e798b92042dab6ee6c6247ab": 0.429
+      },
+      "seconds": 0.09647460002452135
+    },
+    "NO_PREFERRED_SIZE_COMPONENT": {
+      "candidate_count": 10,
+      "ids": [
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "score_semantics": "Registered altered Space component; hard size filters and five outer weights retained",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.7214404761904761,
+        "listing-4459dcd37b05cf4b691ee86e": 0.6182857142857143,
+        "listing-4926a8a9575739dd19532f02": 0.5606666666666666,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.7259642857142856,
+        "listing-a316d7b4628c3bcbee1201fa": 0.646047619047619,
+        "listing-b2747a0256626837f9e6e845": 0.6216309523809523,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.6520238095238095,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.6288452380952381,
+        "listing-c0eabae45cf9a43df4c63f75": 0.7428452380952381,
+        "listing-e798b92042dab6ee6c6247ab": 0.47664285714285715
+      },
+      "seconds": 3.42000275850296e-05
+    }
+  },
+  "baseline_changes_vs_hybrid": {
+    "AREA_FIRST": {
+      "common_item_position_displacement_sum": 0,
+      "common_output_score_mean_abs_change": null,
+      "gained": [
+        "listing-0a10073104a48b70a6bd2cf5",
+        "listing-1f375d899013f064d175788a",
+        "listing-3e47ffb4ea5e2f3e0317fa2d",
+        "listing-4a281be877c6529545c46c64",
+        "listing-52851a3581b319faecf936c0",
+        "listing-65a17ed3c51ed008ac65aa8d",
+        "listing-7215370cbef52171ace11cd4",
+        "listing-79f925780af3080030884453",
+        "listing-86eb5b57e4bffa79bb112b90",
+        "listing-95d451b721e38ec940fc59c6"
+      ],
+      "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+      "lost": [
+        "listing-1c34ede618834fdd056672fb",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "same_members": false,
+      "same_order": false,
+      "top10_jaccard": 0.0
+    },
+    "FILTER": {
+      "common_item_position_displacement_sum": 0,
+      "common_output_score_mean_abs_change": null,
+      "gained": [
+        "listing-001a6e9ae596e865dde64e0c",
+        "listing-0023018c6b83c72fe8ffc822",
+        "listing-01229f0ab4d6613190cf5b14",
+        "listing-01a14d20372789025306c4bc",
+        "listing-022c356af0bbe3dc99c370b3",
+        "listing-0235e4f889d2b884813f703f",
+        "listing-025cd88a30041bc9cf24bec5",
+        "listing-02815b726e3083b21694d940",
+        "listing-02d1a2589b7d35fb4545e6de",
+        "listing-0431ebc06e8eb9eeb47f8cdd"
+      ],
+      "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+      "lost": [
+        "listing-1c34ede618834fdd056672fb",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "same_members": false,
+      "same_order": false,
+      "top10_jaccard": 0.0
+    },
+    "HYBRID_V4": {
+      "common_item_position_displacement_sum": 0,
+      "common_output_score_mean_abs_change": 0.0,
+      "gained": [],
+      "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+      "lost": [],
+      "same_members": true,
+      "same_order": true,
+      "top10_jaccard": 1.0
+    },
+    "KNN_ID_TIE": {
+      "common_item_position_displacement_sum": 28,
+      "common_output_score_mean_abs_change": 0.11128076607214925,
+      "gained": [
+        "listing-025cd88a30041bc9cf24bec5",
+        "listing-1e1350194bc47c956b2dca06",
+        "listing-21235bf3b6d3b355016137f9"
+      ],
+      "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+      "lost": [
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-b8af8e4e6ab9e0ded9217fe2"
+      ],
+      "same_members": false,
+      "same_order": false,
+      "top10_jaccard": 0.5384615384615384
+    },
+    "KNN_MATCHED_SHORTLIST": {
+      "common_item_position_displacement_sum": 36,
+      "common_output_score_mean_abs_change": 0.11365000000000003,
+      "gained": [],
+      "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+      "lost": [],
+      "same_members": true,
+      "same_order": false,
+      "top10_jaccard": 1.0
+    },
+    "RANDOM_TRIAL0": {
+      "common_item_position_displacement_sum": 0,
+      "common_output_score_mean_abs_change": null,
+      "gained": [
+        "listing-0a0a6ad1da79c758ef79d749",
+        "listing-0c7082f33ecd89597d75a24c",
+        "listing-1f8b2b94d05d424efcde364e",
+        "listing-45afb6e86056affe24da1174",
+        "listing-8de68fffefe706ff388a1501",
+        "listing-94a013e93ac8cd1cbecb87f9",
+        "listing-a9fc9d72f73421a9bf5959d1",
+        "listing-c51e882784c7a04aa9fcb2e0",
+        "listing-ec4dcf76a6d9c44d47e5982a",
+        "listing-f1d0bbc10280e7de47635efe"
+      ],
+      "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+      "lost": [
+        "listing-1c34ede618834fdd056672fb",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "same_members": false,
+      "same_order": false,
+      "top10_jaccard": 0.0
+    },
+    "WSM_ALL_V4": {
+      "common_item_position_displacement_sum": 0,
+      "common_output_score_mean_abs_change": null,
+      "gained": [
+        "listing-13bf9bcd1e56713bbfff70d8",
+        "listing-2d9f159d263cd30c102d3bda",
+        "listing-545c6dff2d683e4fdc413d8e",
+        "listing-67d7071fc8637fae4f2564f9",
+        "listing-887b349bf10af23b340056cb",
+        "listing-90fd1ba33d557afc150d9ec6",
+        "listing-928c459c4656d1b81c3e59e9",
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-caa61ef18988f8cbaabcc29e",
+        "listing-ffd59b1825f977ef59a7fa34"
+      ],
+      "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+      "lost": [
+        "listing-1c34ede618834fdd056672fb",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "same_members": false,
+      "same_order": false,
+      "top10_jaccard": 0.0
+    }
+  },
+  "baseline_results": {
+    "AREA_FIRST": {
+      "ids": [
+        "listing-4a281be877c6529545c46c64",
+        "listing-86eb5b57e4bffa79bb112b90",
+        "listing-0a10073104a48b70a6bd2cf5",
+        "listing-52851a3581b319faecf936c0",
+        "listing-95d451b721e38ec940fc59c6",
+        "listing-65a17ed3c51ed008ac65aa8d",
+        "listing-79f925780af3080030884453",
+        "listing-1f375d899013f064d175788a",
+        "listing-7215370cbef52171ace11cd4",
+        "listing-3e47ffb4ea5e2f3e0317fa2d"
+      ],
+      "score_semantics": "No WSM utility or relevance score",
+      "scores": {}
+    },
+    "FILTER": {
+      "ids": [
+        "listing-001a6e9ae596e865dde64e0c",
+        "listing-0023018c6b83c72fe8ffc822",
+        "listing-01229f0ab4d6613190cf5b14",
+        "listing-01a14d20372789025306c4bc",
+        "listing-022c356af0bbe3dc99c370b3",
+        "listing-0235e4f889d2b884813f703f",
+        "listing-025cd88a30041bc9cf24bec5",
+        "listing-02815b726e3083b21694d940",
+        "listing-02d1a2589b7d35fb4545e6de",
+        "listing-0431ebc06e8eb9eeb47f8cdd"
+      ],
+      "score_semantics": "No WSM utility or relevance score",
+      "scores": {}
+    },
+    "HYBRID_V4": {
+      "ids": [
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-b2747a0256626837f9e6e845",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-e798b92042dab6ee6c6247ab"
+      ],
+      "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.6738,
+        "listing-4459dcd37b05cf4b691ee86e": 0.5707,
+        "listing-4926a8a9575739dd19532f02": 0.5205,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.6783,
+        "listing-a316d7b4628c3bcbee1201fa": 0.5984,
+        "listing-b2747a0256626837f9e6e845": 0.574,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.6044,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5812,
+        "listing-c0eabae45cf9a43df4c63f75": 0.6952,
+        "listing-e798b92042dab6ee6c6247ab": 0.429
+      }
+    },
+    "KNN_ID_TIE": {
+      "ids": [
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-e798b92042dab6ee6c6247ab",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-025cd88a30041bc9cf24bec5",
+        "listing-1e1350194bc47c956b2dca06",
+        "listing-21235bf3b6d3b355016137f9"
+      ],
+      "score_semantics": "Exact cosine followed by frozen ID ties",
+      "scores": {
+        "listing-025cd88a30041bc9cf24bec5": 0.7023385522718073,
+        "listing-1c34ede618834fdd056672fb": 0.7053418012614796,
+        "listing-1e1350194bc47c956b2dca06": 0.7023385522718073,
+        "listing-21235bf3b6d3b355016137f9": 0.7023385522718073,
+        "listing-4926a8a9575739dd19532f02": 0.7023385522718074,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.7023385522718074,
+        "listing-a316d7b4628c3bcbee1201fa": 0.7053418012614796,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.7323243019051838,
+        "listing-c0eabae45cf9a43df4c63f75": 0.7023385522718074,
+        "listing-e798b92042dab6ee6c6247ab": 0.7053418012614796
+      }
+    },
+    "KNN_MATCHED_SHORTLIST": {
+      "ids": [
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-e798b92042dab6ee6c6247ab",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-4926a8a9575739dd19532f02",
+        "listing-c0eabae45cf9a43df4c63f75",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-b8af8e4e6ab9e0ded9217fe2",
+        "listing-4459dcd37b05cf4b691ee86e",
+        "listing-b2747a0256626837f9e6e845"
+      ],
+      "score_semantics": "Cosine similarity only",
+      "scores": {
+        "listing-1c34ede618834fdd056672fb": 0.7053,
+        "listing-4459dcd37b05cf4b691ee86e": 0.7023,
+        "listing-4926a8a9575739dd19532f02": 0.7023,
+        "listing-52ae6327fe5e0ffbc93f0c7b": 0.7023,
+        "listing-a316d7b4628c3bcbee1201fa": 0.7053,
+        "listing-b2747a0256626837f9e6e845": 0.7023,
+        "listing-b8af8e4e6ab9e0ded9217fe2": 0.7023,
+        "listing-bfddc1cb50c1e8ca1d2ea47e": 0.7323,
+        "listing-c0eabae45cf9a43df4c63f75": 0.7023,
+        "listing-e798b92042dab6ee6c6247ab": 0.7053
+      }
+    },
+    "RANDOM_TRIAL0": {
+      "ids": [
+        "listing-c51e882784c7a04aa9fcb2e0",
+        "listing-45afb6e86056affe24da1174",
+        "listing-0c7082f33ecd89597d75a24c",
+        "listing-0a0a6ad1da79c758ef79d749",
+        "listing-1f8b2b94d05d424efcde364e",
+        "listing-ec4dcf76a6d9c44d47e5982a",
+        "listing-94a013e93ac8cd1cbecb87f9",
+        "listing-f1d0bbc10280e7de47635efe",
+        "listing-8de68fffefe706ff388a1501",
+        "listing-a9fc9d72f73421a9bf5959d1"
+      ],
+      "score_semantics": "No WSM utility or relevance score",
+      "scores": {}
+    },
+    "WSM_ALL_V4": {
+      "ids": [
+        "listing-67d7071fc8637fae4f2564f9",
+        "listing-90fd1ba33d557afc150d9ec6",
+        "listing-caa61ef18988f8cbaabcc29e",
+        "listing-545c6dff2d683e4fdc413d8e",
+        "listing-928c459c4656d1b81c3e59e9",
+        "listing-b8e9d0139c9e533ecd899e90",
+        "listing-887b349bf10af23b340056cb",
+        "listing-2d9f159d263cd30c102d3bda",
+        "listing-ffd59b1825f977ef59a7fa34",
+        "listing-13bf9bcd1e56713bbfff70d8"
+      ],
+      "score_semantics": "Five unchanged scalar components over ALL resolved commute survivors, ID ties, no KNN",
+      "scores": {
+        "listing-13bf9bcd1e56713bbfff70d8": 0.7033690476190476,
+        "listing-2d9f159d263cd30c102d3bda": 0.7076904761904761,
+        "listing-545c6dff2d683e4fdc413d8e": 0.7248095238095238,
+        "listing-67d7071fc8637fae4f2564f9": 0.7579523809523809,
+        "listing-887b349bf10af23b340056cb": 0.7079880952380952,
+        "listing-90fd1ba33d557afc150d9ec6": 0.7555,
+        "listing-928c459c4656d1b81c3e59e9": 0.7090952380952381,
+        "listing-b8e9d0139c9e533ecd899e90": 0.7089404761904762,
+        "listing-caa61ef18988f8cbaabcc29e": 0.7503849206349206,
+        "listing-ffd59b1825f977ef59a7fa34": 0.7059166666666666
+      }
+    }
+  },
+  "family": "strict_commute",
+  "feasible_candidates": 738,
+  "hard_candidates": 741,
+  "human_relevance_computed": false,
+  "memory": {
+    "available_bytes": 1155190784,
+    "peak_working_bytes": 496005120,
+    "total_bytes": 8344559616,
+    "working_bytes": 486031360
+  },
+  "partition": "development",
+  "perturbations": [
+    {
+      "change": {
+        "common_item_position_displacement_sum": 0,
+        "common_output_score_mean_abs_change": 0.003920000000000007,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": true,
+        "top10_jaccard": 1.0
+      },
+      "condition": "budget_x0.95",
+      "feasible_candidates": 730,
+      "gained_eligible": [],
+      "lost_eligible": [
+        "listing-2c4c11122d72cf22df3c3227",
+        "listing-49d78fe953e7a1c2415dcbff",
+        "listing-4e61744fbfb56030b80de5e0",
+        "listing-54ff772fd1ab59aca895c92f",
+        "listing-696c722f78dd461c804aff1b",
+        "listing-7bb3f08f939ad0d5a856f639",
+        "listing-bdbda8604cb995ddb7c6b9c5",
+        "listing-cfc586c34da938c980af295c"
+      ],
+      "meaning": "Hard rent requirement intentionally changed",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6714,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5656,
+          "listing-4926a8a9575739dd19532f02": 0.5156,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6738,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5953,
+          "listing-b2747a0256626837f9e6e845": 0.5691,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.5999,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5784,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6917,
+          "listing-e798b92042dab6ee6c6247ab": 0.4255
+        }
+      },
+      "seconds": 0.5469519000034779
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 0,
+        "common_output_score_mean_abs_change": 0.0004199999999999982,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": true,
+        "top10_jaccard": 1.0
+      },
+      "condition": "preferred_size_x0.95",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Soft target/feature vector changed; hard bounds unchanged",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6738,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5708,
+          "listing-4926a8a9575739dd19532f02": 0.5246,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6783,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5984,
+          "listing-b2747a0256626837f9e6e845": 0.574,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6044,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5812,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6952,
+          "listing-e798b92042dab6ee6c6247ab": 0.429
+        }
+      },
+      "seconds": 0.17735539993736893
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 0,
+        "common_output_score_mean_abs_change": 0.0035800000000000055,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": true,
+        "top10_jaccard": 1.0
+      },
+      "condition": "budget_x1.05",
+      "feasible_candidates": 746,
+      "gained_eligible": [
+        "listing-1833b407caa89df1c2f2cc92",
+        "listing-32be46e6eb6b4f1a954b3fc5",
+        "listing-5cba75aa3dad8fb811c98b35",
+        "listing-8f4d36775b6ddd48964eac39",
+        "listing-ce988bf18ecf2bbdd7b9ee51",
+        "listing-d6d21323b7cf0e594e1a6586",
+        "listing-f87137716442341ea5286777",
+        "listing-f97dfe61ea75f6b800c91bd6"
+      ],
+      "lost_eligible": [],
+      "meaning": "Hard rent requirement intentionally changed",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.676,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5753,
+          "listing-4926a8a9575739dd19532f02": 0.525,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6824,
+          "listing-a316d7b4628c3bcbee1201fa": 0.6012,
+          "listing-b2747a0256626837f9e6e845": 0.5785,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6085,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5838,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6984,
+          "listing-e798b92042dab6ee6c6247ab": 0.4322
+        }
+      },
+      "seconds": 0.13191470003221184
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 0,
+        "common_output_score_mean_abs_change": 0.00037999999999999146,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": true,
+        "top10_jaccard": 1.0
+      },
+      "condition": "preferred_size_x1.05",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Soft target/feature vector changed; hard bounds unchanged",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6738,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5707,
+          "listing-4926a8a9575739dd19532f02": 0.5167,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6783,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5984,
+          "listing-b2747a0256626837f9e6e845": 0.574,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6044,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5812,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6952,
+          "listing-e798b92042dab6ee6c6247ab": 0.429
+        }
+      },
+      "seconds": 0.13252049998845905
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 4,
+        "common_output_score_mean_abs_change": 0.011409999999999993,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_location_-1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6687,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5783,
+          "listing-4926a8a9575739dd19532f02": 0.5358,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6749,
+          "listing-a316d7b4628c3bcbee1201fa": 0.603,
+          "listing-b2747a0256626837f9e6e845": 0.582,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6092,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.6162,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6906,
+          "listing-e798b92042dab6ee6c6247ab": 0.4547
+        }
+      },
+      "seconds": 0.13116710004396737
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 4,
+        "common_output_score_mean_abs_change": 0.006399999999999989,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_budget_-1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6651,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5723,
+          "listing-4926a8a9575739dd19532f02": 0.5173,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6844,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5887,
+          "listing-b2747a0256626837f9e6e845": 0.5749,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6047,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5682,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6958,
+          "listing-e798b92042dab6ee6c6247ab": 0.4091
+        }
+      },
+      "seconds": 0.11472229997161776
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 4,
+        "common_output_score_mean_abs_change": 0.005569999999999997,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_budget_+1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6814,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5693,
+          "listing-4926a8a9575739dd19532f02": 0.5233,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6731,
+          "listing-a316d7b4628c3bcbee1201fa": 0.6069,
+          "listing-b2747a0256626837f9e6e845": 0.5732,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6041,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5925,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6947,
+          "listing-e798b92042dab6ee6c6247ab": 0.4463
+        }
+      },
+      "seconds": 0.34702630003448576
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 0,
+        "common_output_score_mean_abs_change": 0.006830000000000014,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": true,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_space_-1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6744,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5633,
+          "listing-4926a8a9575739dd19532f02": 0.5052,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6792,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5932,
+          "listing-b2747a0256626837f9e6e845": 0.5669,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.5996,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5747,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6974,
+          "listing-e798b92042dab6ee6c6247ab": 0.4107
+        }
+      },
+      "seconds": 0.10454400000162423
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 0,
+        "common_output_score_mean_abs_change": 0.005929999999999991,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": true,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_space_+1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6733,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5771,
+          "listing-4926a8a9575739dd19532f02": 0.5337,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6776,
+          "listing-a316d7b4628c3bcbee1201fa": 0.603,
+          "listing-b2747a0256626837f9e6e845": 0.5802,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6086,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5869,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6933,
+          "listing-e798b92042dab6ee6c6247ab": 0.4449
+        }
+      },
+      "seconds": 0.10858680005185306
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 6,
+        "common_output_score_mean_abs_change": 0.02376000000000003,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_amenities_-1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-1c34ede618834fdd056672fb",
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6744,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5376,
+          "listing-4926a8a9575739dd19532f02": 0.4836,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6536,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5932,
+          "listing-b2747a0256626837f9e6e845": 0.5412,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.574,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.549,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6718,
+          "listing-e798b92042dab6ee6c6247ab": 0.4107
+        }
+      },
+      "seconds": 0.0999978999607265
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 2,
+        "common_output_score_mean_abs_change": 0.020609999999999996,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_amenities_+1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6733,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5993,
+          "listing-4926a8a9575739dd19532f02": 0.5525,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6998,
+          "listing-a316d7b4628c3bcbee1201fa": 0.603,
+          "listing-b2747a0256626837f9e6e845": 0.6024,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6308,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.6091,
+          "listing-c0eabae45cf9a43df4c63f75": 0.7155,
+          "listing-e798b92042dab6ee6c6247ab": 0.4449
+        }
+      },
+      "seconds": 0.09594509995076805
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 4,
+        "common_output_score_mean_abs_change": 0.02042,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_rent_fairness_-1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6986,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5897,
+          "listing-4926a8a9575739dd19532f02": 0.5391,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.7018,
+          "listing-a316d7b4628c3bcbee1201fa": 0.6122,
+          "listing-b2747a0256626837f9e6e845": 0.5925,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6272,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.552,
+          "listing-c0eabae45cf9a43df4c63f75": 0.727,
+          "listing-e798b92042dab6ee6c6247ab": 0.4312
+        }
+      },
+      "seconds": 0.3208932999987155
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 4,
+        "common_output_score_mean_abs_change": 0.01765999999999999,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "priority_rent_fairness_+1",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Criterion priority only; no hard eligibility change",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6523,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5542,
+          "listing-4926a8a9575739dd19532f02": 0.5044,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6581,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5865,
+          "listing-b2747a0256626837f9e6e845": 0.558,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.5846,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.6065,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6677,
+          "listing-e798b92042dab6ee6c6247ab": 0.4272
+        }
+      },
+      "seconds": 0.09379049995914102
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 2,
+        "common_output_score_mean_abs_change": 0.017739999999999995,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "destination_equal",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Destination importance only; all commute limits retained",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6625,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5798,
+          "listing-4926a8a9575739dd19532f02": 0.5155,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6474,
+          "listing-a316d7b4628c3bcbee1201fa": 0.6279,
+          "listing-b2747a0256626837f9e6e845": 0.5968,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.633,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.6033,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6777,
+          "listing-e798b92042dab6ee6c6247ab": 0.4284
+        }
+      },
+      "seconds": 0.09204559994395822
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 6,
+        "common_output_score_mean_abs_change": 0.0319,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [],
+        "same_members": true,
+        "same_order": false,
+        "top10_jaccard": 1.0
+      },
+      "condition": "destination_reverse",
+      "feasible_candidates": 738,
+      "gained_eligible": [],
+      "lost_eligible": [],
+      "meaning": "Destination importance only; all commute limits retained",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "score_semantics": "Production five-criterion WSMv4 display-rounded scores",
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6535,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5872,
+          "listing-4926a8a9575739dd19532f02": 0.5116,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6227,
+          "listing-a316d7b4628c3bcbee1201fa": 0.6514,
+          "listing-b2747a0256626837f9e6e845": 0.615,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6558,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.6209,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6637,
+          "listing-e798b92042dab6ee6c6247ab": 0.4279
+        }
+      },
+      "seconds": 0.09284049994312227
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 18,
+        "common_output_score_mean_abs_change": 0.0,
+        "gained": [],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-c0eabae45cf9a43df4c63f75"
+        ],
+        "same_members": false,
+        "same_order": false,
+        "top10_jaccard": 0.5
+      },
+      "condition": "K_5",
+      "result": {
+        "ids": [
+          "listing-1c34ede618834fdd056672fb",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6738,
+          "listing-4926a8a9575739dd19532f02": 0.5205,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5984,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5812,
+          "listing-e798b92042dab6ee6c6247ab": 0.429
+        }
+      },
+      "seconds": 0.017940199933946133,
+      "selected": 5
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 2,
+        "common_output_score_mean_abs_change": 0.0,
+        "gained": [
+          "listing-1e1350194bc47c956b2dca06",
+          "listing-3ef275ebebfc84f144f8666b"
+        ],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [
+          "listing-4926a8a9575739dd19532f02",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "same_members": false,
+        "same_order": false,
+        "top10_jaccard": 0.6666666666666666
+      },
+      "condition": "K_15",
+      "result": {
+        "ids": [
+          "listing-c0eabae45cf9a43df4c63f75",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-1c34ede618834fdd056672fb",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-3ef275ebebfc84f144f8666b",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-1e1350194bc47c956b2dca06"
+        ],
+        "scores": {
+          "listing-1c34ede618834fdd056672fb": 0.6738,
+          "listing-1e1350194bc47c956b2dca06": 0.569,
+          "listing-3ef275ebebfc84f144f8666b": 0.5776,
+          "listing-4459dcd37b05cf4b691ee86e": 0.5707,
+          "listing-52ae6327fe5e0ffbc93f0c7b": 0.6783,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5984,
+          "listing-b2747a0256626837f9e6e845": 0.574,
+          "listing-b8af8e4e6ab9e0ded9217fe2": 0.6044,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5812,
+          "listing-c0eabae45cf9a43df4c63f75": 0.6952
+        }
+      },
+      "seconds": 0.019099000026471913,
+      "selected": 15
+    },
+    {
+      "change": {
+        "common_item_position_displacement_sum": 2,
+        "common_output_score_mean_abs_change": 0.0,
+        "gained": [
+          "listing-06c871653c6588d0ac1b8f86",
+          "listing-169e39a10852fcd9fbec2880",
+          "listing-18a8fa295527bb65c2c98c49",
+          "listing-4e0f0d794c48bada3cd971dc",
+          "listing-5d6ec83dc3e0a42ae1ad387a",
+          "listing-bc8e86a3137df55cfe782723"
+        ],
+        "interpretation": "Descriptive algorithm behavior, not relevance accuracy",
+        "lost": [
+          "listing-4459dcd37b05cf4b691ee86e",
+          "listing-4926a8a9575739dd19532f02",
+          "listing-52ae6327fe5e0ffbc93f0c7b",
+          "listing-b2747a0256626837f9e6e845",
+          "listing-b8af8e4e6ab9e0ded9217fe2",
+          "listing-c0eabae45cf9a43df4c63f75"
+        ],
+        "same_members": false,
+        "same_order": false,
+        "top10_jaccard": 0.25
+      },
+      "condition": "STRUCTURAL_BLOCK_ZEROED",
+      "result": {
+        "ids": [
+          "listing-1c34ede618834fdd056672fb",
+          "listing-06c871653c6588d0ac1b8f86",
+          "listing-bc8e86a3137df55cfe782723",
+          "listing-5d6ec83dc3e0a42ae1ad387a",
+          "listing-a316d7b4628c3bcbee1201fa",
+          "listing-bfddc1cb50c1e8ca1d2ea47e",
+          "listing-169e39a10852fcd9fbec2880",
+          "listing-18a8fa295527bb65c2c98c49",
+          "listing-4e0f0d794c48bada3cd971dc",
+          "listing-e798b92042dab6ee6c6247ab"
+        ],
+        "research_variant": "STRUCTURAL_BLOCK_ZEROED; no raw feature or production modification; production input-index tie rule retained",
+        "scores": {
+          "listing-06c871653c6588d0ac1b8f86": 0.6312,
+          "listing-169e39a10852fcd9fbec2880": 0.554,
+          "listing-18a8fa295527bb65c2c98c49": 0.5472,
+          "listing-1c34ede618834fdd056672fb": 0.6738,
+          "listing-4e0f0d794c48bada3cd971dc": 0.4606,
+          "listing-5d6ec83dc3e0a42ae1ad387a": 0.6221,
+          "listing-a316d7b4628c3bcbee1201fa": 0.5984,
+          "listing-bc8e86a3137df55cfe782723": 0.6249,
+          "listing-bfddc1cb50c1e8ca1d2ea47e": 0.5812,
+          "listing-e798b92042dab6ee6c6247ab": 0.429
+        },
+        "selected": 10
+      },
+      "seconds": 0.037021599942818284
+    }
+  ],
+  "prepare_seconds": 0.10539719997905195,
+  "profile_id": "tenant-08-20",
+  "provisional_policy": "B_METADATA_AWARE_NOT_APPROVED",
+  "uncertain_candidates": 3
+}

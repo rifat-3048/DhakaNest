@@ -1,0 +1,101 @@
+{
+  "real_worker_policy_readback": {
+    "job_memory_limit_bytes": 2147483648,
+    "limit_flags": 8704,
+    "two_gib_allocated": false
+  },
+  "synthetic_workers": {
+    "allocation": {
+      "budget": {
+        "available_floor_bytes": 1073741824,
+        "committed_bytes": 67108864,
+        "entry_available_bytes": 3221225472,
+        "seconds": 120
+      },
+      "elapsed_seconds": 0.18799999996554106,
+      "exit_code": 73,
+      "kernel_job_memory_limit_verified": 67108864,
+      "kernel_peak_job_memory_counter_bytes": 115200000,
+      "max_processes": 3,
+      "minimum_available_bytes": 922636288,
+      "mode": "allocation",
+      "peak_tree_private_bytes_sampled": 12279808,
+      "peak_tree_working_bytes_sampled": 27746304,
+      "physical_floor_enforcement": "polling, not a hard physical-memory guarantee",
+      "status": "BLOCKED_RESOURCE",
+      "synthetic_available_floor_bytes": 134217728,
+      "synthetic_only": true,
+      "tree_cleanup_verified": true,
+      "worker_started": true
+    },
+    "error": {
+      "budget": {
+        "available_floor_bytes": 1073741824,
+        "committed_bytes": 67108864,
+        "entry_available_bytes": 3221225472,
+        "seconds": 120
+      },
+      "elapsed_seconds": 0.2029999999795109,
+      "exit_code": 2,
+      "kernel_job_memory_limit_verified": 67108864,
+      "kernel_peak_job_memory_counter_bytes": 14495744,
+      "max_processes": 3,
+      "minimum_available_bytes": 918872064,
+      "mode": "error",
+      "peak_tree_private_bytes_sampled": 12656640,
+      "peak_tree_working_bytes_sampled": 29007872,
+      "physical_floor_enforcement": "polling, not a hard physical-memory guarantee",
+      "status": "PROCESSING_ERROR",
+      "synthetic_available_floor_bytes": 134217728,
+      "synthetic_only": true,
+      "tree_cleanup_verified": true,
+      "worker_started": true
+    },
+    "success": {
+      "budget": {
+        "available_floor_bytes": 1073741824,
+        "committed_bytes": 67108864,
+        "entry_available_bytes": 3221225472,
+        "seconds": 120
+      },
+      "elapsed_seconds": 0.3279999999795109,
+      "exit_code": 0,
+      "kernel_job_memory_limit_verified": 67108864,
+      "kernel_peak_job_memory_counter_bytes": 14528512,
+      "max_processes": 3,
+      "minimum_available_bytes": 914464768,
+      "mode": "success",
+      "peak_tree_private_bytes_sampled": 14528512,
+      "peak_tree_working_bytes_sampled": 30642176,
+      "physical_floor_enforcement": "polling, not a hard physical-memory guarantee",
+      "status": "SUCCESS",
+      "synthetic_available_floor_bytes": 134217728,
+      "synthetic_only": true,
+      "tree_cleanup_verified": true,
+      "worker_started": true
+    },
+    "tree": {
+      "budget": {
+        "available_floor_bytes": 1073741824,
+        "committed_bytes": 100663296,
+        "entry_available_bytes": 3221225472,
+        "seconds": 120
+      },
+      "elapsed_seconds": 0.7029999999795109,
+      "exit_code": 0,
+      "kernel_job_memory_limit_verified": 100663296,
+      "kernel_peak_job_memory_counter_bytes": 27590656,
+      "max_processes": 5,
+      "minimum_available_bytes": 902529024,
+      "mode": "tree",
+      "peak_tree_private_bytes_sampled": 27590656,
+      "peak_tree_working_bytes_sampled": 53817344,
+      "physical_floor_enforcement": "polling, not a hard physical-memory guarantee",
+      "status": "SUCCESS",
+      "synthetic_available_floor_bytes": 134217728,
+      "synthetic_only": true,
+      "tree_cleanup_verified": true,
+      "worker_started": true
+    }
+  }
+}

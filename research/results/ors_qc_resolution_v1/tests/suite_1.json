@@ -1,0 +1,11 @@
+{
+  "modules": [
+    "research.ors_qc_resolution.tests",
+    "research.ors_integration.tests",
+    "research.ors_integration.comparator_tests",
+    "research.routing.openrouteservice_cloud.tests"
+  ],
+  "returncode": 0,
+  "stderr": "............................................................................\n----------------------------------------------------------------------\nRan 76 tests in 19.745s\n\nOK\n",
+  "stdout": "ORS_MOCK_TEST_MEMORY={\"available_bytes\": 1140109312, \"peak_working_bytes\": 384163840, \"total_bytes\": 8344559616, \"working_bytes\": 230576128}\n"
+}

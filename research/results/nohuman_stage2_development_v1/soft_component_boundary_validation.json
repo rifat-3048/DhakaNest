@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "id": "budget_4000_9000",
+      "passed": true
+    },
+    {
+      "id": "budget_9000_9000",
+      "passed": true
+    },
+    {
+      "id": "budget_10000_9000",
+      "passed": true
+    },
+    {
+      "id": "budget_0_0",
+      "passed": true
+    },
+    {
+      "id": "budget_-1_9000",
+      "passed": true
+    },
+    {
+      "id": "budget_1000_nan",
+      "passed": true
+    },
+    {
+      "id": "invalid_fairness_6",
+      "passed": true
+    },
+    {
+      "id": "invalid_fairness_7",
+      "passed": true
+    },
+    {
+      "id": "invalid_fairness_8",
+      "passed": true
+    },
+    {
+      "id": "fairness_0",
+      "passed": true
+    },
+    {
+      "id": "fairness_15",
+      "passed": true
+    },
+    {
+      "id": "fairness_-15",
+      "passed": true
+    },
+    {
+      "id": "fairness_30",
+      "passed": true
+    },
+    {
+      "id": "fairness_-30",
+      "passed": true
+    },
+    {
+      "id": "priority_schema_0",
+      "passed": true
+    },
+    {
+      "id": "priority_schema_6",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "total": 16
+}

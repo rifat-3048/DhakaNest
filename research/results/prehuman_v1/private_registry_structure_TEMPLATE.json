@@ -1,0 +1,13 @@
+{
+  "assessors": {},
+  "required_private_fields": [
+    "status active/withdrawn",
+    "adult",
+    "independent",
+    "consent_reference",
+    "assigned_pairs",
+    "conflicted_pairs"
+  ],
+  "status": "EMPTY_NOT_REAL_PEOPLE",
+  "storage": "DPAPI current Windows user; private_runtime ignored; separate consent identity key never in Git"
+}

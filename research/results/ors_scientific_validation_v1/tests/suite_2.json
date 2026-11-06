@@ -1,0 +1,17 @@
+{
+  "command": [
+    "D:\\DhakaNest\\backend\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "research.tests.test_annotation_pool",
+    "research.tests.test_protocol_validation",
+    "research.tests.test_manifest",
+    "research.tests.test_candidate_construction",
+    "research.tests.test_offline_fixture"
+  ],
+  "cwd": "D:\\DhakaNest",
+  "returncode": 0,
+  "stderr": ".......................................\n----------------------------------------------------------------------\nRan 39 tests in 4.455s\n\nOK\n",
+  "stdout": ""
+}

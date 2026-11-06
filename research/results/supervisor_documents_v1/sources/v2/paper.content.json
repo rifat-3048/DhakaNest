@@ -1,0 +1,862 @@
+{
+  "author": "DhakaNest Project",
+  "blocks": [
+    {
+      "level": 1,
+      "text": "Abstract",
+      "type": "heading"
+    },
+    {
+      "text": "Rental choice combines mandatory dwelling requirements with competing affordability, space and accessibility preferences. We present DhakaNest, a multi-destination framework integrating constraint filtering, cosine-neighbor candidate generation, a five-criterion Weighted Sum Model and stored model-based rent assessment. Random Forest, XGBoost and CatBoost are compared on a grouped historical rental dataset. Validation-based selection identifies XGBoost; its frozen candidate achieves official-test MAE BDT 3,193.69 and R-squared 0.9001 on 2,291 records. The later production refit is distinguished from this tested artifact. Recommendation experiments use 2,500 synthetic homes,200 scenario profiles and 30,000 genuine openrouteservice road-model routes. On 60 development profiles, provisional metadata-aware quality control yields 28,545 verified-feasible and 223 uncertain profile-listing pairs. KNN reduces a median 424 candidates to ten, a median 97.6415% reduction. Controlled criterion removal changes ordering in 34-60 profiles, while 1,080 prespecified perturbation records quantify computational sensitivity. The hybrid's observed warm ranking-kernel median is 11.2619 ms versus 2.9522 ms for WSM-all, so candidate compression does not establish a speed advantage. Independent input, route and arithmetic checks support reproducibility, but not human relevance superiority. We identify symmetric rent-agreement scoring, source-data limitations, quality-policy approval and absent independent judgments as boundaries on interpretation. The 140 final-held-out recommendation profiles remain authorization-gated. [E02,E07-E22,E26]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Keywords: rental recommendation; Dhaka; multi-destination accessibility; cosine nearest neighbors; weighted sum model; XGBoost; routing uncertainty; reproducibility.",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "1. Introduction",
+      "type": "heading"
+    },
+    {
+      "text": "Housing recommendation is not only a prediction problem. A candidate can match bedrooms and price while being impractical for several daily destinations, and a high composite utility can conceal either an eligibility violation or uncertain route evidence. Explicit-preference rental search therefore benefits from separating validity, hard requirements, road-model feasibility and soft trade-offs. DhakaNest implements this separation for a Dhaka-focused tenant workflow and examines its computational consequences. It does not assume that area labels are a sufficient proxy for accessibility. [E24-E27,E31]",
+      "type": "paragraph"
+    },
+    {
+      "text": "We connect two evidence domains that should not be conflated. Historical rental observations support supervised base-rent prediction, while a synthetic property/scenario benchmark supports controlled recommendation experiments. A frozen road-network provider supplies route values at the benchmark coordinates. Prediction accuracy on historical asking rents cannot establish the relevance of a recommended synthetic home, and a successful road-model response cannot establish a real tenant's commute or door-to-door accessibility. These distinctions determine the claims and experimental endpoints used here. [E01-E02,E08-E12,E26]",
+      "type": "paragraph"
+    },
+    {
+      "text": "The contributions are an integrated auditable decision-support architecture; a fully specified multi-destination/content/WSM computation; an uncertainty-preserving route-evidence layer; and an independently replayed development study with explicit ties, controls and adverse timing results. No novelty claim is made for the underlying regression algorithms, cosine search or linear aggregation. The empirical scope is computational validity and descriptive sensitivity. The registered relevance, user-decision and confirmatory robustness hypotheses are preserved rather than redefined to fit the available outcomes. [E15-E22,E27]",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "2. Related Work",
+      "type": "heading"
+    },
+    {
+      "text": "RE-RecSys presents a real-estate pipeline organized around available behavioral history [1], whereas DhakaNest elicits constraints and destination preferences directly. The real-estate recommender survey [2] motivates domain-specific evaluation. HomeFinder Revisited makes reachability central to housing decisions [3], but uses a different trajectory-informed interactive setting. These precedents establish that hybrid recommendation and accessibility-aware housing search are established directions; the present contribution is a traceable integration and computational evaluation, not a claim to originate those ideas. [E32]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Random Forest, XGBoost and CatBoost offer distinct regression mechanisms [4-6]; their suitability here is determined by local validation evidence. Multi-objective recommendation literature [9] motivates explicit trade-off reporting, while candidate-set evaluation [10] cautions against equating shortlist compression with retained relevance. We therefore avoid numerical comparisons with unrelated published ranking benchmarks and do not interpret internally computed utilities as ground truth. The bibliography distinguishes primary research from technical API documentation. [E04-E10,E32]",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "3. Data and Historical Rent Modeling",
+      "type": "heading"
+    },
+    {
+      "level": 2,
+      "text": "3.1 Source preparation and grouped evaluation",
+      "type": "heading"
+    },
+    {
+      "text": "The supplied CSV has 28,800 rows with location, area, bed, bath and price fields plus an unused exported index. Duplicate groups contain 17,878 members across 4,337 groups; retaining one per group removes 13,541 copies. Quarantine of 11 invalid records leaves 15,248 rows. Numeric parsing rejects nonpositive/malformed required values. Plausible high-value and possible whole-building observations remain flagged rather than deleted for metric improvement. The data lack dates, exact coordinates and unique advertisement identities, limiting temporal, geographic and market claims. [E01-E03,E11]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Location normalization yields 68 broad areas,353 normalized micro-areas and 198 model micro-area categories, with support below 30 mapped to broad-area-specific OTHER categories. Grouped split selection targets 70/15/15 and produces 10,668/2,289/2,291 rows. The split search balances size, rent-band and broad-area distributions; preprocessing support/category definitions and these summaries precede freezing. Thus this is not a purely blind chronological external sample. Test IDs and duplicate groups do not overlap training/validation; algorithm selection remains based on validation, not test predictions. [E02-E03,E07,E29]",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "3.2 Candidate development and selection",
+      "type": "heading"
+    },
+    {
+      "text": "Primary predictors are broad area, model micro-area, square-foot area, bedrooms and bathrooms. RF/XGBoost use fitted sparse one-hot categorical and numeric-imputation pipelines; CatBoost uses named categorical features directly. Five grouped CV folds support 15 RF,18 XGBoost and 15 CatBoost randomized settings, with seed 42. Raw and log1p targets are compared and predictions are returned to BDT. XGBoost and CatBoost use validation-based early stopping with maximum 3,000 rounds and patience 75. Selected effective tree counts are 468 and 808, respectively. [E04-E06]",
+      "type": "paragraph"
+    },
+    {
+      "caption": "Validation comparison of the selected candidate from each algorithm; common n=2,289",
+      "headers": [
+        "Candidate",
+        "MAE BDT",
+        "RMSE BDT",
+        "R-squared",
+        "MAPE %",
+        "Median AE BDT"
+      ],
+      "rows": [
+        [
+          "XGBoost",
+          "3,571.57",
+          "8,842.54",
+          "0.8415",
+          "12.68",
+          "1,689.22"
+        ],
+        [
+          "CatBoost",
+          "3,635.50",
+          "9,238.22",
+          "0.8270",
+          "12.73",
+          "1,621.41"
+        ],
+        [
+          "Random Forest",
+          "3,721.74",
+          "9,009.87",
+          "0.8355",
+          "13.60",
+          "1,792.66"
+        ]
+      ],
+      "source": "E04-E07; metrics replayed from frozen prediction CSVs",
+      "type": "table"
+    },
+    {
+      "key": "model_comparison",
+      "type": "figure"
+    },
+    {
+      "text": "The winner manifest locks validation MAE as primary. Selected XGBoost has MAE 3,571.57 BDT, CatBoost 3,635.50 and RF 3,721.74; CatBoost has the lower median AE. Within XGBoost, the log-target choice improves MAE relative to the raw-target candidate but has higher RMSE. The selection therefore reflects a declared loss preference, not dominance on every metric. No significance claim accompanies the observed differences. A separate 1,119-record unseen-micro-area challenge evaluates primary-unknown-category and fallback strategies; it is not another official test for selecting the algorithm. [E02,E04-E07]",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "3.3 Official test versus production refit",
+      "type": "heading"
+    },
+    {
+      "text": "After winner locking, the selected XGBoost candidate receives one official test evaluation: MAE 3,193.69 BDT/month, RMSE 7,667.50, R-squared 0.9001, MAPE 11.88%, median AE 1,594.67 and p90 AE 6,070.58 on 2,291 records. We recompute these statistics from the frozen predictions without loading any model. Candidate and production primary SHA-256 identities differ. Production subsequently refits on 12,957 training-plus-validation rows, excludes test rows and exports 468 fixed estimators with primary/broad-area/Dhaka-wide preprocessors and routing metadata. The candidate's test metrics are not attributed to the refit. [E08-E10,E29]",
+      "type": "paragraph"
+    },
+    {
+      "key": "official_test_errors",
+      "type": "figure"
+    },
+    {
+      "text": "Official-test subgroup exports reveal substantial heterogeneity: the 72 observations above BDT 60,000 have MAE 27,737.61 BDT, while 917 observations at or below 15,000 have MAE 1,309.95. The saved label below_15000 includes the boundary under right-closed bins; we report the actual bound. All seven subgroup partitions agree with prediction-row replays. These descriptive results are not a new H6 test, and source feature importance is not causal interpretation or calibrated uncertainty. [E09,E23; verified_tables.json]",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "Recommendation Formulation",
+      "type": "heading"
+    },
+    {
+      "text": "Let q denote a tenant profile, I the approved and available inventory, and Dq the one to three anchored destinations. A listing i has advertised monthly rent ri, area ai, room counts, canonical property and furnishing types, amenities, coordinates and a stored model-based rent assessment. Recommendations are not generated from tenant behavior histories: this is an explicit-preference, content-based decision-support method. Household size remains descriptive rather than an undocumented eligibility threshold. [E24-E27,E30-E31]",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "Eligibility and uncertainty",
+      "type": "heading"
+    },
+    {
+      "source": "E24; recommendation_service.py; optional lower rent bound omitted when absent",
+      "text": "r_min <= r_i <= B(1 + f/100);  beds_i >= beds_min;  baths_i >= baths_min",
+      "type": "equation"
+    },
+    {
+      "text": "Type membership, optional furnishing, available-from not later than the requested move-in date, optional hard area bounds and all must-have amenities are enforced together. Preferred floor area is a soft target, not an implicit size cutoff. Base eligibility requires approved status, availability and valid coordinates. Research ingestion additionally rejects nonfinite/nonpositive rent or area, malformed identifiers and stale assessment references before the production predicate. A valid record can nevertheless fail tenant requirements; those are distinct correctness questions. [E21,E24,E26,E33-E34]",
+      "type": "paragraph"
+    },
+    {
+      "source": "E31; t in seconds, M in minutes; compare original provider precision",
+      "text": "commute_feasible(i,q) <=> t_id <= 60 M_d for every supplied commute limit M_d",
+      "type": "equation"
+    },
+    {
+      "text": "Route quality is resolved before eligibility by commute duration. A candidate with a review-required route is recorded as unknown rather than classified as infeasible or silently accepted. For quality-resolved candidates, every destination constraint must hold. Feasible, confirmed-violating and uncertain counts therefore partition the hard-eligible inventory. This distinction prevents snapping artifacts or missing evidence from becoming fabricated commute failures. [E13,E16,E31]",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "Destination accessibility",
+      "type": "heading"
+    },
+    {
+      "source": "E24,E31; j ranges over resolved commute survivors before KNN; constant range gives l_id=1",
+      "text": "l_id = 1 - (t_id - min_j t_jd)/(max_j t_jd - min_j t_jd);  L_i = sum_d(v_d l_id)/sum_d(v_d)",
+      "type": "equation"
+    },
+    {
+      "text": "The normalization is destination-specific, using all resolved commute survivors, not only the final shortlist. Destination importance vd is the elicited preference value. The resulting accessibility score is relative to the request's candidate set: a high value is not a probability of arriving on time or a claim of traffic accuracy. Changing the candidate set can change normalized Location values even when the underlying route duration is unchanged. The implementation retains provider seconds for threshold checks and records display-rounded accessibility values. [E16,E31]",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "Content-based KNN candidate generation",
+      "type": "heading"
+    },
+    {
+      "source": "E25; 4 + 3 + 3 + 10 = 20 dimensions; zero blocks remain zero",
+      "text": "x_i = concat(norm2(type_i), norm2(furnishing_i), norm2(structure_i), norm2(amenities_i))",
+      "type": "equation"
+    },
+    {
+      "source": "E25; sklearn NearestNeighbors, cosine metric, brute-force search",
+      "text": "sim(i,q) = (x_i . x_q)/(||x_i|| ||x_q||);  C_q = TopK(sim), K=min(10, feasible_count)",
+      "type": "equation"
+    },
+    {
+      "text": "Bedrooms, bathrooms and area are min-max scaled over the candidate values together with the tenant target, then the three-value structural block is L2-normalized. Property type, furnishing and the ten canonical amenities form separate binary normalized blocks. A missing furnishing preference selects all supported furnishing categories in the query vector. An absent nice-to-have preference disables the amenity block for both query and candidates. Area target precedence is preferred area, midpoint of two legacy bounds, the single available bound, then the candidate median. Constant structural ranges map to one. Rent, fairness, route duration and coordinates are not KNN dimensions. [E25]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Production selection preserves its stable input/similarity behavior. The end-to-end KNN comparator instead uses exact cosine distance followed by listing ID, as frozen in comparator revision 1.1; a separate matched-shortlist comparator preserves the production shortlist. These are different controls, not interchangeable implementations. Reported boundary differences cannot by themselves establish an algorithm defect or a relevance gain. [E15-E17]",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "Five-criterion Weighted Sum Model v4",
+      "type": "heading"
+    },
+    {
+      "source": "E24; weights sum to1; all five component scores lie in[0,1]",
+      "text": "w_c = p_c/sum_k p_k, p_c in {1,...,5};  S_i = w_L L_i + w_B B_i + w_S P_i + w_A A_i + w_F F_i",
+      "type": "equation"
+    },
+    {
+      "source": "E24; Budget Suitability uses advertised monthly rent only",
+      "text": "B_i = clip(1 - r_i/B, 0, 1)",
+      "type": "equation"
+    },
+    {
+      "text": "Budget priority changes the relative weight, not hard eligibility. A listing at the maximum rent remains eligible but receives zero affordability headroom; an allowed over-budget listing also receives zero rather than a negative component. Optional minimum rent affects filtering, not this preference for lower rent. For BDT 9,000 maximum rent, advertised rents of 4,000,6,000,8,000,8,500 and 9,000 yield Budget scores 0.5556,0.3333,0.1111,0.0556 and 0 respectively. These are worked formula examples, not observations from a new tenant experiment. [E24]",
+      "type": "paragraph"
+    },
+    {
+      "source": "E24; P denotes Space Suitability, not probability",
+      "text": "P_i = (1/(1+max(0,beds_i-beds_min)) + 1/(1+max(0,baths_i-baths_min)) + g(a_i))/3",
+      "type": "equation"
+    },
+    {
+      "source": "E24; preferred-area branch",
+      "text": "g(a_i) = clip(1 - |a_i-a_pref|/(0.4 a_pref),0,1)",
+      "type": "equation"
+    },
+    {
+      "text": "Room components favor closeness to the stated minimum once the hard minimum is satisfied; they do not monotonically reward additional rooms. With no preferred area and no legacy size bounds, the area component is one. Two legacy bounds produce a triangular midpoint score, with exact equality handling for a zero-width interval; a single bound uses the implemented reciprocal excess-distance expression. These fallback semantics are preserved, not retrospectively optimized from outcomes. [E24]",
+      "type": "paragraph"
+    },
+    {
+      "source": "E24; must-have amenities were already enforced as hard constraints",
+      "text": "A_i = |nice_q intersection amenities_i|/|nice_q|, or1 when no nice-to-have is supplied",
+      "type": "equation"
+    },
+    {
+      "source": "E24,E30; use the stored assessment difference percentage, without fresh model inference",
+      "text": "delta_i = 100(r_i - rhat_i)/rhat_i;  F_i = clip(1 - |delta_i|/30,0,1)",
+      "type": "equation"
+    },
+    {
+      "text": "Rent Fairness is therefore symmetric model-agreement: both underpricing and overpricing beyond 30% produce zero. It is not a one-sided bargain score, a demographic fairness measure, or a calibrated probability that rent is reasonable. The admin assessment's plus/minus 15% price band is a policy tolerance, not a statistically estimated confidence interval. Prediction uncertainty is not explicitly propagated through this criterion. The formula is reported as implemented; absent independent market judgments, its ranking influence cannot validate its normative interpretation. [E24,E30]",
+      "type": "paragraph"
+    },
+    {
+      "source": "E24; rho=5 BDT/km in the frozen development configuration; advisory model, not measured fares",
+      "text": "EstimatedMonthlySpend_i = r_i + 2 rho sum_d(distance_id_km * travel_days_d)",
+      "type": "equation"
+    },
+    {
+      "text": "Transportation cost is excluded from Budget Suitability and is not a sixth WSM criterion. Location already values route duration, while monthly spend is a separately visible advisory total. When travel frequency is incomplete, the implementation preserves an unavailable travel-total state rather than inventing travel days or zero cost. The same amenities and structural preferences influence both retrieval and reranking, so component names do not imply statistical independence. Final ordering uses weighted utility, then similarity and the existing stable input tie behavior before display rounding. [E15,E24-E25]",
+      "type": "paragraph"
+    },
+    {
+      "key": "pipeline",
+      "type": "figure"
+    },
+    {
+      "level": 1,
+      "text": "5. Route Evidence and Quality Protocol",
+      "type": "heading"
+    },
+    {
+      "text": "Production routing and the original protocol reference OSRM [8], but the research measurements used here are ORS driving-car matrix outputs [7]. The local alternative's recorded gate had approximately 0.862 GiB available RAM against 3 GiB required, with separate access-precedence and worker-readiness blockers. ORS is therefore documented as a distinct provider-backed alternative rather than an OSRM completion. The amendment and QC choice remain candidates pending supervision. No new route request is made for this manuscript. [E12,E22,E28]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Saved acquisition preserves 30,000 physical routes and original logical mappings over 2,500 origins and 12 destinations. Twenty-seven successful HTTP responses contain 30,004 cells including four probes. Metadata identifies engine 9.10.0, graph date 2026-09-21 and provider-reported OSM date 2026-09-13. Response dimensions, coordinate direction, keys and scalar duration/distance exports were independently verified. Provider success is separated from scientific route quality; static road-model values are neither live traffic nor observed tenant travel. [E12-E16]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Provisional Policy B yields 27,283 accepted routes,2,481 accepted-with-caveat and 236 review-required routes. The latter comprise 228 long-snap pairs and eight provider-zero pairs. Destination-03's absent provider offset remains absent; a separately derived WGS 84 separation of 0.0325244 m plus a1 m rounding guard supports caveated metadata-aware classification. No positive time is fabricated for coincident snapped endpoints. The inherited 150 m trigger and 100/200/250 m alternatives are sensitivity choices, not thresholds optimized for favorable rankings. [E13-E14,E22]",
+      "type": "paragraph"
+    },
+    {
+      "caption": "Provisional QC sensitivity on the same 60 development profiles",
+      "headers": [
+        "Policy",
+        "Feasible pairs",
+        "Unknown pairs",
+        "Violations",
+        "Empty profiles"
+      ],
+      "rows": [
+        [
+          "A CONSERVATIVE",
+          "23848",
+          "4921",
+          "2559",
+          "10"
+        ],
+        [
+          "B METADATA AWARE",
+          "28545",
+          "223",
+          "2560",
+          "0"
+        ],
+        [
+          "C RELAXED 200",
+          "28713",
+          "27",
+          "2588",
+          "0"
+        ],
+        [
+          "C RELAXED 250",
+          "28725",
+          "15",
+          "2588",
+          "0"
+        ],
+        [
+          "C STRICT 100",
+          "28194",
+          "615",
+          "2519",
+          "0"
+        ],
+        [
+          "Z MODELED ZERO",
+          "28558",
+          "208",
+          "2562",
+          "0"
+        ]
+      ],
+      "source": "E13, E16; profile-listing pairs, not unique physical routes",
+      "type": "table"
+    },
+    {
+      "key": "qc_feasibility",
+      "type": "figure"
+    },
+    {
+      "level": 1,
+      "text": "6. Experimental Design",
+      "type": "heading"
+    },
+    {
+      "text": "The recommendation benchmark has 2,500 synthetic listings with frozen actual model assessments,200 tenant scenarios and 12 destinations. Model-derived synthetic asking rents are not independent rent-fairness ground truth. A grouped split allocates 60 development profiles from three need families and 140 final-held-out profiles from seven families. Input integrity is checked for all 200; ranking experiments here use only the 60 authorized development profiles. Family dependence precludes treating every profile as an independent market sample. [E15,E21-E22,E26]",
+      "type": "paragraph"
+    },
+    {
+      "text": "The seven timing/comparison methods are full hybrid, exact-cosine/ID KNN, matched-production-shortlist KNN, WSM over all resolved survivors, filter-order, area-first and sorted-ID seeded-random. The common universe is held fixed except in explicitly named interventions. Criterion removals rerank the same production shortlist with renormalized weights and an ID-tie-matched no-removal control. Additional arms disable KNN, remove maximum commute, remove the internal preferred-size component or use a separately named no-route/four-criterion adapter. [E15-E16,E20]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Robustness schedules include budget and preferred-size multipliers 0.95/1.05, valid single-priority changes, equal/reversed destination importance, K5/15 and zeroed structural embeddings. No-ops and inapplicable targets are excluded explicitly rather than counted as stability. Timing uses one warmup and three measured repetitions per method/profile, seed 42 counterbalanced ordering, one numerical thread and a resident prepared universe. Shared preparation, IO, network and database costs are outside those kernel timings; the no-route adapter is timed separately. [E15,E18-E19]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Primary computational endpoints are constraint and scalar invariants, deterministic ordering, candidate counts and reduction. Secondary endpoints are descriptive overlap/order changes and timing/memory. Independent relevance labels are absent, so NDCG, Precision, MAP, satisfaction and relevance-superiority inference are unavailable. Planned confirmatory statistics remain unexecuted; this manuscript reports no p-values, fabricated labels or inferred methodological approvals. [E15-E16,E22,E27]",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "7. Results",
+      "type": "heading"
+    },
+    {
+      "level": 2,
+      "text": "7.1 Validity and candidate generation",
+      "type": "heading"
+    },
+    {
+      "text": "All 2,500 frozen listings,200 profiles,12 destinations,2,500 assessment references and 30,000 route mappings pass the later strict research input contract. The original raw-filter suite retains 49/54 passing cases and five malformed-record counterexamples; a prospective boundary rejects all five before unchanged production predicates. The valid-input independent suite passes 27/27 and 388 regression tests pass. Sixty development output hashes remain identical after introducing the boundary. This establishes a research-ingestion repair, not a production predicate repair or public-API security claim. [E21,E33-E34]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Policy B produces 28,545 verified-feasible,223 uncertain and 2,560 modeled-violating development profile-listing pairs; their sum 31,328 is the hard-eligible total. Every profile has at least ten resolved survivors. KNN input counts range 143-1,249 with median 424, and output is ten throughout. Median reduction is 97.6415%, but relevant-item retention is not measurable without independent judgments. Comparator ID-tie boundaries differ from production in all 60 profiles, supporting use of the matched-shortlist control rather than attributing tie changes to WSM. [E13,E16-E17]",
+      "type": "paragraph"
+    },
+    {
+      "key": "candidate_reduction",
+      "type": "figure"
+    },
+    {
+      "level": 2,
+      "text": "7.2 Ablation and perturbation behavior",
+      "type": "heading"
+    },
+    {
+      "text": "Removing Location changes order in 60 profiles, Rent Fairness 57, Budget 51, Space 50 and Amenities 34 against the tie-matched no-removal reference. Candidate membership is fixed by the ten-item shortlist, so invariant membership does not show criterion irrelevance. Disabling KNN changes all 60 orders, removing maximum-commute constraints changes six, and removing preferred-size scoring changes 50. The 480 recorded ablation conditions are therefore computational interventions with distinct universes and meanings, not human-grounded utility effects. [E16,E20]",
+      "type": "paragraph"
+    },
+    {
+      "key": "ablations",
+      "type": "figure"
+    },
+    {
+      "text": "The 1,080 executed robustness records show order changes for 15/16 budget-minus/plus cases and 19/15 preferred-size-minus/plus cases. Equal/reversed destination weights change 29/34 profiles; K5/15 and structural-block-zeroed arms change all 60. Denominators for optional size and boundary-clipped priorities are condition-specific and retained in the complete supporting table. Neither high overlap nor high sensitivity alone establishes recommendation quality; stable rankings can preserve poor choices, while changes may be an appropriate response to altered preferences. [E16,E19]",
+      "type": "paragraph"
+    },
+    {
+      "level": 2,
+      "text": "7.3 Implementation-path timing",
+      "type": "heading"
+    },
+    {
+      "caption": "Warm prepared ranking-kernel timings; 180 measured runs per method",
+      "headers": [
+        "Method",
+        "Median ms",
+        "p90 ms",
+        "Runs"
+      ],
+      "rows": [
+        [
+          "AREA_FIRST",
+          "0.6477",
+          "1.6697",
+          "180"
+        ],
+        [
+          "FILTER",
+          "0.3698",
+          "1.0663",
+          "180"
+        ],
+        [
+          "HYBRID_V4",
+          "11.2619",
+          "27.0779",
+          "180"
+        ],
+        [
+          "KNN_ID_TIE",
+          "14.2021",
+          "36.8710",
+          "180"
+        ],
+        [
+          "KNN_MATCHED_SHORTLIST",
+          "10.5684",
+          "26.7733",
+          "180"
+        ],
+        [
+          "RANDOM_TRIAL0",
+          "0.2074",
+          "0.5783",
+          "180"
+        ],
+        [
+          "WSM_ALL_V4",
+          "2.9522",
+          "7.5972",
+          "180"
+        ]
+      ],
+      "source": "E15, E16, E18; shared preparation and IO excluded",
+      "type": "table"
+    },
+    {
+      "key": "runtime",
+      "type": "figure"
+    },
+    {
+      "text": "The full hybrid's median 11.2619 ms exceeds WSM-all 2.9522 ms on these prepared inputs. The hybrid additionally builds responses, explanations and affordability fields, while the all-survivor control performs direct scalar ranking; the KNN-ID adapter has different projection overhead. These measured paths do not isolate asymptotic algorithm costs. Accordingly, the 97.6415% candidate reduction is not interpreted as an observed speedup, scalability result or low end-to-end service latency. The study records 1,260 kernel repetitions,180 separate no-route adapter runs and about 473 MiB cumulative main-process peak for the original development execution. [E16,E18]",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "8. Discussion",
+      "type": "heading"
+    },
+    {
+      "text": "The results support inspectability: route-quality uncertainty, hard constraints and scalar aggregation can be independently reconstructed rather than hidden behind a final score. QC choices strongly affect which candidates can be scored. Criterion and tie controls likewise change observed rankings, showing why a recommendation experiment requires a fixed universe and fully specified ordering. These findings have methodological value even without a claim that the hybrid is the most relevant or fastest method. [E13,E15-E20]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Budget semantics illustrate the distinction between a requirement and a preference: a maximum-rent property can satisfy eligibility yet have zero affordability headroom. Rent Fairness illustrates a different construct issue: the symmetric score penalizes large underpricing as well as overpricing and has no uncertainty propagation. A high regression R-squared therefore cannot validate the meaning of fairness or a composite rank. Model-derived synthetic rents create further dependence and preclude self-validation of the criterion. [E08-E10,E24,E26,E30]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Candidate-relative normalization also means Location scores can change with inventory, while structural and amenity preferences affect both shortlist selection and reranking. Additive utility is an explicit compensatory assumption, not proof of independent criteria or an elicited utility scale. Future normative modifications would require prospective methodology decisions and fresh frozen versions, not retrospective tuning to more attractive development results. [E22,E24-E25]",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "9. Limitations, Ethics and Reproducibility",
+      "type": "heading"
+    },
+    {
+      "text": "Source observations are historical asking rents without a verified sampling frame, time labels or many potentially important dwelling attributes. Duplicate identity cannot be fully resolved. Global category-support and distribution-balanced split construction limit a purely prospective validation interpretation. Small high-rent, large-area and geographical subgroups have limited support. Production refit accuracy and calibrated prediction uncertainty are not established by the candidate test. [E01-E03,E08-E10,E23,E29]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Synthetic properties and profiles are not observations of tenant behavior or independently verified available homes. Approximate coordinates and long snaps limit spatial realism. ORS static driving-car outputs are not OSRM measurements, congestion estimates or public-transport access. The methodological approval required to substitute the routing provider and adopt Policy B is separate from successful acquisition. Hardware limitations explain the documented local gate, not the absence of independent human judgments or pending approvals. [E12-E14,E22,E26,E28]",
+      "type": "paragraph"
+    },
+    {
+      "text": "No human study, independent assessor consensus, statistical superiority or publication acceptance is claimed. A future relevance study should use blinded independent raters, an agreement/adjudication process and a defensible method-union/eligible candidate pool rather than WSM-derived pseudo-labels. Participant work requires appropriate ethical review and consent. The 140 final-held-out recommendation profiles remain locked by a separate hash-bound user/supervisor authorization gate; document preparation does not bypass it. [E22,E27]",
+      "type": "paragraph"
+    },
+    {
+      "text": "Reproducibility materials include source hashes, raw-provider provenance, frozen split definitions, exact candidate/production model identities, complete development condition records, verified prediction and subgroup tables, figure data and editable document sources. Drive and repository artifacts are reconciled without overwriting either history. Numerical replay and document generation do not deserialize models, retrain, change production code, query MongoDB or acquire routes. [E11-E22,E29]",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "10. Conclusion",
+      "type": "heading"
+    },
+    {
+      "text": "DhakaNest integrates explicit rental constraints, multiple destinations, stored rent prediction and transparent retrieval/reranking into an auditable framework. Historical model evidence supports validation-selected XGBoost prediction performance, while the development study establishes route/score consistency, substantial candidate compression and meaningful sensitivity to policies and criteria. The measured timing comparison does not establish a hybrid speed advantage. These bounded findings provide a defensible foundation for supervisor review and future authorized evaluation without equating engineering correctness with human relevance. Independent judgments, approved protocol choices and final-held-out testing remain distinct evidence requirements. [E07-E10,E12-E27]",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "Appendix A. Model and Training Evidence",
+      "type": "heading"
+    },
+    {
+      "caption": "Frozen candidate configurations and validation-based stopping",
+      "headers": [
+        "Algorithm",
+        "Search",
+        "Selected configuration"
+      ],
+      "rows": [
+        [
+          "Random Forest",
+          "15 sampled settings; five grouped folds",
+          "500 trees; max_depth=25; min_samples_split=10; min_samples_leaf=1; max_features=0.5; max_samples=None; bootstrap=True; log1p target"
+        ],
+        [
+          "XGBoost",
+          "18 sampled settings; five grouped folds",
+          "depth=7; learning_rate=0.06; min_child_weight=10; subsample=0.85; colsample_bytree=0.7; alpha=0; lambda=1; gamma=0; hist; log1p; best_iteration=467; 468 effective trees"
+        ],
+        [
+          "CatBoost",
+          "15 sampled settings; five grouped folds",
+          "depth=6; learning_rate=0.06; l2_leaf_reg=1; random_strength=2; bagging_temperature=0.5; border_count=254; log1p; best_iteration=807; 808 trees"
+        ]
+      ],
+      "source": "E04-E06; ml/exports/candidates/*/best_parameters.json and model_manifest.json; seed42",
+      "type": "table"
+    },
+    {
+      "key": "original_xgboost_log_target_learning_curve",
+      "type": "figure"
+    },
+    {
+      "key": "original_catboost_log_target_learning_curve",
+      "type": "figure"
+    },
+    {
+      "key": "feature_importance",
+      "type": "figure"
+    },
+    {
+      "key": "test_segments",
+      "type": "figure"
+    },
+    {
+      "level": 1,
+      "text": "Appendix B. Full Computational Sensitivity Schedule",
+      "type": "heading"
+    },
+    {
+      "caption": "All recorded perturbation conditions and applicable denominators",
+      "headers": [
+        "Condition",
+        "n",
+        "Order changes",
+        "Member changes",
+        "Mean Jaccard"
+      ],
+      "rows": [
+        [
+          "K_15",
+          "60",
+          "60",
+          "60",
+          "0.5865"
+        ],
+        [
+          "K_5",
+          "60",
+          "60",
+          "60",
+          "0.5000"
+        ],
+        [
+          "STRUCTURAL_BLOCK_ZEROED",
+          "60",
+          "60",
+          "60",
+          "0.2496"
+        ],
+        [
+          "budget_x0.95",
+          "60",
+          "15",
+          "4",
+          "0.9879"
+        ],
+        [
+          "budget_x1.05",
+          "60",
+          "16",
+          "0",
+          "1.0000"
+        ],
+        [
+          "destination_equal",
+          "60",
+          "29",
+          "0",
+          "1.0000"
+        ],
+        [
+          "destination_reverse",
+          "60",
+          "34",
+          "0",
+          "1.0000"
+        ],
+        [
+          "preferred_size_x0.95",
+          "60",
+          "19",
+          "0",
+          "1.0000"
+        ],
+        [
+          "preferred_size_x1.05",
+          "60",
+          "15",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_amenities_+1",
+          "60",
+          "20",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_amenities_-1",
+          "60",
+          "22",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_budget_+1",
+          "60",
+          "44",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_budget_-1",
+          "60",
+          "42",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_location_+1",
+          "20",
+          "11",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_location_-1",
+          "60",
+          "38",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_rent_fairness_+1",
+          "60",
+          "40",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_rent_fairness_-1",
+          "60",
+          "43",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_space_+1",
+          "40",
+          "15",
+          "0",
+          "1.0000"
+        ],
+        [
+          "priority_space_-1",
+          "60",
+          "31",
+          "0",
+          "1.0000"
+        ]
+      ],
+      "source": "E19; descriptive development outcomes only",
+      "type": "table"
+    },
+    {
+      "level": 1,
+      "text": "References",
+      "type": "heading"
+    },
+    {
+      "text": "[1] Venkatesh C, Oberoi H, Goyal A, Sikka N. RE-RecSys: An End-to-End system for recommending properties in Real-Estate domain. CODS-COMAD; 2024. doi:10.1145/3632410.3632487. https://arxiv.org/html/2404.16553v1",
+      "type": "paragraph"
+    },
+    {
+      "text": "[2] Gharahighehi A, Pliakos K, Vens C. Recommender Systems in the Real Estate Market: A Survey. Applied Sciences. 2021;11(16):7502. doi:10.3390/app 11167502. https://doi.org/10.3390/app11167502",
+      "type": "paragraph"
+    },
+    {
+      "text": "[3] Weng D, Zhu H, Bao J, Zheng Y, Wu Y. HomeFinder Revisited: Finding Ideal Homes with Reachability-Centric Multi-Criteria Decision Making. CHI; 2018. doi:10.1145/3173574.3173821. https://dwe.ng/pdf/reach.pdf",
+      "type": "paragraph"
+    },
+    {
+      "text": "[4] Breiman L. Random Forests. Machine Learning. 2001;45:5-32. doi:10.1023/A:1010933404324. https://www.stat.berkeley.edu/~breiman/randomforest2001.pdf",
+      "type": "paragraph"
+    },
+    {
+      "text": "[5] Chen T, Guestrin C. XGBoost: A Scalable Tree Boosting System. KDD; 2016:785-794. doi:10.1145/2939672.2939785. https://arxiv.org/abs/1603.02754",
+      "type": "paragraph"
+    },
+    {
+      "text": "[6] Prokhorenkova L, Gusev G, Vorobev A, Dorogush AV, Gulin A. CatBoost: Unbiased Boosting with Categorical Features. Advances in Neural Information Processing Systems 31; 2018. https://arxiv.org/abs/1706.09516",
+      "type": "paragraph"
+    },
+    {
+      "text": "[7] HeiGIT / GIScience. Openrouteservice Matrix Endpoint: API reference. Official documentation; accessed 5 November 2026. The frozen experiment identifies engine 9.10.0 independently of the current documentation version. https://giscience.github.io/openrouteservice/api-reference/endpoints/matrix/",
+      "type": "paragraph"
+    },
+    {
+      "text": "[8] Project OSRM. OSRM HTTP API: Table service and result objects. Version 5.x API documentation; accessed 5 November 2026. https://project-osrm.org/docs/v5.24.0/api/",
+      "type": "paragraph"
+    },
+    {
+      "text": "[9] Jannach D, Abdollahpouri H. A survey on multi-objective recommender systems. Frontiers in Big Data. 2023;6:1157899. doi:10.3389/fdata.2023.1157899. https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2023.1157899/full",
+      "type": "paragraph"
+    },
+    {
+      "text": "[10] Ihemelandu N, Ekstrand MD. Candidate Set Sampling for Evaluating Top-N Recommendation. IEEE/WIC WI-IAT; 2023. doi:10.1109/WI-IAT 59888.2023.00018. https://arxiv.org/abs/2309.11723",
+      "type": "paragraph"
+    },
+    {
+      "level": 1,
+      "text": "Evidence and Source Reference Index",
+      "type": "heading"
+    },
+    {
+      "text": "Evidence identifiers E01-E35 refer to the preserved files below, not to external bibliographic references. Full SHA-256 values, Drive URLs and reconciliation outcomes are supplied in source_to_claim_index.json and source_reconciliation.json. The source checkpoint predates authoring; the final integrity check compares those exact bytes.",
+      "type": "paragraph"
+    },
+    {
+      "caption": "Evidence locators for quantitative and implementation claims",
+      "headers": [
+        "ID / subject",
+        "Repository-relative evidence path"
+      ],
+      "rows": [
+        [
+          "E02: Cleaning and frozen split",
+          "ml/evidence/manifests/data_preparation_manifest.json"
+        ],
+        [
+          "E07: Validation-based winner selection",
+          "ml/evidence/manifests/winner_selection_manifest.json"
+        ],
+        [
+          "E08: Official tested XGBoost candidate",
+          "ml/evidence/metrics/xgboost_official_test_metrics.json"
+        ],
+        [
+          "E09: Frozen official-test prediction rows",
+          "ml/evidence/metrics/xgboost_official_test_predictions.csv"
+        ],
+        [
+          "E10: Production refit/export",
+          "ml/evidence/manifests/final_production_manifest.json"
+        ],
+        [
+          "E12: ORS genuine acquisition",
+          "research/results/ors_commute_acquisition_v2/acquisition_report.json"
+        ],
+        [
+          "E13: Six QC-policy scenarios",
+          "research/results/ors_qc_resolution_v1/qc_policy_comparison.json"
+        ],
+        [
+          "E16: Independent development-output verification",
+          "research/results/nohuman_stage2_development_delivery_v1/independent_verification.json"
+        ],
+        [
+          "E17: KNN measured candidate reduction",
+          "research/results/nohuman_stage2_development_v1/KNN_summary.json"
+        ],
+        [
+          "E18: Measured ranking-kernel times",
+          "research/results/nohuman_stage2_development_v1/efficiency_summary.json"
+        ],
+        [
+          "E19: Development robustness records",
+          "research/results/nohuman_stage2_development_v1/weight_and_robustness_results.json"
+        ],
+        [
+          "E20: Controlled ablation records",
+          "research/results/nohuman_stage2_development_v1/ablation_results.json"
+        ],
+        [
+          "E21: Stage2.1 contract/verification",
+          "research/results/nohuman_stage21_contract_v2/final_stage21_report.json"
+        ],
+        [
+          "E22: Held-out authorization and candidate freeze hashes",
+          "research/results/nohuman_stage21_contract_v2/heldout_readiness.json"
+        ],
+        [
+          "E23: Drive official-test rent subgroups",
+          "research/results/supervisor_documents_v1/readable_drive/xgboost_test_by_rent_range.csv.json"
+        ],
+        [
+          "E24: WSM implementation",
+          "backend/app/services/wsm_service.py"
+        ],
+        [
+          "E25: KNN feature/selection implementation",
+          "backend/app/services/property_knn_service.py"
+        ],
+        [
+          "E26: Synthetic benchmark provenance",
+          "research/datasets/benchmark_v1_1/dataset_manifest.json"
+        ]
+      ],
+      "source": "source_to_claim_index.json (full hashes supplied separately)",
+      "type": "table"
+    }
+  ],
+  "edition": "Supervisor review; no fabricated affiliation or publication claim",
+  "kind": "paper",
+  "scope": "Current verified evidence; heldout/protocol approvals not inferred",
+  "subtitle": "Historical Rent Modeling, Route-Quality Uncertainty and Computational Validation in Dhaka | Academic Manuscript for Supervisor Review",
+  "title": "DhakaNest: An Evidence-Audited Multi-Destination Rental Recommendation Framework"
+}

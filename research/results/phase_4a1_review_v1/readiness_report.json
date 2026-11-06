@@ -1,0 +1,79 @@
+{
+  "all_six_method_conditions_represented_per_profile": true,
+  "all_top_ten_nominations_covered": false,
+  "assessors_recruited": 0,
+  "base_assessments": 144,
+  "child_memory_separately_measured": {
+    "focused_tests": {
+      "available_bytes": 579739648,
+      "peak_working_bytes": 212242432,
+      "total_bytes": 8344559616,
+      "working_bytes": 204976128
+    },
+    "noncommute_regressions": {
+      "available_bytes": 715059200,
+      "peak_working_bytes": 261709824,
+      "total_bytes": 8344559616,
+      "working_bytes": 176271360
+    }
+  },
+  "collection_authorized": false,
+  "elapsed_seconds": 23.54700000002049,
+  "ethics_approved": false,
+  "families": 3,
+  "final_effectiveness_pool_frozen": false,
+  "held_out_evaluations": 0,
+  "human_judgments_created": 0,
+  "new_real_profile_rankings": 0,
+  "other_regression_process_peaks": "Not separately measured; no aggregate process-tree peak claim",
+  "parent_memory": {
+    "enforcement": "Polling between bounded per-profile allocations, not a hard cap",
+    "minimum_available_physical_bytes": 495337472,
+    "monitor_failure": null,
+    "peak_process_working_bytes": 198209536
+  },
+  "phase4b_blockers": [
+    "Responsible supervisor reviews draft scope, methods, sampling limitations and material versions",
+    "Institution determines and records ethics approval/exemption",
+    "Finalize informed consent, compensation, access/retention/withdrawal and repeat disclosure/debrief",
+    "Approve independent assessor allocation, prospective QC/agreement/missingness gates and workload",
+    "Freeze the approved usability materials and actual assessor-specific order mapping in a new authorized version",
+    "Separate explicit authorization for recruitment/collection; no automatic start"
+  ],
+  "phase_4a1_verdict": "PASS",
+  "preserved_files_verified": 171,
+  "production_changed": false,
+  "protocol_parent": "1.2.0-phase4-noroute DRAFT",
+  "ready_to_request_human_pilot_approval": true,
+  "relevance_coverage_known": false,
+  "repeat_inclusive_slots": 162,
+  "route_calculations": 0,
+  "scientific_limitations": [
+    "Only three mandatory-conflict rule types represented",
+    "Not all methods' top ten nominations covered",
+    "Two rent-boundary gaps are nonlocal (BDT 4000 and approximately 4500)",
+    "No known strong/weak relevance class coverage",
+    "Six eligible examples/profile cannot support final Top-10 superiority claims",
+    "Synthetic data, not real market evidence",
+    "Three development and seven held-out families",
+    "Commute experiment remains incomplete"
+  ],
+  "scope": "SUPERVISOR_REVIEW_AND_SMALL_USABILITY_PREPARATION_ONLY",
+  "single_primary_future_effectiveness_metric": "NDCG@10",
+  "small_export_sha256": "ac6b3999c63573177fe592dd8baeb0b8773520be63f1a8b6fe9eb1d65d1110c9",
+  "small_pairs": 48,
+  "small_pilot_effectiveness_comparison_permitted": false,
+  "small_pilot_policy": "NR_usability_sampling_v1",
+  "source397_sha256": "3295f4edac95a8d0875a8e9676bf11546ac486b4cc3e058cfe5327e8832d3627",
+  "source397_unchanged": true,
+  "statistical_scope": "Usability descriptives and pre-adjudication agreement after approval, not superiority. Preserve family-aware limitations for later effectiveness.",
+  "supervisor_approved": false,
+  "test_counts": {
+    "backend": 75,
+    "focused": 23,
+    "noncommute": 56,
+    "research": 20
+  },
+  "test_failures": 0,
+  "tracked_git_diff": "empty"
+}

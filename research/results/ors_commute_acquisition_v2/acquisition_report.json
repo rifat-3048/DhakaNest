@@ -1,0 +1,352 @@
+{
+  "api_key_worked": true,
+  "blocked_code": null,
+  "blocked_detail": null,
+  "commute_hypotheses_reactivated": false,
+  "durations_are_observed_traffic": false,
+  "elapsed_seconds": 69.18800000008196,
+  "endpoint": "https://api.heigit.org/openrouteservice/v2/matrix/driving-car",
+  "engines": {
+    "3ac2677a79f88dd0e11ed7d787b908df85251998efb11800123f02eb495f5373": {
+      "build_date": "2026-08-13T11:53:14Z",
+      "graph_date": "2026-09-21T10:31:27Z",
+      "osm_date": "2026-09-13T23:59:59Z",
+      "version": "9.10.0"
+    }
+  },
+  "genuine_provider_results_nonpending": 30000,
+  "http_responses_received": 27,
+  "input_integrity": {
+    "coordinates": 2512,
+    "destinations": 12,
+    "logical_pairs": 30000,
+    "origins": 2500,
+    "physical_routes": 30000,
+    "read_only": true,
+    "source_sha256": {
+      "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+      "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+    },
+    "statuses": {
+      "missing": 30000
+    }
+  },
+  "local_memory": {
+    "available_bytes": 1329541120,
+    "peak_working_bytes": 149118976,
+    "total_bytes": 8344559616,
+    "working_bytes": 128913408
+  },
+  "logical_keys": 30000,
+  "max_concurrency": 1,
+  "measurements_are_osrm": false,
+  "methodology_amendment_approved": false,
+  "physical_keys": 30000,
+  "preserved_files": 834,
+  "production_and_history_unchanged": true,
+  "profile": "driving-car",
+  "provider": "openrouteservice",
+  "provider_cells_in_validated_responses_including_probe": 30004,
+  "quota_usage": {
+    "account_total_usage": "Not independently observable; account may have other consumers",
+    "no_billing_or_upgrade": true,
+    "provider_quota_headers": [
+      {
+        "at_utc": "2026-11-04T05:34:32.850734+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:32 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "499",
+          "x-ratelimit-reset": "1793770472"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:34.902241+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:34 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "498",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:37.370783+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:36 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "497",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:39.236068+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:38 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "496",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:41.495143+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:41 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "495",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:43.564071+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:43 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "494",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:45.681077+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:45 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "493",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:47.862052+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:47 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "492",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:49.879707+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:49 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "491",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:52.076663+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:51 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "490",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:54.172624+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:53 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "489",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:56.217739+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:55 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "488",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:34:58.332172+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:34:57 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "487",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:00.484242+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:00 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "486",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:02.573898+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:02 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "485",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:04.646699+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:04 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "484",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:06.591638+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:06 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "483",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:08.975823+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:08 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "482",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:11.001022+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:10 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "481",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:13.047619+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:12 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "480",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:15.164205+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:14 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "479",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:17.280675+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:16 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "478",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:19.503844+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:19 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "477",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:21.673196+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:21 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "476",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:23.616425+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:23 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "475",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:26.460884+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:26 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "474",
+          "x-ratelimit-reset": "1793856872"
+        }
+      },
+      {
+        "at_utc": "2026-11-04T05:35:27.903599+00:00",
+        "headers": {
+          "content-type": "application/json;charset=UTF-8",
+          "date": "Wed, 04 Nov 2026 05:35:27 GMT",
+          "x-ratelimit-limit": "500",
+          "x-ratelimit-remaining": "473",
+          "x-ratelimit-reset": "1793856872"
+        }
+      }
+    ],
+    "published_defaults_not_account_entitlement": {
+      "matrix_daily": 500,
+      "matrix_per_minute": 40
+    },
+    "workflow_attempts_conservatively_counted": 27
+  },
+  "request_attempts_reserved": 27,
+  "status_counts": {
+    "API_ERROR": 0,
+    "COVERAGE_UNCERTAIN": 0,
+    "INVALID_RESPONSE": 0,
+    "PENDING": 0,
+    "PROVIDER_NO_ROUTE": 0,
+    "RATE_LIMITED": 0,
+    "SNAP_FAILURE": 0,
+    "SUCCESS": 30000
+  },
+  "successful_http_requests": 27,
+  "uncertainties": [
+    "Synthetic listing coordinates, not verified property locations",
+    "Provider-null does not prove physical impossibility",
+    "Cloud graph may change; provenance stored and mixed graphs blocked",
+    "Snapping offsets and zero metrics require research review",
+    "Original OSRM and non-commute artifacts are not replaced"
+  ],
+  "unique_successful_frozen_pairs": 30000,
+  "verdict": "PASS"
+}

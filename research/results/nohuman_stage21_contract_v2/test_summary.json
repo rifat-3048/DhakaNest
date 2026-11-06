@@ -1,0 +1,78 @@
+{
+  "executed": 388,
+  "failed": 0,
+  "scope": "New contract + Stage2 207-test baseline + additional ORS/noncommute/preassessment/consolidation regressions; unrelated Colab/native-build tests not rerun",
+  "suites": [
+    {
+      "child_memory": {
+        "available_bytes": 1008185344,
+        "peak_working_bytes": 214220800,
+        "total_bytes": 8344559616,
+        "working_bytes": 190988288
+      },
+      "modules": [
+        "research.nohuman_stage21.tests",
+        "research.nohuman_stage2.tests",
+        "research.nohuman_stage1.tests",
+        "research.ors_qc_resolution.tests",
+        "research.ors_integration.comparator_tests"
+      ],
+      "returncode": 0,
+      "seconds": 4.891000000061467,
+      "tests": 89
+    },
+    {
+      "child_memory": {
+        "available_bytes": 1023279104,
+        "peak_working_bytes": 176885760,
+        "total_bytes": 8344559616,
+        "working_bytes": 165580800
+      },
+      "modules": [
+        "research.tests.test_candidate_construction",
+        "research.tests.test_protocol_validation",
+        "research.tests.test_offline_fixture"
+      ],
+      "returncode": 0,
+      "seconds": 3.780999999959022,
+      "tests": 26
+    },
+    {
+      "child_memory": {
+        "available_bytes": 942510080,
+        "peak_working_bytes": 384471040,
+        "total_bytes": 8344559616,
+        "working_bytes": 241274880
+      },
+      "modules": [
+        "research.ors_integration.tests",
+        "research.noncommute.tests",
+        "research.consolidation.tests",
+        "research.preassessment.tests",
+        "research.noncommute.pilot_review.tests"
+      ],
+      "returncode": 0,
+      "seconds": 17.625,
+      "tests": 145
+    },
+    {
+      "child_memory": {
+        "available_bytes": 1020137472,
+        "peak_working_bytes": 175009792,
+        "total_bytes": 8344559616,
+        "working_bytes": 175009792
+      },
+      "modules": [
+        "tests.test_recommendation_part1",
+        "tests.test_recommendation_part2",
+        "tests.test_recommendation_part3",
+        "tests.test_recommendation_part4",
+        "tests.test_recommendation_part5",
+        "tests.test_recommendation_part7"
+      ],
+      "returncode": 0,
+      "seconds": 3.375,
+      "tests": 128
+    }
+  ]
+}

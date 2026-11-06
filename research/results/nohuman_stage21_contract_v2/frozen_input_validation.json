@@ -1,0 +1,31 @@
+{
+  "destinations": 12,
+  "duplicate_identifiers": 0,
+  "frozen_assessments": 2500,
+  "held_out_rankings": 0,
+  "input_canonical_sha256": {
+    "anchors": "3ecf6f17f8dbf825db104a6e7c9bed0251a63792cad5700bb9602230e26f5067",
+    "homes": "f2e9c079260a58ba7440768734182e1ae27143550e6abcc2c11b17583ad51356",
+    "profiles": "6adf378fd5174e27bc5ef0a8b567c469d879ef8905e81d08ba53cfe1a057b1b8",
+    "splits": "436db467c704f0d605af162057cc8a240888c457f0d4e3864dc48a0cd2d67aac"
+  },
+  "invalid_records": 0,
+  "limitation": "Bounds/reference validation is not independent address verification; synthetic homes are not real-market evidence",
+  "logical_mappings": 30000,
+  "memory": {
+    "available_bytes": 1137246208,
+    "peak_working_bytes": 401580032,
+    "total_bytes": 8344559616,
+    "working_bytes": 386187264
+  },
+  "missing_required_fields": 0,
+  "partitions": {
+    "development": 60,
+    "final_held_out": 140
+  },
+  "physical_routes": 30000,
+  "profiles": 200,
+  "properties": 2500,
+  "unsupported_values": 0,
+  "validation_seconds": 10.23499999998603
+}

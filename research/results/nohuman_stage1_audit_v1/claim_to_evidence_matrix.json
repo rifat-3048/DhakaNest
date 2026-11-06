@@ -1,0 +1,149 @@
+{
+  "claims": [
+    {
+      "claim": "2500 synthetic listings, 200 synthetic profiles, 12 anchors with original family split",
+      "id": "C01",
+      "limitations": "Not real tenant preferences, live properties or verified entrances",
+      "source_artifact": "research/datasets/benchmark_v1_1/dataset_manifest.json",
+      "source_sha256": "73f22971fded832e6a69518bc3fd1e1ce5f91770dd1e29e8f47cb669f758c70a",
+      "supervisor_approval_required_for_interpretation": false,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Frozen generation and hash validation",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "30000 genuine ORS driving-car pairs from 27 successful calls",
+      "id": "C02",
+      "limitations": "Not OSRM, real traffic, reverse trips or door-to-road observations",
+      "source_artifact": "research/results/ors_commute_acquisition_v2/acquisition_report.json",
+      "source_sha256": "f1d3b12336e7a5e68a892d701f1291bac70881ae4d57e2a7c0d5db44894642e9",
+      "supervisor_approval_required_for_interpretation": false,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Actual API receipt and scalar replay",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "Policy B proposes 27283 accepted + 2481 caveated +236 uncertain routes",
+      "id": "C03",
+      "limitations": "Proposed, not approved; unknown quality is not infeasibility",
+      "source_artifact": "research/results/ors_qc_resolution_v1/qc_policy_comparison.json",
+      "source_sha256": "848e0965b8a76ea88b1b5e7d02b2648b2f7d7336735f316bf15e183d9c1f4f49",
+      "supervisor_approval_required_for_interpretation": true,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Frozen six-scenario QC classification",
+      "verification_status": "VERIFIED_COUNTS_PROPOSED_POLICY"
+    },
+    {
+      "claim": "Destination03 derived coordinate-to-snap separation about0.0325244 m",
+      "id": "C04",
+      "limitations": "Not a restored ORS offset or actual road-access length",
+      "source_artifact": "research/results/ors_qc_resolution_v1/destination03_investigation.json",
+      "source_sha256": "1ffdafceca4149503b94afd583962a25d7c6f98af5ef4b76e43d85273794c401",
+      "supervisor_approval_required_for_interpretation": true,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Independent WGS84 inverse plus ODE validation",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "228 long-snap pairs and eight modeled-zero pairs remain under B review",
+      "id": "C05",
+      "limitations": "No fabricated access time or automatic exclusion/acceptance",
+      "source_artifact": "research/results/ors_qc_resolution_v1/route_quality_reconciliation.json",
+      "source_sha256": "56d37a7bdbdc80f30507e6469f45846bb5f5a13e806dc6ad846233d192f34a8b",
+      "supervisor_approval_required_for_interpretation": true,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Disjoint key reconciliation",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "Development B yields28545 verified and223 uncertain profile/listing candidates",
+      "id": "C06",
+      "limitations": "Conditional synthetic computational counts, not relevance or market availability",
+      "source_artifact": "research/results/ors_qc_resolution_v1/qc_policy_comparison.json",
+      "source_sha256": "848e0965b8a76ea88b1b5e7d02b2648b2f7d7336735f316bf15e183d9c1f4f49",
+      "supervisor_approval_required_for_interpretation": true,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "60-profile pure-function commute computation",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "Development QC alternatives change feasibility and rank composition",
+      "id": "C07",
+      "limitations": "Overlap is not correctness against independent relevance ground truth",
+      "source_artifact": "research/results/ors_qc_resolution_delivery_v1/postverification.json",
+      "source_sha256": "9445572893a88a043195b7aeb83926544e536d66f66f2c58ffb07215c2ed0b03",
+      "supervisor_approval_required_for_interpretation": false,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "360 development policy/profile runs and comparison",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "KNN-only ID ties required an explicit v1.1 correction",
+      "id": "C08",
+      "limitations": "End-to-end KNN contrast is not pure same-shortlist WSM effect",
+      "source_artifact": "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "source_sha256": "9d867ebd6a3e47285ff806f2ad2d2dda855a5e64cfde4ad8764b6d436683f3ed",
+      "supervisor_approval_required_for_interpretation": false,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Comparator exact-distance/ID audit",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "NR computational preparation exists separately, without collected judgments",
+      "id": "C09",
+      "limitations": "No Location criterion; prior NR held-out preparation does not unlock ORS",
+      "source_artifact": "research/results/prehuman_v1/readiness_report.json",
+      "source_sha256": "b27b187ad2498d64c1fc77f238f08d2e7cffaeb6442d17040bdbc5c0234dad0a",
+      "supervisor_approval_required_for_interpretation": false,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Four-criterion technical preparation and tests",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "Historical XGBoost candidate test metrics have saved independent targets/predictions",
+      "id": "C10",
+      "limitations": "Dataset asking-rent error only; not production-refit or current-market accuracy",
+      "source_artifact": "ml/evidence/metrics/xgboost_official_test_metrics.json",
+      "source_sha256": "964f9672243c13533717a93b7bd683469e5098da283ea58c0f9e812df6652633",
+      "supervisor_approval_required_for_interpretation": false,
+      "supporting_dataset": "Frozen official-test asking-rent split",
+      "supporting_experiment": "Stage1 metric/identity audit without model loading",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "Synthetic asking rents are model-derived multipliers, not independent rent-fairness truth",
+      "id": "C11",
+      "limitations": "Synthetic fairness agreement cannot validate market fairness",
+      "source_artifact": "research/datasets/benchmark_v1_1/assessment_validation.json",
+      "source_sha256": "eb7cf795d783811b94db65f8dd78534d9d5d43295649bfe7e76325253763ba7b",
+      "supervisor_approval_required_for_interpretation": false,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Frozen assessment provenance",
+      "verification_status": "VERIFIED_TECHNICAL"
+    },
+    {
+      "claim": "Earlier recommendation NDCG/precision claims lack current WSMv4 frozen validation",
+      "id": "C12",
+      "limitations": "Do not reuse eight-profile older metrics or model-score-derived labels as v4 effectiveness",
+      "source_artifact": "research/datasets/evidence_inventory.json",
+      "source_sha256": "7198586e9de7695972090c3a6f9f089e06de97ef7ea6c0d8120573973e384d99",
+      "supervisor_approval_required_for_interpretation": false,
+      "supporting_dataset": "benchmark_v1_1/ORS frozen overlays",
+      "supporting_experiment": "Phase0 evidence audit",
+      "verification_status": "UNSUPPORTED_FOR_CURRENT_RELEVANCE"
+    }
+  ],
+  "explicitly_excluded": [
+    "Proven user satisfaction",
+    "Validated recommendation relevance",
+    "Superior NDCG without independent labels",
+    "Real tenant preference accuracy",
+    "Real-traffic commute prediction accuracy",
+    "Current-market rent/fairness accuracy from own predictions",
+    "Support for original H1-H4 from invariants",
+    "H5 chance-reference support from raw overlap alone",
+    "Production-refit accuracy borrowed from different evaluated candidate"
+  ],
+  "hypothesis_success_from_computational_proxy": false,
+  "strongest_defensible_contribution": "Reproducible constraint-aware synthetic recommendation architecture with genuine frozen ORS road estimates, independent data/score audits and transparent computational sensitivity, without validated relevance or user benefit"
+}

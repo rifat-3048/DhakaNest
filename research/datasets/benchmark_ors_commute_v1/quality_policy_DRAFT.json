@@ -1,0 +1,12 @@
+{
+  "approved": false,
+  "engineering_subset": "ACCEPTED or ACCEPTED_WITH_CAVEAT only; unresolved is not infeasible",
+  "id": "ors_quality_draft_v1",
+  "missing_offset": "REVIEW_REQUIRED; valid snap location is not an invalid route, but offset remains unknown",
+  "primary_interpretation": "No confirmatory primary analysis authorized",
+  "review_threshold_meters": 150,
+  "sensitivity": "No threshold search; approve prospectively before confirmatory use",
+  "status": "DRAFT - SUPERVISOR APPROVAL PENDING",
+  "threshold_basis": "Existing acquisition review trigger; not optimized on candidate counts or held-out outcomes",
+  "zero_metric": "REVIEW_REQUIRED even if provider endpoints coincide; no door-to-road substitution"
+}

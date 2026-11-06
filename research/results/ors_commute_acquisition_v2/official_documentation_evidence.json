@@ -1,0 +1,45 @@
+{
+  "endpoint": "https://api.heigit.org/openrouteservice/v2/matrix/driving-car",
+  "free_plan": {
+    "access": "Official-domain indexed copy readable via search; direct requests currently return 403. Main /plans returns 404 during website outage.",
+    "account_specific_verified": false,
+    "published_standard_matrix_daily": 500,
+    "published_standard_matrix_per_minute": 40,
+    "url": "https://staging.openrouteservice.org/plans/"
+  },
+  "local_policy": {
+    "billing_or_upgrade": false,
+    "destinations": 12,
+    "interval_seconds": 2.1,
+    "max_attempts_in_24h": 90,
+    "max_retries": 2,
+    "origin_batch": 100,
+    "single_concurrent_request": true
+  },
+  "matrix": {
+    "finding": "Explicit zero-based sources/destinations; default all-to-all forbidden in this workflow; locations longitude/latitude; request both metrics; distance units m, duration seconds.",
+    "url": "https://giscience.github.io/openrouteservice/api-reference/endpoints/matrix/"
+  },
+  "matrix_restrictions": {
+    "access": "Official-domain indexed copy; direct 403 during website outage",
+    "dynamic_arguments_used": false,
+    "standard_max_combinations": 3500,
+    "url": "https://staging.openrouteservice.org/restrictions/",
+    "with_dynamic_arguments": 25
+  },
+  "migration": {
+    "finding": "Official team announcement replaces api.openrouteservice.org/v2/matrix with api.heigit.org/openrouteservice/v2/matrix; existing keys apply. Deprecated-host shutdown scheduled 2026-11-02 through 06.",
+    "url": "https://ask.openrouteservice.org/t/deprecating-api-openrouteservice-org-in-favour-of-api-heigit-org/7912/"
+  },
+  "profile": "driving-car",
+  "quota_migration": {
+    "finding": "Deprecated hostname quota was reduced; dashboard reflects new hostname. No use of deprecated quota as another allowance.",
+    "url": "https://ask.openrouteservice.org/t/reducing-the-quota-of-deprecated-api-api-openrouteservice-org/8013"
+  },
+  "quota_semantics": {
+    "finding": "Daily window resets after 24 hours from first use; daily exhaustion 403, minute limit 429; remaining/reset may be supplied in headers.",
+    "url": "https://giscience.github.io/openrouteservice/frequently-asked-questions"
+  },
+  "review_date_client": "2026-11-04",
+  "scope": "Published defaults are not proof of this account's remaining allowance; observe response headers/errors and apply stricter local limits."
+}

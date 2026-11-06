@@ -1,0 +1,5740 @@
+{
+  "binding": "914d25ffc008f64dee1a8d08feb0b8503ba7b818179f46a77ccd4148c85168a3",
+  "payload": {
+    "approval_pending": true,
+    "controlled_rankings_INTERNAL": {
+      "NR_AREA_FIRST_v1": [
+        "listing-ec4dcf76a6d9c44d47e5982a",
+        "listing-604997b0f2c2a3b8f4bc8a96",
+        "listing-887b349bf10af23b340056cb",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-23992fbceb4595a39011d63f",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-4a64f259e2c28de9df32f8d8",
+        "listing-698963811dd082686a3b3c58",
+        "listing-8ed92877ec9c26112fe60ada",
+        "listing-c071a1029a1435bad0077583"
+      ],
+      "NR_FILTER_v1": [
+        "listing-0c7082f33ecd89597d75a24c",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-1483cc52ca2377010084bd6a",
+        "listing-14ced8e72e212ebe4c6db5fe",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-21053426cc702249a3a33e7f",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-23992fbceb4595a39011d63f",
+        "listing-2c257e25fdc97754d5f2b67d",
+        "listing-38d9b2f869effaea41f91006"
+      ],
+      "NR_HYBRID_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_KNN_v1": [
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-7a6b35a2a496ba393cba6c34",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900"
+      ],
+      "NR_NO_AMENITIES_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_NO_RENT_FAIRNESS_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-c498f4531204086973df69f2",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_RANDOM_v1": [
+        "listing-ec4dcf76a6d9c44d47e5982a",
+        "listing-ac358fc0de2335bb5b90fd30",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-8ed92877ec9c26112fe60ada",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-df27b851b498b5f68a26435e",
+        "listing-45df74984e2cffc309155e20",
+        "listing-5594bedfb1ec2c8b42233b51",
+        "listing-c071a1029a1435bad0077583"
+      ],
+      "NR_WSM_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-3cd013fdcc85af570a6b0ddc",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-887b349bf10af23b340056cb",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-44a7a004b0c8191aa0e85527",
+        "listing-604997b0f2c2a3b8f4bc8a96",
+        "listing-3e7da0b81b6b3eea298b8090"
+      ]
+    },
+    "eligible_pool_ids": [
+      "listing-0c7082f33ecd89597d75a24c",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-1483cc52ca2377010084bd6a",
+      "listing-14ced8e72e212ebe4c6db5fe",
+      "listing-1dacb4e580bbe5971f93a092",
+      "listing-21053426cc702249a3a33e7f",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-23992fbceb4595a39011d63f",
+      "listing-2c257e25fdc97754d5f2b67d",
+      "listing-38d9b2f869effaea41f91006",
+      "listing-3981e2b2add8be28c0b07979",
+      "listing-3cd013fdcc85af570a6b0ddc",
+      "listing-3e7da0b81b6b3eea298b8090",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-44a7a004b0c8191aa0e85527",
+      "listing-45df74984e2cffc309155e20",
+      "listing-4a64f259e2c28de9df32f8d8",
+      "listing-5296126c6e2603c0377fa271",
+      "listing-52ae6327fe5e0ffbc93f0c7b",
+      "listing-5594bedfb1ec2c8b42233b51",
+      "listing-604997b0f2c2a3b8f4bc8a96",
+      "listing-62cb9b01924b0ab3fe983900",
+      "listing-698963811dd082686a3b3c58",
+      "listing-70cd0a52292c26c75dccc4cd",
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-7a6b35a2a496ba393cba6c34",
+      "listing-7b7ac9ef34ba4442ff16ad45",
+      "listing-887b349bf10af23b340056cb",
+      "listing-8ed92877ec9c26112fe60ada",
+      "listing-9f819ea912dc9e96ddafc770",
+      "listing-a9d6e8f9013817ada82dc8fc",
+      "listing-ab594c4916009fa056fed57b",
+      "listing-aba7dd47bd153fbbb6d03b50",
+      "listing-ac358fc0de2335bb5b90fd30",
+      "listing-acba5930fd4288f50755151e",
+      "listing-c071a1029a1435bad0077583",
+      "listing-c498f4531204086973df69f2",
+      "listing-c9eddd205e0e7d1f466f82d2",
+      "listing-cba834d6e3bea26ee51b1c93",
+      "listing-da36527e56db257a82b17ecc",
+      "listing-deb1c742d0a6fe9a0b5b3048",
+      "listing-df27b851b498b5f68a26435e",
+      "listing-e6657d6a6bb689653f8d7478",
+      "listing-ec4dcf76a6d9c44d47e5982a"
+    ],
+    "family": "student",
+    "human_labels": null,
+    "inventory_nominations_INTERNAL": {
+      "NR_AREA_FIRST_v1": [
+        "listing-ec4dcf76a6d9c44d47e5982a",
+        "listing-604997b0f2c2a3b8f4bc8a96",
+        "listing-887b349bf10af23b340056cb",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-23992fbceb4595a39011d63f",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-4a64f259e2c28de9df32f8d8",
+        "listing-698963811dd082686a3b3c58",
+        "listing-8ed92877ec9c26112fe60ada",
+        "listing-c071a1029a1435bad0077583"
+      ],
+      "NR_FILTER_v1": [
+        "listing-0c7082f33ecd89597d75a24c",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-1483cc52ca2377010084bd6a",
+        "listing-14ced8e72e212ebe4c6db5fe",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-21053426cc702249a3a33e7f",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-23992fbceb4595a39011d63f",
+        "listing-2c257e25fdc97754d5f2b67d",
+        "listing-38d9b2f869effaea41f91006"
+      ],
+      "NR_HYBRID_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_KNN_v1": [
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-7a6b35a2a496ba393cba6c34",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900"
+      ],
+      "NR_NO_AMENITIES_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-c498f4531204086973df69f2",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_NO_RENT_FAIRNESS_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-52ae6327fe5e0ffbc93f0c7b",
+        "listing-9f819ea912dc9e96ddafc770",
+        "listing-c498f4531204086973df69f2",
+        "listing-a9d6e8f9013817ada82dc8fc",
+        "listing-62cb9b01924b0ab3fe983900",
+        "listing-7a6b35a2a496ba393cba6c34"
+      ],
+      "NR_RANDOM_v1": [
+        "listing-c9eddd205e0e7d1f466f82d2",
+        "listing-7b7ac9ef34ba4442ff16ad45",
+        "listing-ec4dcf76a6d9c44d47e5982a",
+        "listing-3981e2b2add8be28c0b07979",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-45df74984e2cffc309155e20",
+        "listing-3e7da0b81b6b3eea298b8090",
+        "listing-cba834d6e3bea26ee51b1c93",
+        "listing-5594bedfb1ec2c8b42233b51",
+        "listing-a9d6e8f9013817ada82dc8fc"
+      ],
+      "NR_WSM_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-3cd013fdcc85af570a6b0ddc",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-887b349bf10af23b340056cb",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-44a7a004b0c8191aa0e85527",
+        "listing-604997b0f2c2a3b8f4bc8a96",
+        "listing-3e7da0b81b6b3eea298b8090"
+      ]
+    },
+    "listing_to_pair": {
+      "listing-00be8d5d41eaec62fef9be9a": "pair-6befad07c8451fdaafc17380",
+      "listing-022c356af0bbe3dc99c370b3": "pair-2b14896b4f9137fe15c258dc",
+      "listing-0c7082f33ecd89597d75a24c": "pair-936d8fe261fd811bd684da46",
+      "listing-0de8e290d1224c2df51917c8": "pair-b542469fc1e012b746a6a931",
+      "listing-1483cc52ca2377010084bd6a": "pair-8208396446acfa0e5b338db7",
+      "listing-14ced8e72e212ebe4c6db5fe": "pair-96d8b03a1b0d3543c76be528",
+      "listing-1dacb4e580bbe5971f93a092": "pair-e9bae022d62ee5c76c821213",
+      "listing-1ef6df30c21849072c8ae6c4": "pair-0dbf20f9ba58a81f112883d3",
+      "listing-21053426cc702249a3a33e7f": "pair-e2756b5fcdb4a0c0534b72a8",
+      "listing-21ce03376a485b37fa90d4b7": "pair-66d04e16cf2bc74aa6d1703d",
+      "listing-23992fbceb4595a39011d63f": "pair-a3fb28f31ac3a2cedaf8f803",
+      "listing-2c257e25fdc97754d5f2b67d": "pair-d2fafffb99d8998e064b0561",
+      "listing-38d9b2f869effaea41f91006": "pair-e764980d80698ed84bf40cdb",
+      "listing-3981e2b2add8be28c0b07979": "pair-8d8bc6001b27c3c0305abaec",
+      "listing-3cd013fdcc85af570a6b0ddc": "pair-f23952fd001b1dece5f6c6e9",
+      "listing-3e7da0b81b6b3eea298b8090": "pair-d37eefd53b0c00259fc0fd85",
+      "listing-3fb7030bc3723d1d4ac606d1": "pair-d5ece541bc022b5b4fc4619e",
+      "listing-44a7a004b0c8191aa0e85527": "pair-6a623f9899f680519841664e",
+      "listing-45df74984e2cffc309155e20": "pair-1cdd7f727b22556c579a7f84",
+      "listing-4a64f259e2c28de9df32f8d8": "pair-00c21d6117a55d733c76bc42",
+      "listing-5296126c6e2603c0377fa271": "pair-42602e3adc032a21fb317b59",
+      "listing-52ae6327fe5e0ffbc93f0c7b": "pair-741b7bafb7337003c7105205",
+      "listing-5594bedfb1ec2c8b42233b51": "pair-462dfcf186dda25af23cd758",
+      "listing-604997b0f2c2a3b8f4bc8a96": "pair-bcb6500a5d507421b2e64b1a",
+      "listing-62cb9b01924b0ab3fe983900": "pair-79766163e0d728f0997f6112",
+      "listing-698963811dd082686a3b3c58": "pair-7188f0bdb030ee773dc8b367",
+      "listing-70cd0a52292c26c75dccc4cd": "pair-5a34b7d3dbe66468630b2319",
+      "listing-77bceea8935b05f71dae0b2f": "pair-2d86a741bd58d3a2c0733574",
+      "listing-7a6b35a2a496ba393cba6c34": "pair-62d3ed524715363dde8ca60f",
+      "listing-7b7ac9ef34ba4442ff16ad45": "pair-909fb94758591b470a3007ec",
+      "listing-887b349bf10af23b340056cb": "pair-639e6f0fa7cd8652e1f6c2c7",
+      "listing-8ed92877ec9c26112fe60ada": "pair-652bee92f0171d090e020c18",
+      "listing-9f819ea912dc9e96ddafc770": "pair-362e2d92126413c35976bbce",
+      "listing-a9d6e8f9013817ada82dc8fc": "pair-9721c940297ee810b47ce64c",
+      "listing-ab594c4916009fa056fed57b": "pair-130e6b52940ea8fc2f439481",
+      "listing-aba7dd47bd153fbbb6d03b50": "pair-c78a3accbf4a6ca043e2bcab",
+      "listing-ac358fc0de2335bb5b90fd30": "pair-34600ab95774ee50c0c078ca",
+      "listing-acba5930fd4288f50755151e": "pair-9491da43ee9e3691b6ffed42",
+      "listing-c071a1029a1435bad0077583": "pair-1db9a8c6387cf0bb3a3e0d4f",
+      "listing-c498f4531204086973df69f2": "pair-bb6bd12b4d5d5480e53f3ca7",
+      "listing-c9eddd205e0e7d1f466f82d2": "pair-e958aece71a15597e86de844",
+      "listing-cba834d6e3bea26ee51b1c93": "pair-45f6fd60576c37b555795fe1",
+      "listing-da36527e56db257a82b17ecc": "pair-a0ddaf1aa7aca0d7c178ada1",
+      "listing-deb1c742d0a6fe9a0b5b3048": "pair-fade190bc61d2a130e4f2f02",
+      "listing-df27b851b498b5f68a26435e": "pair-61840fe2e8853a9f2917e0b9",
+      "listing-e6657d6a6bb689653f8d7478": "pair-914acd97274531bb21696c06",
+      "listing-ec4dcf76a6d9c44d47e5982a": "pair-f04d4734b50002c41a6c5ba0"
+    },
+    "nominations_complete": true,
+    "partition": "final_held_out",
+    "presentation_mapping_INTERNAL": [
+      {
+        "pair_id": "pair-a0ddaf1aa7aca0d7c178ada1",
+        "presentation_id": "presentation-22d1d881c9cdb5b6e00baf9b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e9bae022d62ee5c76c821213",
+        "presentation_id": "presentation-3e1190fdc624cea6d803edef",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-6a623f9899f680519841664e",
+        "presentation_id": "presentation-5f16b5f33b1e1b7a34e0c5f0",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-6befad07c8451fdaafc17380",
+        "presentation_id": "presentation-4f2f89adc89a4fd5f06026e4",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e958aece71a15597e86de844",
+        "presentation_id": "presentation-e3042acd13eda717c4fa8602",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-61840fe2e8853a9f2917e0b9",
+        "presentation_id": "presentation-5348b9623ffc5e8ea8cbcea9",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-66d04e16cf2bc74aa6d1703d",
+        "presentation_id": "presentation-66e2425f9924feed36ec7960",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9721c940297ee810b47ce64c",
+        "presentation_id": "presentation-1c63bcbde1a7943c6393a78b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-914acd97274531bb21696c06",
+        "presentation_id": "presentation-2b989550a4ca4f96e08ca766",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-bb6bd12b4d5d5480e53f3ca7",
+        "presentation_id": "presentation-e5f415a7423003a0cf38f5d9",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-652bee92f0171d090e020c18",
+        "presentation_id": "presentation-66194992a4243570f1e1a6a4",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-741b7bafb7337003c7105205",
+        "presentation_id": "presentation-b4ad95fa5159e28f62c17d6f",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e764980d80698ed84bf40cdb",
+        "presentation_id": "presentation-59aaa153b9cf63b9ff4c562a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f04d4734b50002c41a6c5ba0",
+        "presentation_id": "presentation-1f02121bd3b093e501ec9236",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-909fb94758591b470a3007ec",
+        "presentation_id": "presentation-654e4eb5ad5ca5cb9223fce3",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-a3fb28f31ac3a2cedaf8f803",
+        "presentation_id": "presentation-49fb95420947382c306b34dc",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-62d3ed524715363dde8ca60f",
+        "presentation_id": "presentation-33a0a55d94f0f9b4660e741a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-34600ab95774ee50c0c078ca",
+        "presentation_id": "presentation-4325bc53aaaface7906733ae",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-fade190bc61d2a130e4f2f02",
+        "presentation_id": "presentation-2f58cd9d4cf652aafab1be86",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-45f6fd60576c37b555795fe1",
+        "presentation_id": "presentation-58c8eea0efc4b7443b848fd9",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e2756b5fcdb4a0c0534b72a8",
+        "presentation_id": "presentation-dc90ef45a91afeead778fa27",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-8208396446acfa0e5b338db7",
+        "presentation_id": "presentation-2af81d2e5b8f24b8d9af3f33",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-936d8fe261fd811bd684da46",
+        "presentation_id": "presentation-117e357c84fcfad8a6d646f0",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-bcb6500a5d507421b2e64b1a",
+        "presentation_id": "presentation-c6d05ce75c3252febce7efed",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-2b14896b4f9137fe15c258dc",
+        "presentation_id": "presentation-3d2405b9c11284e807f9ec08",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-462dfcf186dda25af23cd758",
+        "presentation_id": "presentation-855e29dd56ced33c62ac3c3b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-1db9a8c6387cf0bb3a3e0d4f",
+        "presentation_id": "presentation-97d8c3433be678dd817a714d",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d37eefd53b0c00259fc0fd85",
+        "presentation_id": "presentation-deb15cfbf219876daa5aee2a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-79766163e0d728f0997f6112",
+        "presentation_id": "presentation-1314b1771e6f0f433c773b17",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9491da43ee9e3691b6ffed42",
+        "presentation_id": "presentation-fa8f9949fc91064ea852bbe2",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-8d8bc6001b27c3c0305abaec",
+        "presentation_id": "presentation-ea7bff9dbe8019f9ab74ea8a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-96d8b03a1b0d3543c76be528",
+        "presentation_id": "presentation-3e75c04c0f7379de299f2be0",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-5a34b7d3dbe66468630b2319",
+        "presentation_id": "presentation-ca9532013f95c926fe0056c1",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c78a3accbf4a6ca043e2bcab",
+        "presentation_id": "presentation-1fb8368baf878c3c8aff1741",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-00c21d6117a55d733c76bc42",
+        "presentation_id": "presentation-0e48640d29d5428d9fbed5cb",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-f23952fd001b1dece5f6c6e9",
+        "presentation_id": "presentation-d9331cdbe561bd1b66d0a1fb",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-639e6f0fa7cd8652e1f6c2c7",
+        "presentation_id": "presentation-5379ea3291f5a8e7f0fecc5c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-130e6b52940ea8fc2f439481",
+        "presentation_id": "presentation-9bdb5502aa6138c9d1090f27",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-2d86a741bd58d3a2c0733574",
+        "presentation_id": "presentation-367143a1b6642a018b7e2a81",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d2fafffb99d8998e064b0561",
+        "presentation_id": "presentation-8af1edeff94495e99335b7f1",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-42602e3adc032a21fb317b59",
+        "presentation_id": "presentation-1d1dd15a4080f04394675905",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-0dbf20f9ba58a81f112883d3",
+        "presentation_id": "presentation-cb6ee888c5bef75a7bc78b71",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d5ece541bc022b5b4fc4619e",
+        "presentation_id": "presentation-3d85df9da5dc712e1b99dde1",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-362e2d92126413c35976bbce",
+        "presentation_id": "presentation-955b13a5887b1d053bc446a7",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-7188f0bdb030ee773dc8b367",
+        "presentation_id": "presentation-23555f778bc8cbd90ef311e6",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-1cdd7f727b22556c579a7f84",
+        "presentation_id": "presentation-2f6bd69ff98a3e4b6b52feca",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-b542469fc1e012b746a6a931",
+        "presentation_id": "presentation-c5e53f1be6a365bbc8ea863e",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e764980d80698ed84bf40cdb",
+        "presentation_id": "presentation-56a73cf8a702b9c71505f440",
+        "repeat": true
+      }
+    ],
+    "presentation_preview": [
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 680.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-22d1d881c9cdb5b6e00baf9b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-3e1190fdc624cea6d803edef",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 435.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-5f16b5f33b1e1b7a34e0c5f0",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 1220.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "house"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-4f2f89adc89a4fd5f06026e4",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 440.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-e3042acd13eda717c4fa8602",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1100.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-5348b9623ffc5e8ea8cbcea9",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-66e2425f9924feed36ec7960",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-1c63bcbde1a7943c6393a78b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 470.0,
+          "asking_rent_bdt": 16500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-2b989550a4ca4f96e08ca766",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 525.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-e5f415a7423003a0cf38f5d9",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 500.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-66194992a4243570f1e1a6a4",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 645.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-b4ad95fa5159e28f62c17d6f",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Security Guard"
+          ],
+          "area_sqft": 600.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-59aaa153b9cf63b9ff4c562a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 930.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-1f02121bd3b093e501ec9236",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 600.0,
+          "asking_rent_bdt": 16500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-654e4eb5ad5ca5cb9223fce3",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 495.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-49fb95420947382c306b34dc",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 535.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-33a0a55d94f0f9b4660e741a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 420.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-4325bc53aaaface7906733ae",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 510.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-2f58cd9d4cf652aafab1be86",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 720.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-58c8eea0efc4b7443b848fd9",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 890.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-dc90ef45a91afeead778fa27",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Generator"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-2af81d2e5b8f24b8d9af3f33",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 675.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-117e357c84fcfad8a6d646f0",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Parking"
+          ],
+          "area_sqft": 765.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-c6d05ce75c3252febce7efed",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Generator",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1340.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 3,
+          "bedrooms": 3,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-3d2405b9c11284e807f9ec08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Rooftop Access"
+          ],
+          "area_sqft": 950.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-855e29dd56ced33c62ac3c3b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 605.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-97d8c3433be678dd817a714d",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-deb15cfbf219876daa5aee2a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 715.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-1314b1771e6f0f433c773b17",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 680.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-fa8f9949fc91064ea852bbe2",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 355.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-ea7bff9dbe8019f9ab74ea8a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 770.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banani",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Banani",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-3e75c04c0f7379de299f2be0",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-ca9532013f95c926fe0056c1",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-1fb8368baf878c3c8aff1741",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-0e48640d29d5428d9fbed5cb",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-d9331cdbe561bd1b66d0a1fb",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-5379ea3291f5a8e7f0fecc5c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 380.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-9bdb5502aa6138c9d1090f27",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-367143a1b6642a018b7e2a81",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 720.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-8af1edeff94495e99335b7f1",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 735.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-1d1dd15a4080f04394675905",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Generator"
+          ],
+          "area_sqft": 1840.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 4,
+          "bedrooms": 5,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-cb6ee888c5bef75a7bc78b71",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-3d85df9da5dc712e1b99dde1",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 16500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-955b13a5887b1d053bc446a7",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 515.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-23555f778bc8cbd90ef311e6",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 625.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-2f6bd69ff98a3e4b6b52feca",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 520.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-c5e53f1be6a365bbc8ea863e",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Security Guard"
+          ],
+          "area_sqft": 600.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "presentation_id": "presentation-56a73cf8a702b9c71505f440",
+        "task": "dwelling_suitability_without_commute"
+      }
+    ],
+    "profile_id": "tenant-01-08",
+    "records": [
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-4a64f259e2c28de9df32f8d8",
+        "pair_id": "pair-00c21d6117a55d733c76bc42",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Generator"
+          ],
+          "area_sqft": 1840.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 4,
+          "bedrooms": 5,
+          "broad_area": "Mirpur",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-1ef6df30c21849072c8ae6c4",
+        "pair_id": "pair-0dbf20f9ba58a81f112883d3",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 380.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-ab594c4916009fa056fed57b",
+        "pair_id": "pair-130e6b52940ea8fc2f439481",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 625.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-45df74984e2cffc309155e20",
+        "pair_id": "pair-1cdd7f727b22556c579a7f84",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 605.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-c071a1029a1435bad0077583",
+        "pair_id": "pair-1db9a8c6387cf0bb3a3e0d4f",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Generator",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1340.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 3,
+          "bedrooms": 3,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-022c356af0bbe3dc99c370b3",
+        "pair_id": "pair-2b14896b4f9137fe15c258dc",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-77bceea8935b05f71dae0b2f",
+        "pair_id": "pair-2d86a741bd58d3a2c0733574",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 420.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-ac358fc0de2335bb5b90fd30",
+        "pair_id": "pair-34600ab95774ee50c0c078ca",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 16500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-9f819ea912dc9e96ddafc770",
+        "pair_id": "pair-362e2d92126413c35976bbce",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 735.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-5296126c6e2603c0377fa271",
+        "pair_id": "pair-42602e3adc032a21fb317b59",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 720.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-cba834d6e3bea26ee51b1c93",
+        "pair_id": "pair-45f6fd60576c37b555795fe1",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Rooftop Access"
+          ],
+          "area_sqft": 950.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-5594bedfb1ec2c8b42233b51",
+        "pair_id": "pair-462dfcf186dda25af23cd758",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-70cd0a52292c26c75dccc4cd",
+        "pair_id": "pair-5a34b7d3dbe66468630b2319",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1100.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-df27b851b498b5f68a26435e",
+        "pair_id": "pair-61840fe2e8853a9f2917e0b9",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 535.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-7a6b35a2a496ba393cba6c34",
+        "pair_id": "pair-62d3ed524715363dde8ca60f",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-887b349bf10af23b340056cb",
+        "pair_id": "pair-639e6f0fa7cd8652e1f6c2c7",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 500.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-8ed92877ec9c26112fe60ada",
+        "pair_id": "pair-652bee92f0171d090e020c18",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-21ce03376a485b37fa90d4b7",
+        "pair_id": "pair-66d04e16cf2bc74aa6d1703d",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 435.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-44a7a004b0c8191aa0e85527",
+        "pair_id": "pair-6a623f9899f680519841664e",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 1220.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "house"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-00be8d5d41eaec62fef9be9a",
+        "pair_id": "pair-6befad07c8451fdaafc17380",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 515.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-698963811dd082686a3b3c58",
+        "pair_id": "pair-7188f0bdb030ee773dc8b367",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 645.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-52ae6327fe5e0ffbc93f0c7b",
+        "pair_id": "pair-741b7bafb7337003c7105205",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 715.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-62cb9b01924b0ab3fe983900",
+        "pair_id": "pair-79766163e0d728f0997f6112",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Generator"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-1483cc52ca2377010084bd6a",
+        "pair_id": "pair-8208396446acfa0e5b338db7",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 355.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-3981e2b2add8be28c0b07979",
+        "pair_id": "pair-8d8bc6001b27c3c0305abaec",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 600.0,
+          "asking_rent_bdt": 16500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-7b7ac9ef34ba4442ff16ad45",
+        "pair_id": "pair-909fb94758591b470a3007ec",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 470.0,
+          "asking_rent_bdt": 16500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-e6657d6a6bb689653f8d7478",
+        "pair_id": "pair-914acd97274531bb21696c06",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 675.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-0c7082f33ecd89597d75a24c",
+        "pair_id": "pair-936d8fe261fd811bd684da46",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 680.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-acba5930fd4288f50755151e",
+        "pair_id": "pair-9491da43ee9e3691b6ffed42",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Security Guard"
+          ],
+          "area_sqft": 770.0,
+          "asking_rent_bdt": 16000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banani",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Banani",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-14ced8e72e212ebe4c6db5fe",
+        "pair_id": "pair-96d8b03a1b0d3543c76be528",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-a9d6e8f9013817ada82dc8fc",
+        "pair_id": "pair-9721c940297ee810b47ce64c",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 680.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-da36527e56db257a82b17ecc",
+        "pair_id": "pair-a0ddaf1aa7aca0d7c178ada1",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 495.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-23992fbceb4595a39011d63f",
+        "pair_id": "pair-a3fb28f31ac3a2cedaf8f803",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 520.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-0de8e290d1224c2df51917c8",
+        "pair_id": "pair-b542469fc1e012b746a6a931",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 525.0,
+          "asking_rent_bdt": 17500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-c498f4531204086973df69f2",
+        "pair_id": "pair-bb6bd12b4d5d5480e53f3ca7",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Parking"
+          ],
+          "area_sqft": 765.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-604997b0f2c2a3b8f4bc8a96",
+        "pair_id": "pair-bcb6500a5d507421b2e64b1a",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-aba7dd47bd153fbbb6d03b50",
+        "pair_id": "pair-c78a3accbf4a6ca043e2bcab",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 720.0,
+          "asking_rent_bdt": 19000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-2c257e25fdc97754d5f2b67d",
+        "pair_id": "pair-d2fafffb99d8998e064b0561",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-3e7da0b81b6b3eea298b8090",
+        "pair_id": "pair-d37eefd53b0c00259fc0fd85",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-3fb7030bc3723d1d4ac606d1",
+        "pair_id": "pair-d5ece541bc022b5b4fc4619e",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 890.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-21053426cc702249a3a33e7f",
+        "pair_id": "pair-e2756b5fcdb4a0c0534b72a8",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Security Guard"
+          ],
+          "area_sqft": 600.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-38d9b2f869effaea41f91006",
+        "pair_id": "pair-e764980d80698ed84bf40cdb",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 440.0,
+          "asking_rent_bdt": 18000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-c9eddd205e0e7d1f466f82d2",
+        "pair_id": "pair-e958aece71a15597e86de844",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-1dacb4e580bbe5971f93a092",
+        "pair_id": "pair-e9bae022d62ee5c76c821213",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 930.0,
+          "asking_rent_bdt": 17000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-ec4dcf76a6d9c44d47e5982a",
+        "pair_id": "pair-f04d4734b50002c41a6c5ba0",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-3cd013fdcc85af570a6b0ddc",
+        "pair_id": "pair-f23952fd001b1dece5f6c6e9",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Khilgaon",
+          "micro_area": "Tilpapara"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 510.0,
+          "asking_rent_bdt": 18500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 18500.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 5,
+          "preferred_area_sqft": 650.0,
+          "property_types": [
+            "room",
+            "sublet"
+          ]
+        },
+        "listing_id": "listing-deb1c742d0a6fe9a0b5b3048",
+        "pair_id": "pair-fade190bc61d2a130e4f2f02",
+        "profile_id": "tenant-01-08",
+        "task": "dwelling_suitability_without_commute"
+      }
+    ]
+  },
+  "payload_sha256": "48ac0e4806af7ac33bd7f4e54f3bd13ebf6a788fd3d7bd29d3f0403ee861b9bd"
+}

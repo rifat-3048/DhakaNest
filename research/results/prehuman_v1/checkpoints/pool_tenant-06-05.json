@@ -1,0 +1,5340 @@
+{
+  "binding": "914d25ffc008f64dee1a8d08feb0b8503ba7b818179f46a77ccd4148c85168a3",
+  "payload": {
+    "approval_pending": true,
+    "controlled_rankings_INTERNAL": {
+      "NR_AREA_FIRST_v1": [
+        "listing-21053426cc702249a3a33e7f",
+        "listing-081f1b091dd293ee1f8f1f40",
+        "listing-183f20370ed5522546f50813",
+        "listing-1952d50e8b025369a03c01c2",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-3e7da0b81b6b3eea298b8090",
+        "listing-5127825cd802d8f78013b99f",
+        "listing-9ed6b7faa0c0ccb3f7e8601f",
+        "listing-be753cdd8ff54685bf9a6ed3"
+      ],
+      "NR_FILTER_v1": [
+        "listing-081f1b091dd293ee1f8f1f40",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-0ef07f6b0cc24d0441364c37",
+        "listing-1305d8a8b72e99d2beb99360",
+        "listing-1483cc52ca2377010084bd6a",
+        "listing-183f20370ed5522546f50813",
+        "listing-1952d50e8b025369a03c01c2",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-21053426cc702249a3a33e7f"
+      ],
+      "NR_HYBRID_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-aba7dd47bd153fbbb6d03b50",
+        "listing-dfcdc98ab120692a1b5f8a93",
+        "listing-7573ae8ffe4a17c7d16bf9c4"
+      ],
+      "NR_KNN_v1": [
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-7573ae8ffe4a17c7d16bf9c4",
+        "listing-dfcdc98ab120692a1b5f8a93",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-aba7dd47bd153fbbb6d03b50"
+      ],
+      "NR_NO_AMENITIES_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-aba7dd47bd153fbbb6d03b50",
+        "listing-dfcdc98ab120692a1b5f8a93",
+        "listing-7573ae8ffe4a17c7d16bf9c4"
+      ],
+      "NR_NO_RENT_FAIRNESS_v1": [
+        "listing-1c34ede618834fdd056672fb",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-dfcdc98ab120692a1b5f8a93",
+        "listing-aba7dd47bd153fbbb6d03b50",
+        "listing-7573ae8ffe4a17c7d16bf9c4",
+        "listing-21ce03376a485b37fa90d4b7"
+      ],
+      "NR_RANDOM_v1": [
+        "listing-be6f094d5be7ac1a3529cba5",
+        "listing-23992fbceb4595a39011d63f",
+        "listing-be753cdd8ff54685bf9a6ed3",
+        "listing-0ef07f6b0cc24d0441364c37",
+        "listing-081f1b091dd293ee1f8f1f40",
+        "listing-1305d8a8b72e99d2beb99360",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-7573ae8ffe4a17c7d16bf9c4",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-6d9413238ae36107e2d82356"
+      ],
+      "NR_WSM_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-3cd013fdcc85af570a6b0ddc",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-44a7a004b0c8191aa0e85527",
+        "listing-ee1c88baf4edf7505aa8c8fd",
+        "listing-b593f642d96bf5a9f6b9578f",
+        "listing-545c6dff2d683e4fdc413d8e"
+      ]
+    },
+    "eligible_pool_ids": [
+      "listing-081f1b091dd293ee1f8f1f40",
+      "listing-0de8e290d1224c2df51917c8",
+      "listing-0ef07f6b0cc24d0441364c37",
+      "listing-1305d8a8b72e99d2beb99360",
+      "listing-1483cc52ca2377010084bd6a",
+      "listing-183f20370ed5522546f50813",
+      "listing-1952d50e8b025369a03c01c2",
+      "listing-1c34ede618834fdd056672fb",
+      "listing-1dacb4e580bbe5971f93a092",
+      "listing-21053426cc702249a3a33e7f",
+      "listing-21ce03376a485b37fa90d4b7",
+      "listing-23992fbceb4595a39011d63f",
+      "listing-3981e2b2add8be28c0b07979",
+      "listing-3cd013fdcc85af570a6b0ddc",
+      "listing-3e7da0b81b6b3eea298b8090",
+      "listing-3fb7030bc3723d1d4ac606d1",
+      "listing-44a7a004b0c8191aa0e85527",
+      "listing-45df74984e2cffc309155e20",
+      "listing-5127825cd802d8f78013b99f",
+      "listing-545c6dff2d683e4fdc413d8e",
+      "listing-5594bedfb1ec2c8b42233b51",
+      "listing-67e8d95c9f22eaddcb24c6c8",
+      "listing-6d9413238ae36107e2d82356",
+      "listing-6f1ac91b46b10252bd2cbd30",
+      "listing-70cd0a52292c26c75dccc4cd",
+      "listing-7428dcfd7da4a3e5ae168290",
+      "listing-7573ae8ffe4a17c7d16bf9c4",
+      "listing-77bceea8935b05f71dae0b2f",
+      "listing-7f2316250cb79e6c3e05c8e8",
+      "listing-9ed6b7faa0c0ccb3f7e8601f",
+      "listing-a316d7b4628c3bcbee1201fa",
+      "listing-ab594c4916009fa056fed57b",
+      "listing-aba7dd47bd153fbbb6d03b50",
+      "listing-b593f642d96bf5a9f6b9578f",
+      "listing-be6f094d5be7ac1a3529cba5",
+      "listing-be753cdd8ff54685bf9a6ed3",
+      "listing-bfddc1cb50c1e8ca1d2ea47e",
+      "listing-d9d7826eefb94df74fca47b2",
+      "listing-de4058d9636cf1e8a2ca872d",
+      "listing-dfcdc98ab120692a1b5f8a93",
+      "listing-ee1c88baf4edf7505aa8c8fd"
+    ],
+    "family": "budget_constrained",
+    "human_labels": null,
+    "inventory_nominations_INTERNAL": {
+      "NR_AREA_FIRST_v1": [
+        "listing-21053426cc702249a3a33e7f",
+        "listing-081f1b091dd293ee1f8f1f40",
+        "listing-183f20370ed5522546f50813",
+        "listing-1952d50e8b025369a03c01c2",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-3e7da0b81b6b3eea298b8090",
+        "listing-5127825cd802d8f78013b99f",
+        "listing-9ed6b7faa0c0ccb3f7e8601f",
+        "listing-be753cdd8ff54685bf9a6ed3"
+      ],
+      "NR_FILTER_v1": [
+        "listing-081f1b091dd293ee1f8f1f40",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-0ef07f6b0cc24d0441364c37",
+        "listing-1305d8a8b72e99d2beb99360",
+        "listing-1483cc52ca2377010084bd6a",
+        "listing-183f20370ed5522546f50813",
+        "listing-1952d50e8b025369a03c01c2",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-1dacb4e580bbe5971f93a092",
+        "listing-21053426cc702249a3a33e7f"
+      ],
+      "NR_HYBRID_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-aba7dd47bd153fbbb6d03b50",
+        "listing-dfcdc98ab120692a1b5f8a93",
+        "listing-7573ae8ffe4a17c7d16bf9c4"
+      ],
+      "NR_KNN_v1": [
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-7573ae8ffe4a17c7d16bf9c4",
+        "listing-dfcdc98ab120692a1b5f8a93",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-aba7dd47bd153fbbb6d03b50"
+      ],
+      "NR_NO_AMENITIES_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-21ce03376a485b37fa90d4b7",
+        "listing-1c34ede618834fdd056672fb",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-aba7dd47bd153fbbb6d03b50",
+        "listing-dfcdc98ab120692a1b5f8a93",
+        "listing-7573ae8ffe4a17c7d16bf9c4"
+      ],
+      "NR_NO_RENT_FAIRNESS_v1": [
+        "listing-1c34ede618834fdd056672fb",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-a316d7b4628c3bcbee1201fa",
+        "listing-dfcdc98ab120692a1b5f8a93",
+        "listing-aba7dd47bd153fbbb6d03b50",
+        "listing-7573ae8ffe4a17c7d16bf9c4",
+        "listing-21ce03376a485b37fa90d4b7"
+      ],
+      "NR_RANDOM_v1": [
+        "listing-45df74984e2cffc309155e20",
+        "listing-5594bedfb1ec2c8b42233b51",
+        "listing-6f1ac91b46b10252bd2cbd30",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-5127825cd802d8f78013b99f",
+        "listing-1483cc52ca2377010084bd6a",
+        "listing-183f20370ed5522546f50813",
+        "listing-de4058d9636cf1e8a2ca872d",
+        "listing-ee1c88baf4edf7505aa8c8fd"
+      ],
+      "NR_WSM_v1": [
+        "listing-77bceea8935b05f71dae0b2f",
+        "listing-3fb7030bc3723d1d4ac606d1",
+        "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "listing-0de8e290d1224c2df51917c8",
+        "listing-3cd013fdcc85af570a6b0ddc",
+        "listing-70cd0a52292c26c75dccc4cd",
+        "listing-44a7a004b0c8191aa0e85527",
+        "listing-ee1c88baf4edf7505aa8c8fd",
+        "listing-b593f642d96bf5a9f6b9578f",
+        "listing-545c6dff2d683e4fdc413d8e"
+      ]
+    },
+    "listing_to_pair": {
+      "listing-015ff13eb03a1885f514fe3c": "pair-dd367587907ed41830b04d08",
+      "listing-01f9e00b68731f5cb9f8dbde": "pair-c947c229e3c1be55cb6acdef",
+      "listing-06c871653c6588d0ac1b8f86": "pair-16b76e2ac4215c2814bd573f",
+      "listing-081f1b091dd293ee1f8f1f40": "pair-2be595c8a5925308a3e258ab",
+      "listing-0de8e290d1224c2df51917c8": "pair-10c703c6e2ff8f4f35ffcb4c",
+      "listing-0ef07f6b0cc24d0441364c37": "pair-4d70839732353c7210aa83a6",
+      "listing-1305d8a8b72e99d2beb99360": "pair-69e84243d0534dfb0ea687ec",
+      "listing-1483cc52ca2377010084bd6a": "pair-16a33881a0fbe87ab834aaf4",
+      "listing-183f20370ed5522546f50813": "pair-96e1880894b4390ea2c315dc",
+      "listing-1952d50e8b025369a03c01c2": "pair-92a6270150f7176bd586bab5",
+      "listing-1c34ede618834fdd056672fb": "pair-5edc548a8933c57d0ba8456c",
+      "listing-1dacb4e580bbe5971f93a092": "pair-6634bc99729a7d3743364ea9",
+      "listing-21053426cc702249a3a33e7f": "pair-583fadc437c9fae9f3d162a2",
+      "listing-21ce03376a485b37fa90d4b7": "pair-fd4c64e62dfe34baffe76d21",
+      "listing-23992fbceb4595a39011d63f": "pair-9b5be5b9518cccf918636a03",
+      "listing-3981e2b2add8be28c0b07979": "pair-3abe6e10f25d283d7109d593",
+      "listing-3cd013fdcc85af570a6b0ddc": "pair-5a9389ec8b1f62711cee0836",
+      "listing-3e7da0b81b6b3eea298b8090": "pair-3c5f448dac8aa20b220e4b23",
+      "listing-3fb7030bc3723d1d4ac606d1": "pair-e52d3929323d739ca310ae21",
+      "listing-44a7a004b0c8191aa0e85527": "pair-a6369a297860bde180e40659",
+      "listing-45df74984e2cffc309155e20": "pair-70e5e7b3a32d0873b5341103",
+      "listing-5127825cd802d8f78013b99f": "pair-be9465aa9c6be91b8d8d29d4",
+      "listing-545c6dff2d683e4fdc413d8e": "pair-4041e2f021eb87130d4a2fe2",
+      "listing-5594bedfb1ec2c8b42233b51": "pair-fee549acf14436e848611248",
+      "listing-67e8d95c9f22eaddcb24c6c8": "pair-bea2558b4e063075c5f8a1df",
+      "listing-6d9413238ae36107e2d82356": "pair-cbaa9a0bb86432422a17c494",
+      "listing-6f1ac91b46b10252bd2cbd30": "pair-bcfcb183c416b267e0e16bd3",
+      "listing-70cd0a52292c26c75dccc4cd": "pair-93027dad342a9bb0adf88440",
+      "listing-7428dcfd7da4a3e5ae168290": "pair-7aed9d0b8f5e0082bc6cb4f4",
+      "listing-7573ae8ffe4a17c7d16bf9c4": "pair-d861b7dd349e950aff68db34",
+      "listing-77bceea8935b05f71dae0b2f": "pair-0e0e40dd8b486181433ee912",
+      "listing-7f2316250cb79e6c3e05c8e8": "pair-c3b44a371614b1dc1c6f692d",
+      "listing-9ed6b7faa0c0ccb3f7e8601f": "pair-7d1e8b7353c6a1ed35ca11f4",
+      "listing-a316d7b4628c3bcbee1201fa": "pair-109ef4025db045963b2f15ef",
+      "listing-ab594c4916009fa056fed57b": "pair-93828323dad2c520f1fcbf48",
+      "listing-aba7dd47bd153fbbb6d03b50": "pair-1c6e7ff579107f817496fa99",
+      "listing-b593f642d96bf5a9f6b9578f": "pair-9bef8312ab5d00545629bf12",
+      "listing-be6f094d5be7ac1a3529cba5": "pair-352b7aa0a3eb7dd0f0ca1dec",
+      "listing-be753cdd8ff54685bf9a6ed3": "pair-20c9c4fe15bd63e24c7f2af2",
+      "listing-bfddc1cb50c1e8ca1d2ea47e": "pair-e4112d7648e75164c40c3264",
+      "listing-d9d7826eefb94df74fca47b2": "pair-54b4c2ef74590987d5ef51ba",
+      "listing-de4058d9636cf1e8a2ca872d": "pair-7e9e6aa55f421f5394727486",
+      "listing-dfcdc98ab120692a1b5f8a93": "pair-1c944a5a082c20f48ef49804",
+      "listing-ee1c88baf4edf7505aa8c8fd": "pair-2add20e742141cf6dadf4162"
+    },
+    "nominations_complete": true,
+    "partition": "final_held_out",
+    "presentation_mapping_INTERNAL": [
+      {
+        "pair_id": "pair-5edc548a8933c57d0ba8456c",
+        "presentation_id": "presentation-a0da370d3295320a4e060f1c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-3c5f448dac8aa20b220e4b23",
+        "presentation_id": "presentation-d6c6d220b6259dd0516aa92e",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-20c9c4fe15bd63e24c7f2af2",
+        "presentation_id": "presentation-a7806bb6721a165801352f54",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-1c944a5a082c20f48ef49804",
+        "presentation_id": "presentation-a15a2c300af5a48a550e404e",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-2be595c8a5925308a3e258ab",
+        "presentation_id": "presentation-1280e858b77a6ad405419c9b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-4041e2f021eb87130d4a2fe2",
+        "presentation_id": "presentation-6432f8196d51d286c53a1240",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-93027dad342a9bb0adf88440",
+        "presentation_id": "presentation-7848dc936db51f68be5434bb",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-fee549acf14436e848611248",
+        "presentation_id": "presentation-dd20a6177831c8f60d220755",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-6634bc99729a7d3743364ea9",
+        "presentation_id": "presentation-f7915b7622a082b731925f73",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-54b4c2ef74590987d5ef51ba",
+        "presentation_id": "presentation-71fc63678bd4ae12d31d67ff",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-be9465aa9c6be91b8d8d29d4",
+        "presentation_id": "presentation-ed48be192ead28d3b7d9cfe0",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-7aed9d0b8f5e0082bc6cb4f4",
+        "presentation_id": "presentation-ce9b63e0bb8b5409cb39102a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-4d70839732353c7210aa83a6",
+        "presentation_id": "presentation-ab3f6c886eb3283e9b9e7b23",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-7e9e6aa55f421f5394727486",
+        "presentation_id": "presentation-9d89609ff27ab07b760bab01",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-92a6270150f7176bd586bab5",
+        "presentation_id": "presentation-bbbe297b2d868a7100e87b6d",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-70e5e7b3a32d0873b5341103",
+        "presentation_id": "presentation-7851474530fe3481f5584da0",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-cbaa9a0bb86432422a17c494",
+        "presentation_id": "presentation-5173cf36b358ee7ded9d2423",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-3abe6e10f25d283d7109d593",
+        "presentation_id": "presentation-b6e192be169090421c3a53e0",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-fd4c64e62dfe34baffe76d21",
+        "presentation_id": "presentation-04aaad01ccc1a6c5c3cdb8c5",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-0e0e40dd8b486181433ee912",
+        "presentation_id": "presentation-1fb8e8e7dede76cadea2d7b2",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-16b76e2ac4215c2814bd573f",
+        "presentation_id": "presentation-be2781474524628e8cbc31b8",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9b5be5b9518cccf918636a03",
+        "presentation_id": "presentation-9dd2a4c3ef959d3ff0c32a5a",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c947c229e3c1be55cb6acdef",
+        "presentation_id": "presentation-0c3f98b562b351283c4f4b7b",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-9bef8312ab5d00545629bf12",
+        "presentation_id": "presentation-8e204ad28f54e9049cc321bc",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-16a33881a0fbe87ab834aaf4",
+        "presentation_id": "presentation-f62437a65a825c58275051ff",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-5a9389ec8b1f62711cee0836",
+        "presentation_id": "presentation-85c83909d97076dce04b3328",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-93828323dad2c520f1fcbf48",
+        "presentation_id": "presentation-a39d4f85614a8da8a898bf8c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-69e84243d0534dfb0ea687ec",
+        "presentation_id": "presentation-f05bb7c1c922f56c413d1f1c",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-352b7aa0a3eb7dd0f0ca1dec",
+        "presentation_id": "presentation-4afa5100b2b5a15c4fef20b7",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-bea2558b4e063075c5f8a1df",
+        "presentation_id": "presentation-061586ef4bff36404da619bc",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-a6369a297860bde180e40659",
+        "presentation_id": "presentation-b7295de496d35944c7ebbf06",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e52d3929323d739ca310ae21",
+        "presentation_id": "presentation-77c98c9156b10e861b44e695",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-d861b7dd349e950aff68db34",
+        "presentation_id": "presentation-4abc4aadc8aa3dfbd1d44ea6",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-583fadc437c9fae9f3d162a2",
+        "presentation_id": "presentation-75c69dadd42ab9efbb2aee49",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-1c6e7ff579107f817496fa99",
+        "presentation_id": "presentation-fc66c8f3df51e1b7730c3836",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-bcfcb183c416b267e0e16bd3",
+        "presentation_id": "presentation-8dfb79208211b0de1d4ee843",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-dd367587907ed41830b04d08",
+        "presentation_id": "presentation-08629e406efb667bc75f5557",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-2add20e742141cf6dadf4162",
+        "presentation_id": "presentation-e78c9c32bebf3c72ef97908d",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-109ef4025db045963b2f15ef",
+        "presentation_id": "presentation-2d9c2908bf5d552b7388b45f",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-e4112d7648e75164c40c3264",
+        "presentation_id": "presentation-7e3c88ab3bef2f83d96a1aab",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-c3b44a371614b1dc1c6f692d",
+        "presentation_id": "presentation-f870e910534e113f47460c4e",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-96e1880894b4390ea2c315dc",
+        "presentation_id": "presentation-de3a242983d5aa2d006537fb",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-10c703c6e2ff8f4f35ffcb4c",
+        "presentation_id": "presentation-febd673e578b5765ccf651b6",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-7d1e8b7353c6a1ed35ca11f4",
+        "presentation_id": "presentation-b587ebc70b6294fdfa909f4e",
+        "repeat": false
+      },
+      {
+        "pair_id": "pair-cbaa9a0bb86432422a17c494",
+        "presentation_id": "presentation-16ae11af3eef552741db55a8",
+        "repeat": true
+      }
+    ],
+    "presentation_preview": [
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Parking"
+          ],
+          "area_sqft": 610.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-a0da370d3295320a4e060f1c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-d6c6d220b6259dd0516aa92e",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 640.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-a7806bb6721a165801352f54",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 595.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-a15a2c300af5a48a550e404e",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 745.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-1280e858b77a6ad405419c9b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-6432f8196d51d286c53a1240",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-7848dc936db51f68be5434bb",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Rooftop Access"
+          ],
+          "area_sqft": 950.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-dd20a6177831c8f60d220755",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-f7915b7622a082b731925f73",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1015.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-71fc63678bd4ae12d31d67ff",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 1030.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-ed48be192ead28d3b7d9cfe0",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banani",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Banani",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-ce9b63e0bb8b5409cb39102a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 595.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-ab3f6c886eb3283e9b9e7b23",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 1040.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-9d89609ff27ab07b760bab01",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Generator"
+          ],
+          "area_sqft": 625.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-bbbe297b2d868a7100e87b6d",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 625.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-7851474530fe3481f5584da0",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Generator"
+          ],
+          "area_sqft": 935.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-5173cf36b358ee7ded9d2423",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 355.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-b6e192be169090421c3a53e0",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-04aaad01ccc1a6c5c3cdb8c5",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-1fb8e8e7dede76cadea2d7b2",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Lift"
+          ],
+          "area_sqft": 765.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-be2781474524628e8cbc31b8",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 495.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-9dd2a4c3ef959d3ff0c32a5a",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 590.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-0c3f98b562b351283c4f4b7b",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 660.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-8e204ad28f54e9049cc321bc",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Generator"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-f62437a65a825c58275051ff",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-85c83909d97076dce04b3328",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 380.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-a39d4f85614a8da8a898bf8c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Generator",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-f05bb7c1c922f56c413d1f1c",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 565.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-4afa5100b2b5a15c4fef20b7",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 525.0,
+          "asking_rent_bdt": 9000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-061586ef4bff36404da619bc",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 435.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-b7295de496d35944c7ebbf06",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-77c98c9156b10e861b44e695",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-4abc4aadc8aa3dfbd1d44ea6",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 890.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-75c69dadd42ab9efbb2aee49",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-fc66c8f3df51e1b7730c3836",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-8dfb79208211b0de1d4ee843",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 1045.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-08629e406efb667bc75f5557",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 665.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-e78c9c32bebf3c72ef97908d",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Lift"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-2d9c2908bf5d552b7388b45f",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 645.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-7e3c88ab3bef2f83d96a1aab",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift"
+          ],
+          "area_sqft": 755.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-f870e910534e113f47460c4e",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Parking"
+          ],
+          "area_sqft": 785.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-de3a242983d5aa2d006537fb",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 520.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-febd673e578b5765ccf651b6",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-b587ebc70b6294fdfa909f4e",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Generator"
+          ],
+          "area_sqft": 935.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "presentation_id": "presentation-16ae11af3eef552741db55a8",
+        "task": "dwelling_suitability_without_commute"
+      }
+    ],
+    "profile_id": "tenant-06-05",
+    "records": [
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-77bceea8935b05f71dae0b2f",
+        "pair_id": "pair-0e0e40dd8b486181433ee912",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Lift"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-a316d7b4628c3bcbee1201fa",
+        "pair_id": "pair-109ef4025db045963b2f15ef",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 520.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-0de8e290d1224c2df51917c8",
+        "pair_id": "pair-10c703c6e2ff8f4f35ffcb4c",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Generator"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-1483cc52ca2377010084bd6a",
+        "pair_id": "pair-16a33881a0fbe87ab834aaf4",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Lift"
+          ],
+          "area_sqft": 765.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Banasree",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Block D",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-06c871653c6588d0ac1b8f86",
+        "pair_id": "pair-16b76e2ac4215c2814bd573f",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 12500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-aba7dd47bd153fbbb6d03b50",
+        "pair_id": "pair-1c6e7ff579107f817496fa99",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 595.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-dfcdc98ab120692a1b5f8a93",
+        "pair_id": "pair-1c944a5a082c20f48ef49804",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 640.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-be753cdd8ff54685bf9a6ed3",
+        "pair_id": "pair-20c9c4fe15bd63e24c7f2af2",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 665.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-ee1c88baf4edf7505aa8c8fd",
+        "pair_id": "pair-2add20e742141cf6dadf4162",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 745.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-081f1b091dd293ee1f8f1f40",
+        "pair_id": "pair-2be595c8a5925308a3e258ab",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 565.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-be6f094d5be7ac1a3529cba5",
+        "pair_id": "pair-352b7aa0a3eb7dd0f0ca1dec",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 355.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Dhanmondi",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Dhanmondi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-3981e2b2add8be28c0b07979",
+        "pair_id": "pair-3abe6e10f25d283d7109d593",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-3e7da0b81b6b3eea298b8090",
+        "pair_id": "pair-3c5f448dac8aa20b220e4b23",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 650.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-545c6dff2d683e4fdc413d8e",
+        "pair_id": "pair-4041e2f021eb87130d4a2fe2",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 595.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Motijheel",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Naya Paltan",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-0ef07f6b0cc24d0441364c37",
+        "pair_id": "pair-4d70839732353c7210aa83a6",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 1015.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-d9d7826eefb94df74fca47b2",
+        "pair_id": "pair-54b4c2ef74590987d5ef51ba",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 890.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-21053426cc702249a3a33e7f",
+        "pair_id": "pair-583fadc437c9fae9f3d162a2",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 560.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-3cd013fdcc85af570a6b0ddc",
+        "pair_id": "pair-5a9389ec8b1f62711cee0836",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Parking"
+          ],
+          "area_sqft": 610.0,
+          "asking_rent_bdt": 8500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-1c34ede618834fdd056672fb",
+        "pair_id": "pair-5edc548a8933c57d0ba8456c",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift",
+            "Rooftop Access"
+          ],
+          "area_sqft": 555.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-1dacb4e580bbe5971f93a092",
+        "pair_id": "pair-6634bc99729a7d3743364ea9",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Generator",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 12000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Lalmatia",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Lalmatia",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-1305d8a8b72e99d2beb99360",
+        "pair_id": "pair-69e84243d0534dfb0ea687ec",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Generator",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 625.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-45df74984e2cffc309155e20",
+        "pair_id": "pair-70e5e7b3a32d0873b5341103",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banani",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Banani",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-7428dcfd7da4a3e5ae168290",
+        "pair_id": "pair-7aed9d0b8f5e0082bc6cb4f4",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-9ed6b7faa0c0ccb3f7e8601f",
+        "pair_id": "pair-7d1e8b7353c6a1ed35ca11f4",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 1040.0,
+          "asking_rent_bdt": 14000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-de4058d9636cf1e8a2ca872d",
+        "pair_id": "pair-7e9e6aa55f421f5394727486",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Generator"
+          ],
+          "area_sqft": 625.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-1952d50e8b025369a03c01c2",
+        "pair_id": "pair-92a6270150f7176bd586bab5",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 630.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-70cd0a52292c26c75dccc4cd",
+        "pair_id": "pair-93027dad342a9bb0adf88440",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Gas Connection"
+          ],
+          "area_sqft": 380.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-ab594c4916009fa056fed57b",
+        "pair_id": "pair-93828323dad2c520f1fcbf48",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Parking"
+          ],
+          "area_sqft": 785.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Bashundhara R/A",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block C",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-183f20370ed5522546f50813",
+        "pair_id": "pair-96e1880894b4390ea2c315dc",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Security Guard"
+          ],
+          "area_sqft": 495.0,
+          "asking_rent_bdt": 10500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-23992fbceb4595a39011d63f",
+        "pair_id": "pair-9b5be5b9518cccf918636a03",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "CCTV",
+            "Generator",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 660.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Khilgaon",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tilpapara",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-b593f642d96bf5a9f6b9578f",
+        "pair_id": "pair-9bef8312ab5d00545629bf12",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift"
+          ],
+          "area_sqft": 435.0,
+          "asking_rent_bdt": 9500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-44a7a004b0c8191aa0e85527",
+        "pair_id": "pair-a6369a297860bde180e40659",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "CCTV"
+          ],
+          "area_sqft": 615.0,
+          "asking_rent_bdt": 11000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mohammadpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Tajmahal Road",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-6f1ac91b46b10252bd2cbd30",
+        "pair_id": "pair-bcfcb183c416b267e0e16bd3",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 1030.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Gulshan",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Gulshan 2",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-5127825cd802d8f78013b99f",
+        "pair_id": "pair-be9465aa9c6be91b8d8d29d4",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV"
+          ],
+          "area_sqft": 525.0,
+          "asking_rent_bdt": 9000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Banasree",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Block D",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-67e8d95c9f22eaddcb24c6c8",
+        "pair_id": "pair-bea2558b4e063075c5f8a1df",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Generator",
+            "Lift"
+          ],
+          "area_sqft": 755.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-7f2316250cb79e6c3e05c8e8",
+        "pair_id": "pair-c3b44a371614b1dc1c6f692d",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Security Guard"
+          ],
+          "area_sqft": 590.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-01f9e00b68731f5cb9f8dbde",
+        "pair_id": "pair-c947c229e3c1be55cb6acdef",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Generator"
+          ],
+          "area_sqft": 935.0,
+          "asking_rent_bdt": 13000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-6d9413238ae36107e2d82356",
+        "pair_id": "pair-cbaa9a0bb86432422a17c494",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access",
+            "Security Guard"
+          ],
+          "area_sqft": 705.0,
+          "asking_rent_bdt": 14500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Rampura",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "East Rampura",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-7573ae8ffe4a17c7d16bf9c4",
+        "pair_id": "pair-d861b7dd349e950aff68db34",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Balcony"
+          ],
+          "area_sqft": 1045.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "broad_area": "Banani",
+          "furnishing_status": "semi_furnished",
+          "model_micro_area": "Banani",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-015ff13eb03a1885f514fe3c",
+        "pair_id": "pair-dd367587907ed41830b04d08",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "CCTV",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 645.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "apartment"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-bfddc1cb50c1e8ca1d2ea47e",
+        "pair_id": "pair-e4112d7648e75164c40c3264",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Air Conditioning",
+            "Balcony",
+            "CCTV",
+            "Lift",
+            "Parking"
+          ],
+          "area_sqft": 655.0,
+          "asking_rent_bdt": 10000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-3fb7030bc3723d1d4ac606d1",
+        "pair_id": "pair-e52d3929323d739ca310ae21",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "CCTV",
+            "Gas Connection",
+            "Lift",
+            "Parking",
+            "Rooftop Access"
+          ],
+          "area_sqft": 635.0,
+          "asking_rent_bdt": 15000.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 1,
+          "bedrooms": 1,
+          "broad_area": "Uttara",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Sector 7",
+          "property_type": "room"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-21ce03376a485b37fa90d4b7",
+        "pair_id": "pair-fd4c64e62dfe34baffe76d21",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      },
+      {
+        "data_source": "synthetic_scenario_and_academic_synthetic",
+        "declared_neighborhood_preference": {
+          "broad_area": "Bashundhara R/A",
+          "micro_area": "Block C"
+        },
+        "dwelling": {
+          "amenities": [
+            "Backup Water Supply",
+            "Balcony",
+            "CCTV",
+            "Gas Connection",
+            "Rooftop Access"
+          ],
+          "area_sqft": 950.0,
+          "asking_rent_bdt": 13500.0,
+          "available_from": "2026-10-05",
+          "bathrooms": 2,
+          "bedrooms": 2,
+          "broad_area": "Mirpur",
+          "furnishing_status": "unfurnished",
+          "model_micro_area": "Pallabi",
+          "property_type": "sublet"
+        },
+        "dwelling_requirements": {
+          "desired_move_in_date": "2026-11-15",
+          "furnishing_statuses": [
+            "unfurnished"
+          ],
+          "household_size": 1,
+          "maximum_area_sqft": null,
+          "maximum_rent_bdt": 15000.0,
+          "minimum_area_sqft": null,
+          "minimum_bathrooms": 1,
+          "minimum_bedrooms": 1,
+          "minimum_rent_bdt": 4000.0,
+          "must_have_amenities": [
+            "CCTV"
+          ],
+          "nice_to_have_amenities": [
+            "Lift",
+            "Parking"
+          ],
+          "over_budget_percent": 0,
+          "preferred_area_sqft": 600.0,
+          "property_types": [
+            "room",
+            "sublet",
+            "apartment"
+          ]
+        },
+        "listing_id": "listing-5594bedfb1ec2c8b42233b51",
+        "pair_id": "pair-fee549acf14436e848611248",
+        "profile_id": "tenant-06-05",
+        "task": "dwelling_suitability_without_commute"
+      }
+    ]
+  },
+  "payload_sha256": "af3768e652427c0168b03dbe6611f751905ffb3a8f96a14b10a2183812f1a544"
+}

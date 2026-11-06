@@ -1,0 +1,92 @@
+{
+  "AREA_FIRST": {
+    "constraint_violations": 0,
+    "ranking_kernel_seconds": {
+      "max": 0.0024378999369218946,
+      "median": 0.0006477499264292419,
+      "min": 0.00012119999155402184,
+      "n": 180,
+      "p90": 0.0016697000246495008
+    },
+    "runs": 180
+  },
+  "FILTER": {
+    "constraint_violations": 0,
+    "ranking_kernel_seconds": {
+      "max": 0.001876500085927546,
+      "median": 0.0003698000218719244,
+      "min": 8.669996168464422e-05,
+      "n": 180,
+      "p90": 0.0010663000866770744
+    },
+    "runs": 180
+  },
+  "HYBRID_V4": {
+    "constraint_violations": 0,
+    "ranking_kernel_seconds": {
+      "max": 0.04057850001845509,
+      "median": 0.011261899955570698,
+      "min": 0.004321400076150894,
+      "n": 180,
+      "p90": 0.02707790001295507
+    },
+    "runs": 180
+  },
+  "KNN_ID_TIE": {
+    "constraint_violations": 0,
+    "ranking_kernel_seconds": {
+      "max": 0.054236299940384924,
+      "median": 0.014202099991962314,
+      "min": 0.004644299973733723,
+      "n": 180,
+      "p90": 0.0368709999602288
+    },
+    "runs": 180
+  },
+  "KNN_MATCHED_SHORTLIST": {
+    "constraint_violations": 0,
+    "ranking_kernel_seconds": {
+      "max": 0.03778500005137175,
+      "median": 0.010568449972197413,
+      "min": 0.003877399954944849,
+      "n": 180,
+      "p90": 0.026773300021886826
+    },
+    "runs": 180
+  },
+  "RANDOM_TRIAL0": {
+    "constraint_violations": 0,
+    "ranking_kernel_seconds": {
+      "max": 0.0009664000244811177,
+      "median": 0.00020740000763908029,
+      "min": 5.9699988923966885e-05,
+      "n": 180,
+      "p90": 0.0005783000960946083
+    },
+    "runs": 180
+  },
+  "WSM_ALL_V4": {
+    "constraint_violations": 0,
+    "ranking_kernel_seconds": {
+      "max": 0.014438900048844516,
+      "median": 0.0029522000113502145,
+      "min": 0.0008298000320792198,
+      "n": 180,
+      "p90": 0.007597199990414083
+    },
+    "runs": 180
+  },
+  "definitions": {
+    "NR_scope_different": true,
+    "memory": "Per-call working-set samples and cumulative process high-water, NOT isolated per-method allocation peaks",
+    "no_scalability_claim": true,
+    "shared_preparation_seconds": {
+      "max": 0.35692599997855723,
+      "median": 0.0323361000046134,
+      "min": 0.010464100050739944,
+      "n": 60,
+      "p90": 0.10539719997905195
+    },
+    "warm_not_cold": true
+  }
+}

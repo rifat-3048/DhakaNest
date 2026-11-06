@@ -1,0 +1,588 @@
+[
+  {
+    "index": 0,
+    "source": "# DhakaNest Rent Prediction \u2014 XGBoost\n\nThis notebook trains, tunes, validates, analyzes, and exports the XGBoost\nrent-prediction candidate using the frozen DhakaNest training and validation\ndatasets.\n\nThe official test dataset remains untouched until the final algorithm has\nbeen selected.",
+    "text_outputs": [],
+    "type": "markdown"
+  },
+  {
+    "index": 1,
+    "source": "from google.colab import drive\n\ndrive.mount(\"/content/drive\")",
+    "text_outputs": [
+      "Mounted at /content/drive\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 2,
+    "source": "%pip install -q --upgrade xgboost",
+    "text_outputs": [],
+    "type": "code"
+  },
+  {
+    "index": 3,
+    "source": "from pathlib import Path\nfrom datetime import datetime, timezone\nfrom time import perf_counter\n\nimport hashlib\nimport json\nimport os\nimport platform\nimport random\nimport shutil\nimport warnings\n\nimport joblib\nimport matplotlib.pyplot as plt\nimport numpy as np\nimport pandas as pd\nimport sklearn\nimport xgboost as xgb\n\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.dummy import DummyRegressor\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.metrics import (\n    mean_absolute_error,\n    mean_absolute_percentage_error,\n    mean_squared_error,\n    median_absolute_error,\n    r2_score,\n)\nfrom sklearn.model_selection import GroupKFold, RandomizedSearchCV\nfrom sklearn.pipeline import Pipeline\nfrom sklearn.preprocessing import OneHotEncoder\n\nwarnings.filterwarnings(\"ignore\")\n\nprint(\"Python:\", platform.python_version())\nprint(\"Pandas:\", pd.__version__)\nprint(\"NumPy:\", np.__version__)\nprint(\"Scikit-learn:\", sklearn.__version__)\nprint(\"XGBoost:\", xgb.__version__)\nprint(\"Joblib:\", joblib.__version__)",
+    "text_outputs": [
+      "Python: 3.12.13\nPandas: 2.2.2\nNumPy: 2.0.2\nScikit-learn: 1.6.1\nXGBoost: 3.3.0\nJoblib: 1.5.3\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 4,
+    "source": "RANDOM_STATE = 42\n\nos.environ[\"PYTHONHASHSEED\"] = str(RANDOM_STATE)\n\nrandom.seed(RANDOM_STATE)\nnp.random.seed(RANDOM_STATE)\n\nprint(\"Random state:\", RANDOM_STATE)",
+    "text_outputs": [
+      "Random state: 42\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 5,
+    "source": "PROJECT_ROOT = Path(\"/content/drive/MyDrive/DhakaNest_ML\")\n\nDATA_DIR = PROJECT_ROOT / \"data\"\nSPLITS_DIR = DATA_DIR / \"splits\"\n\nREPORTS_DIR = PROJECT_ROOT / \"reports\"\nMETRICS_DIR = REPORTS_DIR / \"metrics\"\nSEGMENT_DIR = REPORTS_DIR / \"segment_evaluation\"\nXGB_FIGURES_DIR = REPORTS_DIR / \"figures\" / \"xgboost\"\n\nARTIFACTS_DIR = PROJECT_ROOT / \"artifacts\"\nXGB_ARTIFACT_DIR = ARTIFACTS_DIR / \"candidates\" / \"xgboost\"\n\nMANIFESTS_DIR = PROJECT_ROOT / \"manifests\"\nLOGS_DIR = PROJECT_ROOT / \"logs\"\n\nTRAIN_PATH = SPLITS_DIR / \"train.csv\"\nVALIDATION_PATH = SPLITS_DIR / \"validation.csv\"\nTEST_PATH = SPLITS_DIR / \"test.csv\"\n\nUNSEEN_TRAIN_PATH = (\n    SPLITS_DIR / \"unseen_micro_area_train.csv\"\n)\n\nUNSEEN_CHALLENGE_PATH = (\n    SPLITS_DIR / \"unseen_micro_area_challenge.csv\"\n)\n\nfor directory in [\n    METRICS_DIR,\n    SEGMENT_DIR,\n    XGB_FIGURES_DIR,\n    XGB_ARTIFACT_DIR,\n    MANIFESTS_DIR,\n    LOGS_DIR,\n]:\n    directory.mkdir(parents=True, exist_ok=True)\n\nprint(\"Project root:\", PROJECT_ROOT)\nprint(\"XGBoost artifact directory:\", XGB_ARTIFACT_DIR)",
+    "text_outputs": [
+      "Project root: /content/drive/MyDrive/DhakaNest_ML\nXGBoost artifact directory: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 6,
+    "source": "required_files = [\n    TRAIN_PATH,\n    VALIDATION_PATH,\n    TEST_PATH,\n    UNSEEN_TRAIN_PATH,\n    UNSEEN_CHALLENGE_PATH,\n]\n\nmissing_files = [\n    str(path)\n    for path in required_files\n    if not path.exists()\n]\n\nif missing_files:\n    raise FileNotFoundError(\n        \"Missing required files:\\n\"\n        + \"\\n\".join(missing_files)\n    )\n\nprint(\"All required files exist.\")\nprint(\"The official test file exists but will not be loaded.\")",
+    "text_outputs": [
+      "All required files exist.\nThe official test file exists but will not be loaded.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 7,
+    "source": "LOCAL_WORK_DIR = Path(\"/content/dhakanest_xgboost\")\nLOCAL_DATA_DIR = LOCAL_WORK_DIR / \"data\"\n\nLOCAL_DATA_DIR.mkdir(parents=True, exist_ok=True)\n\nlocal_train_path = LOCAL_DATA_DIR / \"train.csv\"\nlocal_validation_path = LOCAL_DATA_DIR / \"validation.csv\"\n\nlocal_unseen_train_path = (\n    LOCAL_DATA_DIR / \"unseen_micro_area_train.csv\"\n)\n\nlocal_unseen_challenge_path = (\n    LOCAL_DATA_DIR / \"unseen_micro_area_challenge.csv\"\n)\n\nshutil.copy2(TRAIN_PATH, local_train_path)\nshutil.copy2(VALIDATION_PATH, local_validation_path)\n\nshutil.copy2(\n    UNSEEN_TRAIN_PATH,\n    local_unseen_train_path,\n)\n\nshutil.copy2(\n    UNSEEN_CHALLENGE_PATH,\n    local_unseen_challenge_path,\n)\n\nprint(\"Working files copied to:\", LOCAL_DATA_DIR)",
+    "text_outputs": [
+      "Working files copied to: /content/dhakanest_xgboost/data\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 8,
+    "source": "train_df = pd.read_csv(local_train_path)\nvalidation_df = pd.read_csv(local_validation_path)\n\nunseen_train_df = pd.read_csv(\n    local_unseen_train_path\n)\n\nunseen_challenge_df = pd.read_csv(\n    local_unseen_challenge_path\n)\n\nprint(\"Training shape:\", train_df.shape)\nprint(\"Validation shape:\", validation_df.shape)\nprint(\"Unseen training shape:\", unseen_train_df.shape)\nprint(\"Unseen challenge shape:\", unseen_challenge_df.shape)",
+    "text_outputs": [
+      "Training shape: (10668, 11)\nValidation shape: (2289, 11)\nUnseen training shape: (9549, 11)\nUnseen challenge shape: (1119, 11)\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 9,
+    "source": "CATEGORICAL_FEATURES = [\n    \"broad_area\",\n    \"model_micro_area\",\n]\n\nNUMERICAL_FEATURES = [\n    \"area_sqft\",\n    \"bedrooms\",\n    \"bathrooms\",\n]\n\nFEATURE_COLUMNS = (\n    CATEGORICAL_FEATURES\n    + NUMERICAL_FEATURES\n)\n\nTARGET_COLUMN = \"base_rent_bdt\"\nGROUP_COLUMN = \"duplicate_group_id\"\n\nprint(\"Categorical features:\", CATEGORICAL_FEATURES)\nprint(\"Numerical features:\", NUMERICAL_FEATURES)\nprint(\"Target:\", TARGET_COLUMN)",
+    "text_outputs": [
+      "Categorical features: ['broad_area', 'model_micro_area']\nNumerical features: ['area_sqft', 'bedrooms', 'bathrooms']\nTarget: base_rent_bdt\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 10,
+    "source": "REQUIRED_COLUMNS = [\n    *FEATURE_COLUMNS,\n    TARGET_COLUMN,\n    GROUP_COLUMN,\n    \"record_id\",\n    \"location_raw\",\n    \"micro_area\",\n    \"micro_area_support_count\",\n]\n\nfor dataset_name, dataframe in [\n    (\"train\", train_df),\n    (\"validation\", validation_df),\n    (\"unseen_train\", unseen_train_df),\n    (\"unseen_challenge\", unseen_challenge_df),\n]:\n    missing_columns = [\n        column\n        for column in REQUIRED_COLUMNS\n        if column not in dataframe.columns\n    ]\n\n    if missing_columns:\n        raise ValueError(\n            f\"{dataset_name} is missing columns: \"\n            f\"{missing_columns}\"\n        )\n\n    model_columns = FEATURE_COLUMNS + [TARGET_COLUMN]\n\n    if dataframe[model_columns].isna().any().any():\n        raise ValueError(\n            f\"{dataset_name} contains missing model values.\"\n        )\n\n    if (dataframe[\"area_sqft\"] <= 0).any():\n        raise ValueError(\n            f\"{dataset_name} contains invalid area values.\"\n        )\n\n    if (dataframe[\"bedrooms\"] <= 0).any():\n        raise ValueError(\n            f\"{dataset_name} contains invalid bedroom values.\"\n        )\n\n    if (dataframe[\"bathrooms\"] <= 0).any():\n        raise ValueError(\n            f\"{dataset_name} contains invalid bathroom values.\"\n        )\n\n    if (dataframe[TARGET_COLUMN] <= 0).any():\n        raise ValueError(\n            f\"{dataset_name} contains invalid rent values.\"\n        )\n\nprint(\"Dataset schema and value validation passed.\")",
+    "text_outputs": [
+      "Dataset schema and value validation passed.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 11,
+    "source": "train_record_ids = set(train_df[\"record_id\"])\nvalidation_record_ids = set(validation_df[\"record_id\"])\n\ntrain_groups = set(train_df[GROUP_COLUMN])\nvalidation_groups = set(validation_df[GROUP_COLUMN])\n\nassert train_record_ids.isdisjoint(\n    validation_record_ids\n), \"Record leakage detected.\"\n\nassert train_groups.isdisjoint(\n    validation_groups\n), \"Duplicate-group leakage detected.\"\n\nprint(\"Training and validation isolation passed.\")",
+    "text_outputs": [
+      "Training and validation isolation passed.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 12,
+    "source": "X_train = train_df[FEATURE_COLUMNS].copy()\ny_train = train_df[TARGET_COLUMN].copy()\n\nX_validation = validation_df[\n    FEATURE_COLUMNS\n].copy()\n\ny_validation = validation_df[\n    TARGET_COLUMN\n].copy()\n\ntraining_groups = train_df[GROUP_COLUMN].copy()\n\nprint(\"X_train:\", X_train.shape)\nprint(\"y_train:\", y_train.shape)\nprint(\"X_validation:\", X_validation.shape)\nprint(\"y_validation:\", y_validation.shape)\nprint(\"Training groups:\", training_groups.nunique())",
+    "text_outputs": [
+      "X_train: (10668, 5)\ny_train: (10668,)\nX_validation: (2289, 5)\ny_validation: (2289,)\nTraining groups: 9723\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 13,
+    "source": "environment_info = {\n    \"python_version\": platform.python_version(),\n    \"pandas_version\": pd.__version__,\n    \"numpy_version\": np.__version__,\n    \"scikit_learn_version\": sklearn.__version__,\n    \"xgboost_version\": xgb.__version__,\n    \"joblib_version\": joblib.__version__,\n    \"random_state\": RANDOM_STATE,\n    \"created_at_utc\": datetime.now(\n        timezone.utc\n    ).isoformat(),\n}\n\nENVIRONMENT_PATH = (\n    XGB_ARTIFACT_DIR / \"training_environment.json\"\n)\n\nwith ENVIRONMENT_PATH.open(\n    \"w\",\n    encoding=\"utf-8\",\n) as file:\n    json.dump(\n        environment_info,\n        file,\n        indent=2,\n    )\n\nprint(json.dumps(environment_info, indent=2))\nprint(\"Saved:\", ENVIRONMENT_PATH)",
+    "text_outputs": [
+      "{\n  \"python_version\": \"3.12.13\",\n  \"pandas_version\": \"2.2.2\",\n  \"numpy_version\": \"2.0.2\",\n  \"scikit_learn_version\": \"1.6.1\",\n  \"xgboost_version\": \"3.3.0\",\n  \"joblib_version\": \"1.5.3\",\n  \"random_state\": 42,\n  \"created_at_utc\": \"2026-07-31T05:09:30.545618+00:00\"\n}\nSaved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/training_environment.json\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 14,
+    "source": "## Preprocessing\n\nThe broad area and model micro-area are one-hot encoded. Numerical features\nreceive median imputation if required. Categories that were not seen during\ntraining can be processed without raising an error.",
+    "text_outputs": [],
+    "type": "markdown"
+  },
+  {
+    "index": 15,
+    "source": "def create_preprocessor(\n    categorical_features=None,\n    numerical_features=None,\n):\n    if categorical_features is None:\n        categorical_features = CATEGORICAL_FEATURES\n\n    if numerical_features is None:\n        numerical_features = NUMERICAL_FEATURES\n\n    transformers = []\n\n    if categorical_features:\n        categorical_pipeline = Pipeline(\n            steps=[\n                (\n                    \"imputer\",\n                    SimpleImputer(\n                        strategy=\"most_frequent\"\n                    ),\n                ),\n                (\n                    \"onehot\",\n                    OneHotEncoder(\n                        handle_unknown=\"ignore\",\n                        sparse_output=True,\n                    ),\n                ),\n            ]\n        )\n\n        transformers.append(\n            (\n                \"categorical\",\n                categorical_pipeline,\n                categorical_features,\n            )\n        )\n\n    if numerical_features:\n        numerical_pipeline = Pipeline(\n            steps=[\n                (\n                    \"imputer\",\n                    SimpleImputer(\n                        strategy=\"median\"\n                    ),\n                ),\n            ]\n        )\n\n        transformers.append(\n            (\n                \"numerical\",\n                numerical_pipeline,\n                numerical_features,\n            )\n        )\n\n    return ColumnTransformer(\n        transformers=transformers,\n        remainder=\"drop\",\n        sparse_threshold=1.0,\n    )\n\n\npreprocessor_preview = create_preprocessor()\n\nprint(preprocessor_preview)",
+    "text_outputs": [
+      "ColumnTransformer(sparse_threshold=1.0,\n                  transformers=[('categorical',\n                                 Pipeline(steps=[('imputer',\n                                                  SimpleImputer(strategy='most_frequent')),\n                                                 ('onehot',\n                                                  OneHotEncoder(handle_unknown='ignore'))]),\n                                 ['broad_area', 'model_micro_area']),\n                                ('numerical',\n                                 Pipeline(steps=[('imputer',\n                                                  SimpleImputer(strategy='median'))]),\n                                 ['area_sqft', 'bedrooms', 'bathrooms'])])\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 16,
+    "source": "def calculate_regression_metrics(\n    y_true,\n    y_pred,\n):\n    y_true_array = np.asarray(\n        y_true,\n        dtype=float,\n    )\n\n    y_pred_array = np.asarray(\n        y_pred,\n        dtype=float,\n    )\n\n    absolute_errors = np.abs(\n        y_true_array - y_pred_array\n    )\n\n    return {\n        \"mae_bdt\": float(\n            mean_absolute_error(\n                y_true_array,\n                y_pred_array,\n            )\n        ),\n        \"rmse_bdt\": float(\n            np.sqrt(\n                mean_squared_error(\n                    y_true_array,\n                    y_pred_array,\n                )\n            )\n        ),\n        \"r2\": float(\n            r2_score(\n                y_true_array,\n                y_pred_array,\n            )\n        ),\n        \"mape_percent\": float(\n            mean_absolute_percentage_error(\n                y_true_array,\n                y_pred_array,\n            )\n            * 100\n        ),\n        \"median_absolute_error_bdt\": float(\n            median_absolute_error(\n                y_true_array,\n                y_pred_array,\n            )\n        ),\n        \"p90_absolute_error_bdt\": float(\n            np.percentile(\n                absolute_errors,\n                90,\n            )\n        ),\n    }",
+    "text_outputs": [],
+    "type": "code"
+  },
+  {
+    "index": 17,
+    "source": "def convert_predictions_to_bdt(\n    predictions,\n    target_strategy,\n):\n    predictions = np.asarray(\n        predictions,\n        dtype=float,\n    )\n\n    if target_strategy == \"log1p\":\n        predictions = np.expm1(predictions)\n\n    return np.maximum(predictions, 0)\n\n\ndef evaluate_encoded_xgb_model(\n    model,\n    X_encoded,\n    y_true,\n    target_strategy,\n):\n    prediction_start = perf_counter()\n\n    raw_predictions = model.predict(\n        X_encoded\n    )\n\n    prediction_seconds = (\n        perf_counter() - prediction_start\n    )\n\n    predictions_bdt = convert_predictions_to_bdt(\n        raw_predictions,\n        target_strategy,\n    )\n\n    metrics = calculate_regression_metrics(\n        y_true,\n        predictions_bdt,\n    )\n\n    metrics[\"prediction_time_seconds\"] = float(\n        prediction_seconds\n    )\n\n    metrics[\"milliseconds_per_record\"] = float(\n        prediction_seconds\n        / max(len(y_true), 1)\n        * 1000\n    )\n\n    return metrics, predictions_bdt",
+    "text_outputs": [],
+    "type": "code"
+  },
+  {
+    "index": 18,
+    "source": "def flatten_model_result(\n    model_name,\n    train_metrics,\n    validation_metrics,\n    training_time_seconds,\n):\n    return {\n        \"model_name\": model_name,\n        \"training_time_seconds\": float(\n            training_time_seconds\n        ),\n        \"train_mae_bdt\": float(\n            train_metrics[\"mae_bdt\"]\n        ),\n        \"validation_mae_bdt\": float(\n            validation_metrics[\"mae_bdt\"]\n        ),\n        \"validation_rmse_bdt\": float(\n            validation_metrics[\"rmse_bdt\"]\n        ),\n        \"validation_r2\": float(\n            validation_metrics[\"r2\"]\n        ),\n        \"validation_mape_percent\": float(\n            validation_metrics[\"mape_percent\"]\n        ),\n        \"validation_median_absolute_error_bdt\": float(\n            validation_metrics[\n                \"median_absolute_error_bdt\"\n            ]\n        ),\n        \"validation_p90_absolute_error_bdt\": float(\n            validation_metrics[\n                \"p90_absolute_error_bdt\"\n            ]\n        ),\n        \"train_validation_mae_gap_bdt\": float(\n            validation_metrics[\"mae_bdt\"]\n            - train_metrics[\"mae_bdt\"]\n        ),\n        \"validation_prediction_time_seconds\": float(\n            validation_metrics.get(\n                \"prediction_time_seconds\",\n                0.0,\n            )\n        ),\n    }\n\nprint(\"Updated comparison helper loaded successfully.\")",
+    "text_outputs": [
+      "Updated comparison helper loaded successfully.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 19,
+    "source": "## Dummy Median Baseline\n\nThe baseline predicts the median training rent for every validation property.\nThe XGBoost candidate must clearly outperform this result.",
+    "text_outputs": [],
+    "type": "markdown"
+  },
+  {
+    "index": 20,
+    "source": "dummy_model = DummyRegressor(\n    strategy=\"median\"\n)\n\ndummy_X_train = np.zeros(\n    shape=(len(y_train), 1)\n)\n\ndummy_X_validation = np.zeros(\n    shape=(len(y_validation), 1)\n)\n\ndummy_start = perf_counter()\n\ndummy_model.fit(\n    dummy_X_train,\n    y_train,\n)\n\ndummy_training_time = (\n    perf_counter() - dummy_start\n)\n\ndummy_train_predictions = dummy_model.predict(\n    dummy_X_train\n)\n\ndummy_validation_predictions = dummy_model.predict(\n    dummy_X_validation\n)\n\ndummy_train_metrics = calculate_regression_metrics(\n    y_train,\n    dummy_train_predictions,\n)\n\ndummy_validation_metrics = (\n    calculate_regression_metrics(\n        y_validation,\n        dummy_validation_predictions,\n    )\n)\n\nprint(\"Dummy training metrics:\")\ndisplay(pd.DataFrame([dummy_train_metrics]))\n\nprint(\"Dummy validation metrics:\")\ndisplay(pd.DataFrame([dummy_validation_metrics]))",
+    "text_outputs": [
+      "Dummy training metrics:\n",
+      "      mae_bdt      rmse_bdt        r2  mape_percent  \\\n0  9785.46213  25280.329656 -0.062665     32.313069   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  \n0                     5000.0                 18000.0  ",
+      "Dummy validation metrics:\n",
+      "       mae_bdt      rmse_bdt        r2  mape_percent  \\\n0  9648.186981  23000.801441 -0.072099     32.733671   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  \n0                     5000.0                 18200.0  "
+    ],
+    "type": "code"
+  },
+  {
+    "index": 21,
+    "source": "## Initial XGBoost Model\n\nAn initial model is trained before tuning to establish an XGBoost reference\nresult.",
+    "text_outputs": [],
+    "type": "markdown"
+  },
+  {
+    "index": 22,
+    "source": "initial_xgb_pipeline = Pipeline(\n    steps=[\n        (\n            \"preprocessor\",\n            create_preprocessor(),\n        ),\n        (\n            \"model\",\n            xgb.XGBRegressor(\n                objective=\"reg:squarederror\",\n                n_estimators=600,\n                learning_rate=0.05,\n                max_depth=6,\n                min_child_weight=1,\n                subsample=0.85,\n                colsample_bytree=0.85,\n                reg_alpha=0.0,\n                reg_lambda=1.0,\n                gamma=0.0,\n                tree_method=\"hist\",\n                eval_metric=\"mae\",\n                random_state=RANDOM_STATE,\n                n_jobs=-1,\n                verbosity=0,\n            ),\n        ),\n    ]\n)",
+    "text_outputs": [],
+    "type": "code"
+  },
+  {
+    "index": 23,
+    "source": "initial_start = perf_counter()\n\ninitial_xgb_pipeline.fit(\n    X_train,\n    y_train,\n)\n\ninitial_training_time = (\n    perf_counter() - initial_start\n)\n\ninitial_train_prediction_start = perf_counter()\n\ninitial_train_predictions = (\n    initial_xgb_pipeline.predict(\n        X_train\n    )\n)\n\ninitial_train_prediction_time = (\n    perf_counter()\n    - initial_train_prediction_start\n)\n\ninitial_validation_prediction_start = (\n    perf_counter()\n)\n\ninitial_validation_predictions = (\n    initial_xgb_pipeline.predict(\n        X_validation\n    )\n)\n\ninitial_validation_prediction_time = (\n    perf_counter()\n    - initial_validation_prediction_start\n)\n\ninitial_train_metrics = (\n    calculate_regression_metrics(\n        y_train,\n        initial_train_predictions,\n    )\n)\n\ninitial_validation_metrics = (\n    calculate_regression_metrics(\n        y_validation,\n        initial_validation_predictions,\n    )\n)\n\ninitial_train_metrics[\n    \"prediction_time_seconds\"\n] = initial_train_prediction_time\n\ninitial_validation_metrics[\n    \"prediction_time_seconds\"\n] = initial_validation_prediction_time\n\nprint(\"Initial XGBoost training metrics:\")\ndisplay(pd.DataFrame([initial_train_metrics]))\n\nprint(\"Initial XGBoost validation metrics:\")\ndisplay(pd.DataFrame([initial_validation_metrics]))",
+    "text_outputs": [
+      "Initial XGBoost training metrics:\n",
+      "       mae_bdt     rmse_bdt        r2  mape_percent  \\\n0  2914.708589  7664.424792  0.902323     12.023288   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  prediction_time_seconds  \n0                1684.980469             5649.967383                 0.106513  ",
+      "Initial XGBoost validation metrics:\n",
+      "       mae_bdt   rmse_bdt        r2  mape_percent  median_absolute_error_bdt  \\\n0  3648.653303  8700.4791  0.846596     13.444639                1785.576172   \n\n   p90_absolute_error_bdt  prediction_time_seconds  \n0                6639.425                 0.028925  "
+    ],
+    "type": "code"
+  },
+  {
+    "index": 24,
+    "source": "## XGBoost Hyperparameter Tuning\n\nRandomized hyperparameter search uses five-fold GroupKFold cross-validation.\nOnly the training dataset is used during this search.",
+    "text_outputs": [],
+    "type": "markdown"
+  },
+  {
+    "index": 25,
+    "source": "tuning_pipeline = Pipeline(\n    steps=[\n        (\n            \"preprocessor\",\n            create_preprocessor(),\n        ),\n        (\n            \"model\",\n            xgb.XGBRegressor(\n                objective=\"reg:squarederror\",\n                tree_method=\"hist\",\n                eval_metric=\"mae\",\n                random_state=RANDOM_STATE,\n                n_jobs=1,\n                verbosity=0,\n            ),\n        ),\n    ]\n)",
+    "text_outputs": [],
+    "type": "code"
+  },
+  {
+    "index": 26,
+    "source": "parameter_distributions = {\n    \"model__n_estimators\": [\n        300,\n        500,\n        800,\n        1100,\n    ],\n    \"model__learning_rate\": [\n        0.02,\n        0.04,\n        0.06,\n        0.10,\n    ],\n    \"model__max_depth\": [\n        3,\n        5,\n        7,\n        9,\n    ],\n    \"model__min_child_weight\": [\n        1,\n        3,\n        5,\n        10,\n    ],\n    \"model__subsample\": [\n        0.70,\n        0.85,\n        1.0,\n    ],\n    \"model__colsample_bytree\": [\n        0.70,\n        0.85,\n        1.0,\n    ],\n    \"model__reg_alpha\": [\n        0.0,\n        0.01,\n        0.10,\n        1.0,\n    ],\n    \"model__reg_lambda\": [\n        1.0,\n        5.0,\n        10.0,\n    ],\n    \"model__gamma\": [\n        0.0,\n        0.05,\n        0.10,\n        0.30,\n    ],\n}\n\nprint(\"XGBoost search space configured.\")",
+    "text_outputs": [
+      "XGBoost search space configured.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 27,
+    "source": "group_cv = GroupKFold(\n    n_splits=5\n)\n\nsearch = RandomizedSearchCV(\n    estimator=tuning_pipeline,\n    param_distributions=parameter_distributions,\n    n_iter=18,\n    scoring=\"neg_mean_absolute_error\",\n    n_jobs=-1,\n    cv=group_cv,\n    verbose=2,\n    random_state=RANDOM_STATE,\n    refit=True,\n    return_train_score=True,\n    error_score=\"raise\",\n    pre_dispatch=\"2*n_jobs\",\n)\n\nprint(\"Search candidates:\", search.n_iter)\nprint(\"Cross-validation folds:\", 5)\nprint(\"Total model fits:\", search.n_iter * 5)",
+    "text_outputs": [
+      "Search candidates: 18\nCross-validation folds: 5\nTotal model fits: 90\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 28,
+    "source": "tuning_start = perf_counter()\n\nsearch.fit(\n    X_train,\n    y_train,\n    groups=training_groups,\n)\n\ntuning_time_seconds = (\n    perf_counter() - tuning_start\n)\n\nprint(\"XGBoost tuning completed.\")\nprint(\n    \"Tuning time in seconds:\",\n    round(tuning_time_seconds, 2),\n)\n\nprint(\n    \"Best cross-validation MAE:\",\n    round(-search.best_score_, 2),\n)\n\nprint(\"Best parameters:\")\n\ndisplay(\n    pd.DataFrame(\n        list(search.best_params_.items()),\n        columns=[\"parameter\", \"value\"],\n    )\n)",
+    "text_outputs": [
+      "Fitting 5 folds for each of 18 candidates, totalling 90 fits\nXGBoost tuning completed.\nTuning time in seconds: 59.7\nBest cross-validation MAE: 3621.79\nBest parameters:\n",
+      "                 parameter   value\n0         model__subsample    0.85\n1        model__reg_lambda    1.00\n2         model__reg_alpha    0.00\n3      model__n_estimators  800.00\n4  model__min_child_weight   10.00\n5         model__max_depth    7.00\n6     model__learning_rate    0.06\n7             model__gamma    0.00\n8  model__colsample_bytree    0.70"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 29,
+    "source": "cv_results_df = pd.DataFrame(\n    search.cv_results_\n)\n\ncv_results_df[\"mean_test_mae_bdt\"] = (\n    -cv_results_df[\"mean_test_score\"]\n)\n\ncv_results_df[\"mean_train_mae_bdt\"] = (\n    -cv_results_df[\"mean_train_score\"]\n)\n\ncv_results_df = cv_results_df.sort_values(\n    \"mean_test_mae_bdt\",\n    ascending=True,\n)\n\nCV_RESULTS_PATH = (\n    METRICS_DIR\n    / \"xgboost_cv_results.csv\"\n)\n\ncv_results_df.to_csv(\n    CV_RESULTS_PATH,\n    index=False,\n)\n\ndisplay(\n    cv_results_df[\n        [\n            \"rank_test_score\",\n            \"mean_test_mae_bdt\",\n            \"std_test_score\",\n            \"mean_train_mae_bdt\",\n            \"mean_fit_time\",\n            \"params\",\n        ]\n    ].head(18)\n)\n\nprint(\"Saved:\", CV_RESULTS_PATH)",
+    "text_outputs": [
+      "    rank_test_score  mean_test_mae_bdt  std_test_score  mean_train_mae_bdt  \\\n6                 1        3621.794141      130.287064         3107.156152   \n17                2        3641.368066      163.547786         2783.025830   \n12                3        3658.649170      119.870873         3206.041406   \n13                4        3668.033594      172.701134         3027.718848   \n5                 5        3672.842725      173.162880         2871.404492   \n0                 6        3685.496729      169.581571         2736.593164   \n9                 7        3697.930566      125.811283         3140.283691   \n1                 8        3719.174512      168.276815         3371.973389   \n7                 9        3728.284766      171.861647         2566.236475   \n10               10        3732.109033      149.560057         3456.421729   \n4                11        3770.511572      157.861321         3398.112891   \n3                12        3775.486426      184.584801         2538.628320   \n11               13        3786.171387      141.334391         3589.275244   \n14               14        3827.553320      128.457417         3564.538428   \n16               15        3927.254443      164.161417         3675.752148   \n2                16        4065.824121      122.964662         3875.582666   \n8                17        4207.210449      141.541190         4087.535645   \n15               18        4280.804785      125.446830         4164.124414   \n\n    mean_fit_time                                             params  \n6        1.212039  {'model__subsample': 0.85, 'model__reg_lambda'...  \n17       1.974960  {'model__subsample': 1.0, 'model__reg_lambda':...  \n12       0.770640  {'model__subsample': 0.7, 'model__reg_lambda':...  \n13       1.063386  {'model__subsample': 1.0, 'model__reg_lambda':...  \n5        0.838451  {'model__subsample': 0.85, 'model__reg_lambda'...  \n0        1.508026  {'model__subsample': 0.7, 'model__reg_lambda':...  \n9        1.719366  {'model__subsample': 0.7, 'model__reg_lambda':...  \n1        0.960837  {'model__subsample': 1.0, 'model__reg_lambda':...  \n7        0.988575  {'model__subsample': 0.7, 'model__reg_lambda':...  \n10       0.513536  {'model__subsample': 0.85, 'model__reg_lambda'...  \n4        0.524113  {'model__subsample': 1.0, 'model__reg_lambda':...  \n3        2.948114  {'model__subsample': 0.7, 'model__reg_lambda':...  \n11       0.312082  {'model__subsample': 1.0, 'model__reg_lambda':...  \n14       0.757998  {'model__subsample': 0.7, 'model__reg_lambda':...  \n16       0.843165  {'model__subsample': 0.85, 'model__reg_lambda'...  \n2        0.304701  {'model__subsample': 1.0, 'model__reg_lambda':...  \n8        0.356291  {'model__subsample': 0.7, 'model__reg_lambda':...  \n15       0.240830  {'model__subsample': 1.0, 'model__reg_lambda':...  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/metrics/xgboost_cv_results.csv\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 30,
+    "source": "best_search_parameters = {\n    key.replace(\"model__\", \"\"): value\n    for key, value in search.best_params_.items()\n}\n\nsearched_n_estimators = (\n    best_search_parameters.pop(\n        \"n_estimators\"\n    )\n)\n\nprint(\n    \"Best search n_estimators:\",\n    searched_n_estimators,\n)\n\nprint(\"Best core parameters:\")\n\ndisplay(\n    pd.DataFrame(\n        list(best_search_parameters.items()),\n        columns=[\"parameter\", \"value\"],\n    )\n)",
+    "text_outputs": [
+      "Best search n_estimators: 800\nBest core parameters:\n",
+      "          parameter  value\n0         subsample   0.85\n1        reg_lambda   1.00\n2         reg_alpha   0.00\n3  min_child_weight  10.00\n4         max_depth   7.00\n5     learning_rate   0.06\n6             gamma   0.00\n7  colsample_bytree   0.70"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 31,
+    "source": "final_preprocessor = create_preprocessor()\n\nX_train_encoded = (\n    final_preprocessor.fit_transform(\n        X_train\n    )\n)\n\nX_validation_encoded = (\n    final_preprocessor.transform(\n        X_validation\n    )\n)\n\nprint(\n    \"Encoded training shape:\",\n    X_train_encoded.shape,\n)\n\nprint(\n    \"Encoded validation shape:\",\n    X_validation_encoded.shape,\n)",
+    "text_outputs": [
+      "Encoded training shape: (10668, 268)\nEncoded validation shape: (2289, 268)\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 32,
+    "source": "MAX_FINAL_ESTIMATORS = 3000\nEARLY_STOPPING_ROUNDS = 75\n\n\ndef create_final_xgb_model():\n    return xgb.XGBRegressor(\n        objective=\"reg:squarederror\",\n        n_estimators=MAX_FINAL_ESTIMATORS,\n        tree_method=\"hist\",\n        eval_metric=\"mae\",\n        early_stopping_rounds=(\n            EARLY_STOPPING_ROUNDS\n        ),\n        random_state=RANDOM_STATE,\n        n_jobs=-1,\n        verbosity=0,\n        **best_search_parameters,\n    )\n\n\nprint(\n    \"Maximum estimators:\",\n    MAX_FINAL_ESTIMATORS,\n)\n\nprint(\n    \"Early stopping rounds:\",\n    EARLY_STOPPING_ROUNDS,\n)",
+    "text_outputs": [
+      "Maximum estimators: 3000\nEarly stopping rounds: 75\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 33,
+    "source": "## Final Raw-Target XGBoost\n\nThe tuned XGBoost configuration is trained on the original BDT rent target\nwith validation-based early stopping.",
+    "text_outputs": [],
+    "type": "markdown"
+  },
+  {
+    "index": 34,
+    "source": "raw_xgb_model = create_final_xgb_model()\n\nraw_training_start = perf_counter()\n\nraw_xgb_model.fit(\n    X_train_encoded,\n    y_train,\n    eval_set=[\n        (\n            X_train_encoded,\n            y_train,\n        ),\n        (\n            X_validation_encoded,\n            y_validation,\n        ),\n    ],\n    verbose=False,\n)\n\nraw_training_time = (\n    perf_counter() - raw_training_start\n)\n\nraw_train_metrics, raw_train_predictions = (\n    evaluate_encoded_xgb_model(\n        raw_xgb_model,\n        X_train_encoded,\n        y_train,\n        target_strategy=\"raw\",\n    )\n)\n\nraw_validation_metrics, raw_validation_predictions = (\n    evaluate_encoded_xgb_model(\n        raw_xgb_model,\n        X_validation_encoded,\n        y_validation,\n        target_strategy=\"raw\",\n    )\n)\n\nprint(\"Raw-target best iteration:\")\nprint(raw_xgb_model.best_iteration)\n\nprint(\"Raw-target best validation score:\")\nprint(raw_xgb_model.best_score)\n\nprint(\"\\nRaw-target training metrics:\")\ndisplay(pd.DataFrame([raw_train_metrics]))\n\nprint(\"\\nRaw-target validation metrics:\")\ndisplay(pd.DataFrame([raw_validation_metrics]))",
+    "text_outputs": [
+      "Raw-target best iteration:\n433\nRaw-target best validation score:\n3683.357224770642\n\nRaw-target training metrics:\n",
+      "       mae_bdt     rmse_bdt        r2  mape_percent  \\\n0  3237.689324  8559.285282  0.878184     12.651523   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  prediction_time_seconds  \\\n0                1733.259766             6233.301758                  0.07583   \n\n   milliseconds_per_record  \n0                 0.007108  ",
+      "\nRaw-target validation metrics:\n",
+      "       mae_bdt     rmse_bdt        r2  mape_percent  \\\n0  3683.357225  8615.813933  0.849568     13.567591   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  prediction_time_seconds  \\\n0                1807.495117             6792.076953                 0.016739   \n\n   milliseconds_per_record  \n0                 0.007313  "
+    ],
+    "type": "code"
+  },
+  {
+    "index": 35,
+    "source": "## Final Log-Target XGBoost\n\nThe same tuned configuration is trained using `log1p(base_rent_bdt)`.\nPredictions are converted back to BDT before calculating evaluation metrics.",
+    "text_outputs": [],
+    "type": "markdown"
+  },
+  {
+    "index": 36,
+    "source": "y_train_log = np.log1p(\n    y_train.to_numpy()\n)\n\ny_validation_log = np.log1p(\n    y_validation.to_numpy()\n)\n\nlog_xgb_model = create_final_xgb_model()\n\nlog_training_start = perf_counter()\n\nlog_xgb_model.fit(\n    X_train_encoded,\n    y_train_log,\n    eval_set=[\n        (\n            X_train_encoded,\n            y_train_log,\n        ),\n        (\n            X_validation_encoded,\n            y_validation_log,\n        ),\n    ],\n    verbose=False,\n)\n\nlog_training_time = (\n    perf_counter() - log_training_start\n)\n\nlog_train_metrics, log_train_predictions = (\n    evaluate_encoded_xgb_model(\n        log_xgb_model,\n        X_train_encoded,\n        y_train,\n        target_strategy=\"log1p\",\n    )\n)\n\nlog_validation_metrics, log_validation_predictions = (\n    evaluate_encoded_xgb_model(\n        log_xgb_model,\n        X_validation_encoded,\n        y_validation,\n        target_strategy=\"log1p\",\n    )\n)\n\nprint(\"Log-target best iteration:\")\nprint(log_xgb_model.best_iteration)\n\nprint(\"Log-target best validation score in log space:\")\nprint(log_xgb_model.best_score)\n\nprint(\"\\nLog-target training metrics in BDT:\")\ndisplay(pd.DataFrame([log_train_metrics]))\n\nprint(\"\\nLog-target validation metrics in BDT:\")\ndisplay(pd.DataFrame([log_validation_metrics]))",
+    "text_outputs": [
+      "Log-target best iteration:\n467\nLog-target best validation score in log space:\n0.12618076712765408\n\nLog-target training metrics in BDT:\n",
+      "      mae_bdt     rmse_bdt        r2  mape_percent  median_absolute_error_bdt  \\\n0  3100.15849  9188.091866  0.859628     11.414735                1544.356821   \n\n   p90_absolute_error_bdt  prediction_time_seconds  milliseconds_per_record  \n0             5855.088655                 0.081449                 0.007635  ",
+      "\nLog-target validation metrics in BDT:\n",
+      "       mae_bdt     rmse_bdt        r2  mape_percent  \\\n0  3571.573025  8842.536408  0.841546      12.68124   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  prediction_time_seconds  \\\n0                1689.224844             6454.955466                 0.018288   \n\n   milliseconds_per_record  \n0                  0.00799  "
+    ],
+    "type": "code"
+  },
+  {
+    "index": 37,
+    "source": "raw_evaluation_results = (\n    raw_xgb_model.evals_result()\n)\n\nraw_train_mae_history = (\n    raw_evaluation_results[\n        \"validation_0\"\n    ][\"mae\"]\n)\n\nraw_validation_mae_history = (\n    raw_evaluation_results[\n        \"validation_1\"\n    ][\"mae\"]\n)\n\nplt.figure(figsize=(9, 5))\n\nplt.plot(\n    raw_train_mae_history,\n    label=\"Training MAE\",\n)\n\nplt.plot(\n    raw_validation_mae_history,\n    label=\"Validation MAE\",\n)\n\nplt.axvline(\n    raw_xgb_model.best_iteration,\n    linestyle=\"--\",\n    label=\"Best iteration\",\n)\n\nplt.xlabel(\"Boosting iteration\")\nplt.ylabel(\"MAE in BDT\")\nplt.title(\"XGBoost Raw-Target Learning Curve\")\nplt.legend()\nplt.tight_layout()\n\nRAW_LEARNING_CURVE_PATH = (\n    XGB_FIGURES_DIR\n    / \"raw_target_learning_curve.png\"\n)\n\nplt.savefig(\n    RAW_LEARNING_CURVE_PATH,\n    dpi=200,\n    bbox_inches=\"tight\",\n)\n\nplt.show()\n\nprint(\"Saved:\", RAW_LEARNING_CURVE_PATH)",
+    "text_outputs": [
+      "<Figure size 900x500 with 1 Axes>",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/figures/xgboost/raw_target_learning_curve.png\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 38,
+    "source": "log_evaluation_results = (\n    log_xgb_model.evals_result()\n)\n\nlog_train_mae_history = (\n    log_evaluation_results[\n        \"validation_0\"\n    ][\"mae\"]\n)\n\nlog_validation_mae_history = (\n    log_evaluation_results[\n        \"validation_1\"\n    ][\"mae\"]\n)\n\nplt.figure(figsize=(9, 5))\n\nplt.plot(\n    log_train_mae_history,\n    label=\"Training MAE in log space\",\n)\n\nplt.plot(\n    log_validation_mae_history,\n    label=\"Validation MAE in log space\",\n)\n\nplt.axvline(\n    log_xgb_model.best_iteration,\n    linestyle=\"--\",\n    label=\"Best iteration\",\n)\n\nplt.xlabel(\"Boosting iteration\")\nplt.ylabel(\"MAE in log-rent space\")\nplt.title(\"XGBoost Log-Target Learning Curve\")\nplt.legend()\nplt.tight_layout()\n\nLOG_LEARNING_CURVE_PATH = (\n    XGB_FIGURES_DIR\n    / \"log_target_learning_curve.png\"\n)\n\nplt.savefig(\n    LOG_LEARNING_CURVE_PATH,\n    dpi=200,\n    bbox_inches=\"tight\",\n)\n\nplt.show()\n\nprint(\"Saved:\", LOG_LEARNING_CURVE_PATH)",
+    "text_outputs": [
+      "<Figure size 900x500 with 1 Axes>",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/figures/xgboost/log_target_learning_curve.png\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 39,
+    "source": "comparison_rows = [\n    flatten_model_result(\n        \"Dummy Median Baseline\",\n        dummy_train_metrics,\n        dummy_validation_metrics,\n        dummy_training_time,\n    ),\n    flatten_model_result(\n        \"Initial XGBoost\",\n        initial_train_metrics,\n        initial_validation_metrics,\n        initial_training_time,\n    ),\n    flatten_model_result(\n        \"Tuned XGBoost \u2014 Raw Target\",\n        raw_train_metrics,\n        raw_validation_metrics,\n        raw_training_time,\n    ),\n    flatten_model_result(\n        \"Tuned XGBoost \u2014 Log Target\",\n        log_train_metrics,\n        log_validation_metrics,\n        log_training_time,\n    ),\n]\n\nxgb_comparison_df = pd.DataFrame(\n    comparison_rows\n).sort_values(\n    \"validation_mae_bdt\",\n    ascending=True,\n)\n\nXGB_COMPARISON_PATH = (\n    METRICS_DIR\n    / \"xgboost_validation_comparison.csv\"\n)\n\nxgb_comparison_df.to_csv(\n    XGB_COMPARISON_PATH,\n    index=False,\n)\n\ndisplay(xgb_comparison_df)\n\nprint(\"Saved:\", XGB_COMPARISON_PATH)",
+    "text_outputs": [
+      "                   model_name  training_time_seconds  train_mae_bdt  \\\n3  Tuned XGBoost \u2014 Log Target               4.692096    3100.158490   \n1             Initial XGBoost               0.718616    2914.708589   \n2  Tuned XGBoost \u2014 Raw Target               6.230687    3237.689324   \n0       Dummy Median Baseline               0.005857    9785.462130   \n\n   validation_mae_bdt  validation_rmse_bdt  validation_r2  \\\n3         3571.573025          8842.536408       0.841546   \n1         3648.653303          8700.479100       0.846596   \n2         3683.357225          8615.813933       0.849568   \n0         9648.186981         23000.801441      -0.072099   \n\n   validation_mape_percent  validation_median_absolute_error_bdt  \\\n3                12.681240                           1689.224844   \n1                13.444639                           1785.576172   \n2                13.567591                           1807.495117   \n0                32.733671                           5000.000000   \n\n   validation_p90_absolute_error_bdt  train_validation_mae_gap_bdt  \\\n3                        6454.955466                    471.414536   \n1                        6639.425000                    733.944714   \n2                        6792.076953                    445.667900   \n0                       18200.000000                   -137.275149   \n\n   validation_prediction_time_seconds  \n3                            0.018288  \n1                            0.028925  \n2                            0.016739  \n0                            0.000000  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/metrics/xgboost_validation_comparison.csv\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 40,
+    "source": "if (\n    log_validation_metrics[\"mae_bdt\"]\n    < raw_validation_metrics[\"mae_bdt\"]\n):\n    chosen_model = log_xgb_model\n    chosen_target_strategy = \"log1p\"\n\n    chosen_train_metrics = (\n        log_train_metrics\n    )\n\n    chosen_validation_metrics = (\n        log_validation_metrics\n    )\n\n    chosen_train_predictions = (\n        log_train_predictions\n    )\n\n    chosen_validation_predictions = (\n        log_validation_predictions\n    )\n\n    chosen_training_time = (\n        log_training_time\n    )\nelse:\n    chosen_model = raw_xgb_model\n    chosen_target_strategy = \"raw\"\n\n    chosen_train_metrics = (\n        raw_train_metrics\n    )\n\n    chosen_validation_metrics = (\n        raw_validation_metrics\n    )\n\n    chosen_train_predictions = (\n        raw_train_predictions\n    )\n\n    chosen_validation_predictions = (\n        raw_validation_predictions\n    )\n\n    chosen_training_time = (\n        raw_training_time\n    )\n\nprint(\n    \"Selected XGBoost target strategy:\",\n    chosen_target_strategy,\n)\n\nprint(\n    \"Selected validation MAE:\",\n    round(\n        chosen_validation_metrics[\"mae_bdt\"],\n        2,\n    ),\n)\n\nprint(\n    \"Selected best iteration:\",\n    chosen_model.best_iteration,\n)",
+    "text_outputs": [
+      "Selected XGBoost target strategy: log1p\nSelected validation MAE: 3571.57\nSelected best iteration: 467\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 41,
+    "source": "validation_results_df = validation_df[\n    [\n        \"record_id\",\n        \"location_raw\",\n        \"broad_area\",\n        \"micro_area\",\n        \"model_micro_area\",\n        \"micro_area_support_count\",\n        \"area_sqft\",\n        \"bedrooms\",\n        \"bathrooms\",\n        \"base_rent_bdt\",\n    ]\n].copy()\n\nvalidation_results_df[\n    \"predicted_rent_bdt\"\n] = chosen_validation_predictions\n\nvalidation_results_df[\"residual_bdt\"] = (\n    validation_results_df[\n        \"base_rent_bdt\"\n    ]\n    - validation_results_df[\n        \"predicted_rent_bdt\"\n    ]\n)\n\nvalidation_results_df[\n    \"absolute_error_bdt\"\n] = validation_results_df[\n    \"residual_bdt\"\n].abs()\n\nvalidation_results_df[\n    \"absolute_percentage_error\"\n] = (\n    validation_results_df[\n        \"absolute_error_bdt\"\n    ]\n    / validation_results_df[\n        \"base_rent_bdt\"\n    ]\n    * 100\n)\n\nVALIDATION_PREDICTIONS_PATH = (\n    METRICS_DIR\n    / \"xgboost_validation_predictions.csv\"\n)\n\nvalidation_results_df.to_csv(\n    VALIDATION_PREDICTIONS_PATH,\n    index=False,\n)\n\ndisplay(validation_results_df.head(20))\n\nprint(\"Saved:\", VALIDATION_PREDICTIONS_PATH)",
+    "text_outputs": [
+      "    record_id                                       location_raw  \\\n0   DN-000004                          Gulshan 1, Gulshan, Dhaka   \n1   DN-000006                             Bashundhara R-A, Dhaka   \n2   DN-000018                          Block K, Baridhara, Dhaka   \n3   DN-000030                          Rajabazar, Tejgaon, Dhaka   \n4   DN-000038                    Block G, Bashundhara R-A, Dhaka   \n5   DN-000050                    Block A, Bashundhara R-A, Dhaka   \n6   DN-000055                    Block G, Bashundhara R-A, Dhaka   \n7   DN-000058                                    Malibagh, Dhaka   \n8   DN-000060      West Dhanmondi and Shangkar, Dhanmondi, Dhaka   \n9   DN-000062                    Block F, Bashundhara R-A, Dhaka   \n10  DN-000079                                   Dhanmondi, Dhaka   \n11  DN-000080  Kamal Sarani, South Pirerbag, Pirerbag, Mirpur...   \n12  DN-000093                    Block G, Bashundhara R-A, Dhaka   \n13  DN-000094                            Sector 5, Uttara, Dhaka   \n14  DN-000096                    Block G, Bashundhara R-A, Dhaka   \n15  DN-000110                      Middle Monipur, Mirpur, Dhaka   \n16  DN-000113                          Block K, Baridhara, Dhaka   \n17  DN-000133                           Sector 11, Uttara, Dhaka   \n18  DN-000139                           Kajla, Jatra Bari, Dhaka   \n19  DN-000141  Block A, Kaderabad Housing Society, Bosila, Mo...   \n\n         broad_area                   micro_area             model_micro_area  \\\n0           Gulshan                    Gulshan 1                    Gulshan 1   \n1   Bashundhara R/A              Bashundhara R/A        OTHER_BASHUNDHARA_R_A   \n2         Baridhara                      Block K                      Block K   \n3           Tejgaon                    Rajabazar                    Rajabazar   \n4   Bashundhara R/A                      Block G                      Block G   \n5   Bashundhara R/A                      Block A                      Block A   \n6   Bashundhara R/A                      Block G                      Block G   \n7          Malibagh                     Malibagh                     Malibagh   \n8         Dhanmondi  West Dhanmondi And Shangkar  West Dhanmondi And Shangkar   \n9   Bashundhara R/A                      Block F                      Block F   \n10        Dhanmondi                    Dhanmondi                    Dhanmondi   \n11           Mirpur                     Pirerbag                     Pirerbag   \n12  Bashundhara R/A                      Block G                      Block G   \n13           Uttara                     Sector 5                     Sector 5   \n14  Bashundhara R/A                      Block G                      Block G   \n15           Mirpur               Middle Monipur                 OTHER_MIRPUR   \n16        Baridhara                      Block K                      Block K   \n17           Uttara                    Sector 11                    Sector 11   \n18       Jatra Bari                        Kajla             OTHER_JATRA_BARI   \n19      Mohammadpur                       Bosila                       Bosila   \n\n    micro_area_support_count  area_sqft  bedrooms  bathrooms  base_rent_bdt  \\\n0                         82       2200         3          4          75000   \n1                         17       3000         4          5          50000   \n2                         34       3000         4          4         160000   \n3                         43        650         2          2          18000   \n4                        121       1750         3          4          30000   \n5                         79       1860         3          4          38000   \n6                        121       1400         3          3          28000   \n7                        109       1300         3          3          30000   \n8                         94       1000         3          2          18000   \n9                         99       1800         3          4          30000   \n10                       290       2660         3          4          85000   \n11                       231        800         2          2          13000   \n12                       121       2300         4          3          32000   \n13                        87        950         2          3          26000   \n14                       121       1600         3          3          25000   \n15                        21       1250         3          3          16000   \n16                        34       3000         3          4         240000   \n17                        96       1550         3          4          26000   \n18                         2       1000         3          2          15000   \n19                        72       1500         3          3          25000   \n\n    predicted_rent_bdt  residual_bdt  absolute_error_bdt  \\\n0         71069.643064   3930.356936         3930.356936   \n1         56762.272407  -6762.272407         6762.272407   \n2        199405.584622 -39405.584622        39405.584622   \n3         17899.457644    100.542356          100.542356   \n4         30890.101910   -890.101910          890.101910   \n5         34746.602645   3253.397355         3253.397355   \n6         26495.924153   1504.075847         1504.075847   \n7         25490.613957   4509.386043         4509.386043   \n8         20231.871405  -2231.871405         2231.871405   \n9         31986.859682  -1986.859682         1986.859682   \n10        59899.642178  25100.357822        25100.357822   \n11        11630.288262   1369.711738         1369.711738   \n12        45681.790420 -13681.790420        13681.790420   \n13        18855.448205   7144.551795         7144.551795   \n14        26748.143583  -1748.143583         1748.143583   \n15        18312.179699  -2312.179699         2312.179699   \n16       206957.085927  33042.914073        33042.914073   \n17        30864.629474  -4864.629474         4864.629474   \n18        14918.367180     81.632820           81.632820   \n19        23933.027016   1066.972984         1066.972984   \n\n    absolute_percentage_error  \n0                    5.240476  \n1                   13.524545  \n2                   24.628490  \n3                    0.558569  \n4                    2.967006  \n5                    8.561572  \n6                    5.371699  \n7                   15.031287  \n8                   12.399286  \n9                    6.622866  \n10                  29.529833  \n11                  10.536244  \n12                  42.755595  \n13                  27.479045  \n14                   6.992574  \n15                  14.451123  \n16                  13.767881  \n17                  18.710113  \n18                   0.544219  \n19                   4.267892  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/metrics/xgboost_validation_predictions.csv\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 42,
+    "source": "plt.figure(figsize=(8, 6))\n\nplt.scatter(\n    validation_results_df[\n        \"base_rent_bdt\"\n    ],\n    validation_results_df[\n        \"predicted_rent_bdt\"\n    ],\n    alpha=0.35,\n)\n\nminimum_value = min(\n    validation_results_df[\n        \"base_rent_bdt\"\n    ].min(),\n    validation_results_df[\n        \"predicted_rent_bdt\"\n    ].min(),\n)\n\nmaximum_value = max(\n    validation_results_df[\n        \"base_rent_bdt\"\n    ].max(),\n    validation_results_df[\n        \"predicted_rent_bdt\"\n    ].max(),\n)\n\nplt.plot(\n    [minimum_value, maximum_value],\n    [minimum_value, maximum_value],\n    linestyle=\"--\",\n)\n\nplt.xlabel(\"Actual monthly rent (BDT)\")\nplt.ylabel(\"Predicted monthly rent (BDT)\")\nplt.title(\"XGBoost: Actual vs Predicted Rent\")\nplt.tight_layout()\n\nACTUAL_PREDICTED_FIGURE_PATH = (\n    XGB_FIGURES_DIR\n    / \"actual_vs_predicted.png\"\n)\n\nplt.savefig(\n    ACTUAL_PREDICTED_FIGURE_PATH,\n    dpi=200,\n    bbox_inches=\"tight\",\n)\n\nplt.show()\n\nprint(\n    \"Saved:\",\n    ACTUAL_PREDICTED_FIGURE_PATH,\n)",
+    "text_outputs": [
+      "<Figure size 800x600 with 1 Axes>",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/figures/xgboost/actual_vs_predicted.png\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 43,
+    "source": "plt.figure(figsize=(8, 5))\n\nplt.hist(\n    validation_results_df[\n        \"residual_bdt\"\n    ],\n    bins=50,\n)\n\nplt.axvline(\n    0,\n    linestyle=\"--\",\n)\n\nplt.xlabel(\n    \"Residual: actual rent - predicted rent (BDT)\"\n)\n\nplt.ylabel(\"Number of records\")\n\nplt.title(\n    \"XGBoost Validation Residual Distribution\"\n)\n\nplt.tight_layout()\n\nRESIDUAL_FIGURE_PATH = (\n    XGB_FIGURES_DIR\n    / \"validation_residual_distribution.png\"\n)\n\nplt.savefig(\n    RESIDUAL_FIGURE_PATH,\n    dpi=200,\n    bbox_inches=\"tight\",\n)\n\nplt.show()\n\nprint(\"Saved:\", RESIDUAL_FIGURE_PATH)",
+    "text_outputs": [
+      "<Figure size 800x500 with 1 Axes>",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/figures/xgboost/validation_residual_distribution.png\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 44,
+    "source": "largest_errors_df = (\n    validation_results_df.sort_values(\n        \"absolute_error_bdt\",\n        ascending=False,\n    )\n    .head(30)\n)\n\ndisplay(\n    largest_errors_df[\n        [\n            \"record_id\",\n            \"location_raw\",\n            \"area_sqft\",\n            \"bedrooms\",\n            \"bathrooms\",\n            \"base_rent_bdt\",\n            \"predicted_rent_bdt\",\n            \"absolute_error_bdt\",\n            \"absolute_percentage_error\",\n        ]\n    ]\n)\n\nLARGEST_ERRORS_PATH = (\n    METRICS_DIR\n    / \"xgboost_largest_validation_errors.csv\"\n)\n\nlargest_errors_df.to_csv(\n    LARGEST_ERRORS_PATH,\n    index=False,\n)\n\nprint(\"Saved:\", LARGEST_ERRORS_PATH)",
+    "text_outputs": [
+      "      record_id                          location_raw  area_sqft  bedrooms  \\\n23    DN-000182             Gulshan 2, Gulshan, Dhaka       2800         4   \n222   DN-001737                      Baridhara, Dhaka       3850         3   \n1634  DN-018936             Gulshan 2, Gulshan, Dhaka       3200         4   \n1446  DN-016537                      Baridhara, Dhaka       4550         4   \n50    DN-000388       Block A, Bashundhara R-A, Dhaka       1450         3   \n81    DN-000598                 Mohakhali DOHS, Dhaka       2750         3   \n127   DN-001023             Gulshan 1, Gulshan, Dhaka       3500         4   \n1421  DN-016172             Gulshan 2, Gulshan, Dhaka       3267         4   \n89    DN-000672             Block K, Baridhara, Dhaka       2800         3   \n2050  DN-024851  Avenue 6, Mirpur DOHS, Mirpur, Dhaka       2200         3   \n147   DN-001149             Block K, Baridhara, Dhaka       2650         3   \n129   DN-001042             Gulshan 2, Gulshan, Dhaka       2350         3   \n48    DN-000378             Block J, Baridhara, Dhaka       3100         4   \n1423  DN-016217                 Baridhara DOHS, Dhaka       2800         4   \n1345  DN-015321              Sector 14, Uttara, Dhaka       1300         3   \n1677  DN-019363             Gulshan 2, Gulshan, Dhaka       2850         4   \n162   DN-001227             Gulshan 2, Gulshan, Dhaka       3187         3   \n2278  DN-028637                      Baridhara, Dhaka       2400         3   \n1287  DN-014609             Gulshan 1, Gulshan, Dhaka       2400         3   \n668   DN-006677             Block K, Baridhara, Dhaka       1700         3   \n1500  DN-017308             Gulshan 1, Gulshan, Dhaka       2500         3   \n107   DN-000895  Avenue 3, Mirpur DOHS, Mirpur, Dhaka        920         3   \n193   DN-001420       Block G, Bashundhara R-A, Dhaka       1600         4   \n152   DN-001170     Block G, Section 1, Mirpur, Dhaka       1350         3   \n2     DN-000018             Block K, Baridhara, Dhaka       3000         4   \n225   DN-001758             Gulshan 2, Gulshan, Dhaka       2550         3   \n86    DN-000631                         Banani, Dhaka       2600         4   \n224   DN-001755               Sector 1, Uttara, Dhaka       1650         3   \n227   DN-001803                      Dhanmondi, Dhaka       3000         3   \n16    DN-000113             Block K, Baridhara, Dhaka       3000         3   \n\n      bathrooms  base_rent_bdt  predicted_rent_bdt  absolute_error_bdt  \\\n23            4         250000       120723.490302       129276.509698   \n222           3         350000       223128.990163       126871.009837   \n1634          4         250000       148504.980393       101495.019607   \n1446          4         350000       263169.764566        86830.235434   \n50            3         120000        33397.410243        86602.589757   \n81            3         150000        66634.371171        83365.628829   \n127           4         100000       167803.320022        67803.320022   \n1421          4          85000       148504.980393        63504.980393   \n89            3         110000       173357.672890        63357.672890   \n2050          3         100000        36918.731891        63081.268109   \n147           3         100000       160983.790456        60983.790456   \n129           3         150000        89263.719500        60736.280500   \n48            4         150000        91420.319567        58579.680433   \n1423          4         140000        84620.241015        55379.758985   \n1345          3          80000        24661.143908        55338.856092   \n1677          4          70000       120723.490302        50723.490302   \n162           3          80000       128472.298990        48472.298990   \n2278          4          65000       111979.661106        46979.661106   \n1287          3          50000        96768.882627        46768.882627   \n668           3          41000        82302.006591        41302.006591   \n1500          3          60000       100996.109399        40996.109399   \n107           3          65000        24240.385890        40759.614110   \n193           4          70000        29272.421644        40727.578356   \n152           3          60000        20051.915568        39948.084432   \n2             4         160000       199405.584622        39405.584622   \n225           3         140000       101445.274514        38554.725486   \n86            4         120000        82114.393552        37885.606448   \n224           4          70000        36422.510640        33577.489360   \n227           4         115000        81680.758002        33319.241998   \n16            4         240000       206957.085927        33042.914073   \n\n      absolute_percentage_error  \n23                    51.710604  \n222                   36.248860  \n1634                  40.598008  \n1446                  24.808639  \n50                    72.168825  \n81                    55.577086  \n127                   67.803320  \n1421                  74.711742  \n89                    57.597884  \n2050                  63.081268  \n147                   60.983790  \n129                   40.490854  \n48                    39.053120  \n1423                  39.556971  \n1345                  69.173570  \n1677                  72.462129  \n162                   60.590374  \n2278                  72.276402  \n1287                  93.537765  \n668                  100.736601  \n1500                  68.326849  \n107                   62.707099  \n193                   58.182255  \n152                   66.580141  \n2                     24.628490  \n225                   27.539090  \n86                    31.571339  \n224                   47.967842  \n227                   28.973254  \n16                    13.767881  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/metrics/xgboost_largest_validation_errors.csv\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 45,
+    "source": "validation_results_df[\n    \"micro_area_support_level\"\n] = pd.cut(\n    validation_results_df[\n        \"micro_area_support_count\"\n    ],\n    bins=[\n        -np.inf,\n        29,\n        99,\n        np.inf,\n    ],\n    labels=[\n        \"low\",\n        \"normal\",\n        \"high\",\n    ],\n)\n\nvalidation_results_df[\"rent_range\"] = pd.cut(\n    validation_results_df[\n        \"base_rent_bdt\"\n    ],\n    bins=[\n        -np.inf,\n        15_000,\n        30_000,\n        60_000,\n        np.inf,\n    ],\n    labels=[\n        \"below_15000\",\n        \"15000_to_30000\",\n        \"30001_to_60000\",\n        \"above_60000\",\n    ],\n)\n\nvalidation_results_df[\"area_range\"] = pd.cut(\n    validation_results_df[\"area_sqft\"],\n    bins=[\n        -np.inf,\n        700,\n        1000,\n        1500,\n        2500,\n        np.inf,\n    ],\n    labels=[\n        \"up_to_700\",\n        \"701_to_1000\",\n        \"1001_to_1500\",\n        \"1501_to_2500\",\n        \"above_2500\",\n    ],\n)\n\nprint(\"Evaluation segments created.\")",
+    "text_outputs": [
+      "Evaluation segments created.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 46,
+    "source": "def calculate_segment_metrics(\n    dataframe,\n    segment_column,\n):\n    rows = []\n\n    for segment_value, group in dataframe.groupby(\n        segment_column,\n        dropna=False,\n        observed=False,\n    ):\n        if len(group) == 0:\n            continue\n\n        metrics = calculate_regression_metrics(\n            group[\"base_rent_bdt\"],\n            group[\"predicted_rent_bdt\"],\n        )\n\n        rows.append({\n            \"segment\": str(segment_value),\n            \"record_count\": int(len(group)),\n            **metrics,\n        })\n\n    return (\n        pd.DataFrame(rows)\n        .sort_values(\n            \"mae_bdt\",\n            ascending=False,\n        )\n        .reset_index(drop=True)\n    )",
+    "text_outputs": [],
+    "type": "code"
+  },
+  {
+    "index": 47,
+    "source": "segment_definitions = {\n    \"broad_area\": \"broad_area\",\n    \"model_micro_area\": \"model_micro_area\",\n    \"micro_area_support\": (\n        \"micro_area_support_level\"\n    ),\n    \"bedroom_count\": \"bedrooms\",\n    \"bathroom_count\": \"bathrooms\",\n    \"rent_range\": \"rent_range\",\n    \"area_range\": \"area_range\",\n}\n\nsegment_result_tables = {}\n\nfor output_name, segment_column in (\n    segment_definitions.items()\n):\n    result_df = calculate_segment_metrics(\n        validation_results_df,\n        segment_column,\n    )\n\n    segment_result_tables[\n        output_name\n    ] = result_df\n\n    output_path = (\n        SEGMENT_DIR\n        / f\"xgboost_by_{output_name}.csv\"\n    )\n\n    result_df.to_csv(\n        output_path,\n        index=False,\n    )\n\n    print(\"\\nSegment:\", output_name)\n    display(result_df.head(20))\n    print(\"Saved:\", output_path)",
+    "text_outputs": [
+      "\nSegment: broad_area\n",
+      "            segment  record_count       mae_bdt      rmse_bdt        r2  \\\n0         Baridhara            13  46006.696731  56849.282632  0.715439   \n1    Mohakhali DOHS             3  37679.427306  50964.908393 -0.240280   \n2           Gulshan            34  32213.463456  42062.467284  0.430830   \n3            Banani            16  17510.496766  21322.700769  0.064182   \n4    Baridhara DOHS             8  16642.988903  22786.941420  0.470833   \n5      Banglamotors             1  10684.216829  10684.216829       NaN   \n6       Banani DOHS             2   9689.852092  10943.328690  0.808390   \n7             Turag             1   7824.984233   7824.984233       NaN   \n8             Demra             1   7173.272795   7173.272795       NaN   \n9          Paribagh             1   6820.040263   6820.040263       NaN   \n10         Shahbagh             1   6789.412289   6789.412289       NaN   \n11        Dhanmondi            70   6159.642756   9088.352984  0.849508   \n12          Niketan             4   5730.340096   6613.884013 -0.620128   \n13  Bashundhara R/A           125   5545.619991  10861.137290  0.426701   \n14          Nikunja             7   5333.731639   7279.530246  0.594821   \n15           Uttara           194   5254.057109   8365.099736  0.689354   \n16         Lalmatia             7   4658.077456   5154.268221  0.678935   \n17     Kalachandpur            20   4126.205583   8541.781791  0.690782   \n18         Sutrapur            18   4084.013679   6539.863166  0.267588   \n19         Bangshal             3   3956.412429   5539.952971  0.550131   \n\n    mape_percent  median_absolute_error_bdt  p90_absolute_error_bdt  \n0      36.038718               41302.006591            82135.722926  \n1      32.863554               29017.377664            72495.978596  \n2      33.216106               26781.806461            62674.370425  \n3      20.917444               16098.941762            31168.611514  \n4      24.272925               10770.225379            31440.990479  \n5      35.614056               10684.216829            10684.216829  \n6       8.560527                9689.852092            13758.322802  \n7      39.124921                7824.984233             7824.984233  \n8      95.643637                7173.272795             7173.272795  \n9      21.312626                6820.040263             6820.040263  \n10     20.573977                6789.412289             6789.412289  \n11     14.189624                3266.602159            14420.862936  \n12     16.864023                5746.401480             9274.439945  \n13     14.789504                3191.436331            13044.347730  \n14     18.442607                2125.233376            11194.715446  \n15     17.116935                3141.151982            11589.131375  \n16     15.960824                5662.046873             6831.243887  \n17     15.765355                1405.917336             8434.013275  \n18     18.689966                2788.114205             7447.563892  \n19     16.975726                1217.410981             7795.920869  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/segment_evaluation/xgboost_by_broad_area.csv\n\nSegment: model_micro_area\n",
+      "                 segment  record_count       mae_bdt      rmse_bdt         r2  \\\n0              Baridhara             5  59245.286244  72780.738657   0.613242   \n1                Block K             5  47618.393727  49160.364992   0.456198   \n2              Gulshan 2            18  38212.292070  50336.820242   0.365474   \n3   OTHER_MOHAKHALI_DOHS             3  37679.427306  50964.908393  -0.240280   \n4              Gulshan 1            16  25464.781265  30151.928567   0.246310   \n5        OTHER_BARIDHARA             3  21256.219218  33887.289343   0.606281   \n6                 Banani            16  17510.496766  21322.700769   0.064182   \n7         Baridhara DOHS             8  16642.988903  22786.941420   0.470833   \n8     OTHER_BANGLAMOTORS             1  10684.216829  10684.216829        NaN   \n9                Block A            13  10646.164695  24579.689388   0.031223   \n10              Sector 1             8  10422.297410  14717.015219  -0.173932   \n11     OTHER_BANANI_DOHS             2   9689.852092  10943.328690   0.808390   \n12              Sector 6             7   8710.878266  12438.163347   0.587243   \n13             Dhanmondi            44   8461.877046  11261.608191   0.778461   \n14               Block B            16   7854.887874  11282.143424   0.696778   \n15           OTHER_TURAG             1   7824.984233   7824.984233        NaN   \n16             Sector 14            17   7764.186720  14839.074523   0.124078   \n17          Monipuripara             4   7478.613974   8953.462864 -25.721499   \n18                  Wari             5   7442.390998  11263.496140  -1.239872   \n19              Sector 4            14   7372.366635   9767.281856   0.594642   \n\n    mape_percent  median_absolute_error_bdt  p90_absolute_error_bdt  \n0      31.250306               46979.661106           110854.700076  \n1      51.542930               41302.006591            62408.119917  \n2      32.473039               30127.818224            74901.992157  \n3      32.863554               29017.377664            72495.978596  \n4      34.052057               25728.511615            43882.496013  \n5      18.179055                2635.932719            47390.930890  \n6      20.917444               16098.941762            31168.611514  \n7      24.272925               10770.225379            31440.990479  \n8      35.614056               10684.216829            10684.216829  \n9      18.133975                4574.922533            10396.195680  \n10     20.358732                6676.980273            22756.528052  \n11      8.560527                9689.852092            13758.322802  \n12     16.512378                4960.467136            19298.589356  \n13     16.451990                6846.201855            18696.493379  \n14     17.782456                4058.877448            18705.914012  \n15     39.124921                7824.984233             7824.984233  \n16     21.563968                2927.364720            14225.812420  \n17     22.522415                6752.466948            13006.885644  \n18     25.335475                2173.213649            17677.801456  \n19     20.855025                4779.076264            17631.849902  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/segment_evaluation/xgboost_by_model_micro_area.csv\n\nSegment: micro_area_support\n",
+      "  segment  record_count      mae_bdt     rmse_bdt        r2  mape_percent  \\\n0  normal           837  3932.716092  9842.953275  0.853936     12.765311   \n1    high          1097  3524.611836  8659.647897  0.833448     12.357736   \n2     low           355  2865.205920  6633.838914  0.790075     13.482693   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  \n0                1663.388839             6858.364003  \n1                1683.150692             6484.066234  \n2                1735.417135             5058.308399  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/segment_evaluation/xgboost_by_micro_area_support.csv\n\nSegment: bedroom_count\n",
+      "  segment  record_count       mae_bdt      rmse_bdt        r2  mape_percent  \\\n0       4           120  13212.014621  24267.641065  0.808476     18.895730   \n1       5             6  10554.415088  12590.074132  0.885276     18.576512   \n2       3          1135   4328.930897   9471.777245  0.774577     13.566619   \n3       2           977   1588.825971   2352.717358  0.703872     10.925265   \n4       1            51   1194.958197   1550.928309  0.524374     11.300277   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  \n0                4937.495850            31824.766118  \n1                8854.808197            19039.628974  \n2                2198.061143             8034.270977  \n3                1209.917140             3218.996266  \n4                1101.485749             2421.745371  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/segment_evaluation/xgboost_by_bedroom_count.csv\n\nSegment: bathroom_count\n",
+      "  segment  record_count       mae_bdt      rmse_bdt        r2  mape_percent  \\\n0       5            20  11825.722185  14440.519032  0.932438     16.287095   \n1       4           207  10619.577242  19824.864043  0.799780     17.993497   \n2       6             1   6919.803044   6919.803044       NaN      5.766503   \n3       3           714   4963.670407  11018.462142  0.703335     14.525197   \n4       2          1112   1694.641142   2337.820475  0.692435     10.823760   \n5       1           235   1298.477866   1652.187187  0.598176     10.911420   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  \n0               10516.899258            23644.247167  \n1                4604.263705            27983.051740  \n2                6919.803044             6919.803044  \n3                2551.192883             8945.709614  \n4                1318.424537             3537.645982  \n5                1145.103844             2710.545594  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/segment_evaluation/xgboost_by_bathroom_count.csv\n\nSegment: rent_range\n",
+      "          segment  record_count       mae_bdt      rmse_bdt        r2  \\\n0     above_60000            85  31072.825304  40592.926425  0.519835   \n1  30001_to_60000           234   6689.653346   9847.992677 -0.643498   \n2  15000_to_30000          1059   2564.420397   3531.632630  0.320485   \n3     below_15000           911   1375.456005   1818.867746  0.029095   \n\n   mape_percent  median_absolute_error_bdt  p90_absolute_error_bdt  \n0     29.263352               25100.357822            63247.110978  \n1     15.711814                4566.961543            14156.456091  \n2     11.853594                1967.584653             5326.325828  \n3     11.317730                1092.029542             2831.722742  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/segment_evaluation/xgboost_by_rent_range.csv\n\nSegment: area_range\n",
+      "        segment  record_count       mae_bdt      rmse_bdt        r2  \\\n0    above_2500            57  31058.925721  42790.119622  0.618271   \n1  1501_to_2500           298   7646.945111  12144.972318  0.574749   \n2  1001_to_1500           757   3000.858894   5589.156241  0.511857   \n3   701_to_1000           640   1806.301768   2917.722457  0.508511   \n4     up_to_700           537   1300.742890   1704.468860  0.581855   \n\n   mape_percent  median_absolute_error_bdt  p90_absolute_error_bdt  \n0     25.897378               23506.189238            65224.316245  \n1     18.026365                4282.907559            18501.303888  \n2     12.425211                2034.856179             5838.073175  \n3     11.177347                1413.539065             3456.210086  \n4     10.465481                1030.800853             2875.527814  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/segment_evaluation/xgboost_by_area_range.csv\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 48,
+    "source": "encoded_feature_names = (\n    final_preprocessor.get_feature_names_out()\n)\n\nENCODED_FEATURE_NAMES_PATH = (\n    XGB_ARTIFACT_DIR\n    / \"encoded_feature_names.csv\"\n)\n\npd.DataFrame({\n    \"feature\": encoded_feature_names\n}).to_csv(\n    ENCODED_FEATURE_NAMES_PATH,\n    index=False,\n)\n\nprint(\n    \"Encoded feature count:\",\n    len(encoded_feature_names),\n)\n\nprint(\n    \"Saved:\",\n    ENCODED_FEATURE_NAMES_PATH,\n)",
+    "text_outputs": [
+      "Encoded feature count: 268\nSaved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/encoded_feature_names.csv\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 49,
+    "source": "feature_importance_df = pd.DataFrame({\n    \"feature\": encoded_feature_names,\n    \"importance\": (\n        chosen_model.feature_importances_\n    ),\n}).sort_values(\n    \"importance\",\n    ascending=False,\n)\n\nFEATURE_IMPORTANCE_PATH = (\n    METRICS_DIR\n    / \"xgboost_feature_importance.csv\"\n)\n\nfeature_importance_df.to_csv(\n    FEATURE_IMPORTANCE_PATH,\n    index=False,\n)\n\ndisplay(feature_importance_df.head(30))\n\nprint(\"Saved:\", FEATURE_IMPORTANCE_PATH)",
+    "text_outputs": [
+      "                                               feature  importance\n18                     categorical__broad_area_Gulshan    0.062165\n9                    categorical__broad_area_Baridhara    0.052060\n265                               numerical__area_sqft    0.036540\n267                               numerical__bathrooms    0.036211\n40                      categorical__broad_area_Mirpur    0.028905\n4                       categorical__broad_area_Banani    0.021771\n13                  categorical__broad_area_Cantonment    0.021670\n14                categorical__broad_area_Dakshin Khan    0.020129\n77                categorical__model_micro_area_Banani    0.018276\n43                 categorical__broad_area_Mohammadpur    0.016676\n166      categorical__model_micro_area_OTHER_BARIDHARA    0.016174\n101            categorical__model_micro_area_Dhanmondi    0.016048\n143          categorical__model_micro_area_Mirpur DOHS    0.015177\n114            categorical__model_micro_area_Gulshan 2    0.014592\n92               categorical__model_micro_area_Bochila    0.013613\n10              categorical__broad_area_Baridhara DOHS    0.013134\n113            categorical__model_micro_area_Gulshan 1    0.012469\n98   categorical__model_micro_area_Chandrima Model ...    0.011978\n44                   categorical__broad_area_Motijheel    0.011899\n170   categorical__model_micro_area_OTHER_DAKSHIN_KHAN    0.011210\n247  categorical__model_micro_area_South Banasree P...    0.010904\n63                     categorical__broad_area_Tejgaon    0.010795\n209         categorical__model_micro_area_OTHER_UTTARA    0.010087\n12             categorical__broad_area_Bashundhara R/A    0.009924\n146          categorical__model_micro_area_Mohammadpur    0.008731\n16                   categorical__broad_area_Dhanmondi    0.008488\n66                      categorical__broad_area_Uttara    0.008378\n162    categorical__model_micro_area_OTHER_BANANI_DOHS    0.008295\n241          categorical__model_micro_area_Shantinagar    0.008137\n153            categorical__model_micro_area_Nikunja 2    0.007965",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/metrics/xgboost_feature_importance.csv\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 50,
+    "source": "top_feature_importance_df = (\n    feature_importance_df.head(25)\n    .sort_values(\n        \"importance\",\n        ascending=True,\n    )\n)\n\nplt.figure(figsize=(9, 8))\n\nplt.barh(\n    top_feature_importance_df[\n        \"feature\"\n    ],\n    top_feature_importance_df[\n        \"importance\"\n    ],\n)\n\nplt.xlabel(\"XGBoost importance\")\nplt.ylabel(\"Encoded feature\")\nplt.title(\"Top 25 XGBoost Feature Importances\")\nplt.tight_layout()\n\nFEATURE_IMPORTANCE_FIGURE_PATH = (\n    XGB_FIGURES_DIR\n    / \"feature_importance_top_25.png\"\n)\n\nplt.savefig(\n    FEATURE_IMPORTANCE_FIGURE_PATH,\n    dpi=200,\n    bbox_inches=\"tight\",\n)\n\nplt.show()\n\nprint(\n    \"Saved:\",\n    FEATURE_IMPORTANCE_FIGURE_PATH,\n)",
+    "text_outputs": [
+      "<Figure size 900x800 with 1 Axes>",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/figures/xgboost/feature_importance_top_25.png\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 51,
+    "source": "## Unseen Micro-Area Challenge\n\nThe selected XGBoost configuration is retrained on the challenge-training\nsubset using the selected number of boosting rounds. Complete micro-areas\nheld outside that subset are then evaluated.",
+    "text_outputs": [],
+    "type": "markdown"
+  },
+  {
+    "index": 52,
+    "source": "chosen_best_iteration = getattr(\n    chosen_model,\n    \"best_iteration\",\n    None,\n)\n\nif chosen_best_iteration is not None:\n    effective_n_estimators = (\n        int(chosen_best_iteration) + 1\n    )\nelse:\n    effective_n_estimators = int(\n        searched_n_estimators\n    )\n\nprint(\n    \"Boosting rounds used for challenge models:\",\n    effective_n_estimators,\n)",
+    "text_outputs": [
+      "Boosting rounds used for challenge models: 468\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 53,
+    "source": "def train_and_evaluate_challenge_model(\n    training_dataframe,\n    challenge_dataframe,\n    feature_columns,\n    categorical_features,\n    numerical_features,\n    target_strategy,\n):\n    challenge_preprocessor = (\n        create_preprocessor(\n            categorical_features=(\n                categorical_features\n            ),\n            numerical_features=(\n                numerical_features\n            ),\n        )\n    )\n\n    X_challenge_train = (\n        challenge_preprocessor.fit_transform(\n            training_dataframe[\n                feature_columns\n            ]\n        )\n    )\n\n    X_challenge_evaluation = (\n        challenge_preprocessor.transform(\n            challenge_dataframe[\n                feature_columns\n            ]\n        )\n    )\n\n    y_challenge_train = (\n        training_dataframe[\n            TARGET_COLUMN\n        ].to_numpy()\n    )\n\n    y_challenge_evaluation = (\n        challenge_dataframe[\n            TARGET_COLUMN\n        ].to_numpy()\n    )\n\n    if target_strategy == \"log1p\":\n        fitted_target = np.log1p(\n            y_challenge_train\n        )\n    else:\n        fitted_target = y_challenge_train\n\n    challenge_model = xgb.XGBRegressor(\n        objective=\"reg:squarederror\",\n        n_estimators=effective_n_estimators,\n        tree_method=\"hist\",\n        eval_metric=\"mae\",\n        random_state=RANDOM_STATE,\n        n_jobs=-1,\n        verbosity=0,\n        **best_search_parameters,\n    )\n\n    training_start = perf_counter()\n\n    challenge_model.fit(\n        X_challenge_train,\n        fitted_target,\n        verbose=False,\n    )\n\n    training_seconds = (\n        perf_counter() - training_start\n    )\n\n    metrics, predictions = (\n        evaluate_encoded_xgb_model(\n            challenge_model,\n            X_challenge_evaluation,\n            y_challenge_evaluation,\n            target_strategy,\n        )\n    )\n\n    metrics[\n        \"training_time_seconds\"\n    ] = float(training_seconds)\n\n    return {\n        \"preprocessor\": challenge_preprocessor,\n        \"model\": challenge_model,\n        \"metrics\": metrics,\n        \"predictions\": predictions,\n    }",
+    "text_outputs": [],
+    "type": "code"
+  },
+  {
+    "index": 54,
+    "source": "unseen_primary_result = (\n    train_and_evaluate_challenge_model(\n        training_dataframe=unseen_train_df,\n        challenge_dataframe=(\n            unseen_challenge_df\n        ),\n        feature_columns=FEATURE_COLUMNS,\n        categorical_features=(\n            CATEGORICAL_FEATURES\n        ),\n        numerical_features=(\n            NUMERICAL_FEATURES\n        ),\n        target_strategy=(\n            chosen_target_strategy\n        ),\n    )\n)\n\nunseen_primary_metrics = (\n    unseen_primary_result[\"metrics\"]\n)\n\nprint(\n    \"Primary pipeline unseen-location metrics:\"\n)\n\ndisplay(\n    pd.DataFrame(\n        [unseen_primary_metrics]\n    )\n)",
+    "text_outputs": [
+      "Primary pipeline unseen-location metrics:\n",
+      "      mae_bdt     rmse_bdt        r2  mape_percent  median_absolute_error_bdt  \\\n0  2770.12879  3917.089718  0.671341     15.196742                 1990.46364   \n\n   p90_absolute_error_bdt  prediction_time_seconds  milliseconds_per_record  \\\n0             6208.126803                 0.010537                 0.009416   \n\n   training_time_seconds  \n0               0.386517  "
+    ],
+    "type": "code"
+  },
+  {
+    "index": 55,
+    "source": "BROAD_FALLBACK_FEATURES = [\n    \"broad_area\",\n    \"area_sqft\",\n    \"bedrooms\",\n    \"bathrooms\",\n]\n\nbroad_fallback_result = (\n    train_and_evaluate_challenge_model(\n        training_dataframe=unseen_train_df,\n        challenge_dataframe=(\n            unseen_challenge_df\n        ),\n        feature_columns=(\n            BROAD_FALLBACK_FEATURES\n        ),\n        categorical_features=[\n            \"broad_area\"\n        ],\n        numerical_features=(\n            NUMERICAL_FEATURES\n        ),\n        target_strategy=(\n            chosen_target_strategy\n        ),\n    )\n)\n\nbroad_fallback_metrics = (\n    broad_fallback_result[\"metrics\"]\n)\n\nprint(\"Broad-area fallback metrics:\")\n\ndisplay(\n    pd.DataFrame(\n        [broad_fallback_metrics]\n    )\n)",
+    "text_outputs": [
+      "Broad-area fallback metrics:\n",
+      "      mae_bdt     rmse_bdt        r2  mape_percent  median_absolute_error_bdt  \\\n0  2797.79845  3984.082334  0.660003     15.359791                1953.801678   \n\n   p90_absolute_error_bdt  prediction_time_seconds  milliseconds_per_record  \\\n0             6205.869574                 0.013075                 0.011685   \n\n   training_time_seconds  \n0               0.347385  "
+    ],
+    "type": "code"
+  },
+  {
+    "index": 56,
+    "source": "DHAKA_WIDE_FEATURES = [\n    \"area_sqft\",\n    \"bedrooms\",\n    \"bathrooms\",\n]\n\ndhaka_wide_result = (\n    train_and_evaluate_challenge_model(\n        training_dataframe=unseen_train_df,\n        challenge_dataframe=(\n            unseen_challenge_df\n        ),\n        feature_columns=(\n            DHAKA_WIDE_FEATURES\n        ),\n        categorical_features=[],\n        numerical_features=(\n            NUMERICAL_FEATURES\n        ),\n        target_strategy=(\n            chosen_target_strategy\n        ),\n    )\n)\n\ndhaka_wide_metrics = (\n    dhaka_wide_result[\"metrics\"]\n)\n\nprint(\"Dhaka-wide fallback metrics:\")\n\ndisplay(\n    pd.DataFrame(\n        [dhaka_wide_metrics]\n    )\n)",
+    "text_outputs": [
+      "Dhaka-wide fallback metrics:\n",
+      "       mae_bdt     rmse_bdt        r2  mape_percent  \\\n0  3055.308026  4602.527367  0.546256     17.007996   \n\n   median_absolute_error_bdt  p90_absolute_error_bdt  prediction_time_seconds  \\\n0                2152.556468             6685.913964                 0.019592   \n\n   milliseconds_per_record  training_time_seconds  \n0                 0.017508               0.803356  "
+    ],
+    "type": "code"
+  },
+  {
+    "index": 57,
+    "source": "unseen_comparison_df = pd.DataFrame([\n    {\n        \"strategy\": (\n            \"primary_pipeline_unknown_micro_area\"\n        ),\n        **unseen_primary_metrics,\n    },\n    {\n        \"strategy\": (\n            \"broad_area_fallback\"\n        ),\n        **broad_fallback_metrics,\n    },\n    {\n        \"strategy\": (\n            \"dhaka_wide_fallback\"\n        ),\n        **dhaka_wide_metrics,\n    },\n]).sort_values(\n    \"mae_bdt\",\n    ascending=True,\n)\n\nUNSEEN_COMPARISON_PATH = (\n    METRICS_DIR\n    / \"xgboost_unseen_location_comparison.csv\"\n)\n\nunseen_comparison_df.to_csv(\n    UNSEEN_COMPARISON_PATH,\n    index=False,\n)\n\ndisplay(unseen_comparison_df)\n\nprint(\"Saved:\", UNSEEN_COMPARISON_PATH)",
+    "text_outputs": [
+      "                              strategy      mae_bdt     rmse_bdt        r2  \\\n0  primary_pipeline_unknown_micro_area  2770.128790  3917.089718  0.671341   \n1                  broad_area_fallback  2797.798450  3984.082334  0.660003   \n2                  dhaka_wide_fallback  3055.308026  4602.527367  0.546256   \n\n   mape_percent  median_absolute_error_bdt  p90_absolute_error_bdt  \\\n0     15.196742                1990.463640             6208.126803   \n1     15.359791                1953.801678             6205.869574   \n2     17.007996                2152.556468             6685.913964   \n\n   prediction_time_seconds  milliseconds_per_record  training_time_seconds  \n0                 0.010537                 0.009416               0.386517  \n1                 0.013075                 0.011685               0.347385  \n2                 0.019592                 0.017508               0.803356  ",
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/reports/metrics/xgboost_unseen_location_comparison.csv\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 58,
+    "source": "best_parameters_export = {\n    \"search_best_parameters\": (\n        search.best_params_\n    ),\n    \"best_core_parameters\": (\n        best_search_parameters\n    ),\n    \"searched_n_estimators\": int(\n        searched_n_estimators\n    ),\n    \"final_max_estimators\": (\n        MAX_FINAL_ESTIMATORS\n    ),\n    \"early_stopping_rounds\": (\n        EARLY_STOPPING_ROUNDS\n    ),\n    \"selected_best_iteration\": int(\n        chosen_model.best_iteration\n    ),\n    \"selected_effective_estimators\": int(\n        chosen_model.best_iteration + 1\n    ),\n    \"target_strategy\": (\n        chosen_target_strategy\n    ),\n}\n\nBEST_PARAMETERS_PATH = (\n    XGB_ARTIFACT_DIR\n    / \"best_parameters.json\"\n)\n\nwith BEST_PARAMETERS_PATH.open(\n    \"w\",\n    encoding=\"utf-8\",\n) as file:\n    json.dump(\n        best_parameters_export,\n        file,\n        indent=2,\n    )\n\nprint(\"Saved:\", BEST_PARAMETERS_PATH)",
+    "text_outputs": [
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/best_parameters.json\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 59,
+    "source": "feature_schema = {\n    \"model_name\": \"XGBoost Regressor\",\n    \"candidate_version\": \"1.0.0\",\n    \"categorical_features\": (\n        CATEGORICAL_FEATURES\n    ),\n    \"numerical_features\": (\n        NUMERICAL_FEATURES\n    ),\n    \"feature_order\": FEATURE_COLUMNS,\n    \"target_column\": TARGET_COLUMN,\n    \"target_strategy\": (\n        chosen_target_strategy\n    ),\n    \"currency\": \"BDT\",\n    \"input_rules\": {\n        \"broad_area\": \"normalized text\",\n        \"model_micro_area\": (\n            \"supported normalized micro-area \"\n            \"or OTHER_<BROAD_AREA>\"\n        ),\n        \"area_sqft\": (\n            \"positive numeric value\"\n        ),\n        \"bedrooms\": (\n            \"positive integer\"\n        ),\n        \"bathrooms\": (\n            \"positive integer\"\n        ),\n    },\n}\n\nFEATURE_SCHEMA_PATH = (\n    XGB_ARTIFACT_DIR\n    / \"feature_schema.json\"\n)\n\nwith FEATURE_SCHEMA_PATH.open(\n    \"w\",\n    encoding=\"utf-8\",\n) as file:\n    json.dump(\n        feature_schema,\n        file,\n        indent=2,\n    )\n\nprint(\"Saved:\", FEATURE_SCHEMA_PATH)",
+    "text_outputs": [
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/feature_schema.json\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 60,
+    "source": "PREPROCESSOR_PATH = (\n    XGB_ARTIFACT_DIR\n    / \"preprocessor.joblib\"\n)\n\njoblib.dump(\n    final_preprocessor,\n    PREPROCESSOR_PATH,\n    compress=3,\n)\n\nprint(\"Saved:\", PREPROCESSOR_PATH)\n\nprint(\n    \"Preprocessor size in MB:\",\n    round(\n        PREPROCESSOR_PATH.stat().st_size\n        / (1024 ** 2),\n        3,\n    ),\n)",
+    "text_outputs": [
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/preprocessor.joblib\nPreprocessor size in MB: 0.003\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 61,
+    "source": "MODEL_JSON_PATH = (\n    XGB_ARTIFACT_DIR\n    / \"xgboost_model.json\"\n)\n\nchosen_model.save_model(\n    str(MODEL_JSON_PATH)\n)\n\nprint(\"Saved:\", MODEL_JSON_PATH)\n\nprint(\n    \"Model size in MB:\",\n    round(\n        MODEL_JSON_PATH.stat().st_size\n        / (1024 ** 2),\n        3,\n    ),\n)",
+    "text_outputs": [
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/xgboost_model.json\nModel size in MB: 1.407\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 62,
+    "source": "sample_input = {\n    \"broad_area\": str(\n        validation_df.iloc[0][\n            \"broad_area\"\n        ]\n    ),\n    \"model_micro_area\": str(\n        validation_df.iloc[0][\n            \"model_micro_area\"\n        ]\n    ),\n    \"area_sqft\": int(\n        validation_df.iloc[0][\n            \"area_sqft\"\n        ]\n    ),\n    \"bedrooms\": int(\n        validation_df.iloc[0][\n            \"bedrooms\"\n        ]\n    ),\n    \"bathrooms\": int(\n        validation_df.iloc[0][\n            \"bathrooms\"\n        ]\n    ),\n}\n\nSAMPLE_INPUT_PATH = (\n    XGB_ARTIFACT_DIR\n    / \"sample_input.json\"\n)\n\nwith SAMPLE_INPUT_PATH.open(\n    \"w\",\n    encoding=\"utf-8\",\n) as file:\n    json.dump(\n        sample_input,\n        file,\n        indent=2,\n    )\n\nprint(json.dumps(sample_input, indent=2))\nprint(\"Saved:\", SAMPLE_INPUT_PATH)",
+    "text_outputs": [
+      "{\n  \"broad_area\": \"Gulshan\",\n  \"model_micro_area\": \"Gulshan 1\",\n  \"area_sqft\": 2200,\n  \"bedrooms\": 3,\n  \"bathrooms\": 4\n}\nSaved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/sample_input.json\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 63,
+    "source": "xgboost_metrics = {\n    \"model_name\": \"XGBoost\",\n    \"candidate_version\": \"1.0.0\",\n    \"target_strategy\": (\n        chosen_target_strategy\n    ),\n    \"dummy_baseline\": {\n        \"train\": dummy_train_metrics,\n        \"validation\": (\n            dummy_validation_metrics\n        ),\n        \"training_time_seconds\": (\n            dummy_training_time\n        ),\n    },\n    \"initial_xgboost\": {\n        \"train\": initial_train_metrics,\n        \"validation\": (\n            initial_validation_metrics\n        ),\n        \"training_time_seconds\": (\n            initial_training_time\n        ),\n    },\n    \"tuned_raw_target\": {\n        \"train\": raw_train_metrics,\n        \"validation\": (\n            raw_validation_metrics\n        ),\n        \"training_time_seconds\": (\n            raw_training_time\n        ),\n        \"best_iteration\": int(\n            raw_xgb_model.best_iteration\n        ),\n    },\n    \"tuned_log_target\": {\n        \"train\": log_train_metrics,\n        \"validation\": (\n            log_validation_metrics\n        ),\n        \"training_time_seconds\": (\n            log_training_time\n        ),\n        \"best_iteration\": int(\n            log_xgb_model.best_iteration\n        ),\n    },\n    \"chosen_candidate\": {\n        \"train\": chosen_train_metrics,\n        \"validation\": (\n            chosen_validation_metrics\n        ),\n        \"best_iteration\": int(\n            chosen_model.best_iteration\n        ),\n    },\n    \"unseen_location_challenge\": {\n        \"primary_pipeline\": (\n            unseen_primary_metrics\n        ),\n        \"broad_area_fallback\": (\n            broad_fallback_metrics\n        ),\n        \"dhaka_wide_fallback\": (\n            dhaka_wide_metrics\n        ),\n    },\n    \"test_evaluation\": None,\n    \"test_status\": (\n        \"Untouched until final \"\n        \"algorithm selection\"\n    ),\n}\n\nMETRICS_JSON_PATH = (\n    XGB_ARTIFACT_DIR / \"metrics.json\"\n)\n\nREPORT_METRICS_PATH = (\n    METRICS_DIR\n    / \"xgboost_metrics.json\"\n)\n\nfor path in [\n    METRICS_JSON_PATH,\n    REPORT_METRICS_PATH,\n]:\n    with path.open(\n        \"w\",\n        encoding=\"utf-8\",\n    ) as file:\n        json.dump(\n            xgboost_metrics,\n            file,\n            indent=2,\n        )\n\n    print(\"Saved:\", path)",
+    "text_outputs": [
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/metrics.json\nSaved: /content/drive/MyDrive/DhakaNest_ML/reports/metrics/xgboost_metrics.json\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 64,
+    "source": "reloaded_preprocessor = joblib.load(\n    PREPROCESSOR_PATH\n)\n\nreloaded_xgb_model = xgb.XGBRegressor()\n\nreloaded_xgb_model.load_model(\n    str(MODEL_JSON_PATH)\n)\n\nsample_input_df = pd.DataFrame(\n    [sample_input],\n    columns=FEATURE_COLUMNS,\n)\n\nsample_encoded_original = (\n    final_preprocessor.transform(\n        sample_input_df\n    )\n)\n\nsample_encoded_reloaded = (\n    reloaded_preprocessor.transform(\n        sample_input_df\n    )\n)\n\nprediction_before_reload = (\n    convert_predictions_to_bdt(\n        chosen_model.predict(\n            sample_encoded_original\n        ),\n        chosen_target_strategy,\n    )[0]\n)\n\nprediction_after_reload = (\n    convert_predictions_to_bdt(\n        reloaded_xgb_model.predict(\n            sample_encoded_reloaded\n        ),\n        chosen_target_strategy,\n    )[0]\n)\n\nprint(\n    \"Prediction before reload:\",\n    prediction_before_reload,\n)\n\nprint(\n    \"Prediction after reload:\",\n    prediction_after_reload,\n)\n\nassert np.isclose(\n    prediction_before_reload,\n    prediction_after_reload,\n    rtol=0,\n    atol=1e-6,\n), \"Prediction changed after artifact reload.\"\n\nprint(\"Artifact reload verification passed.\")",
+    "text_outputs": [
+      "Prediction before reload: 71069.64306369255\nPrediction after reload: 71069.64306369255\nArtifact reload verification passed.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 65,
+    "source": "reload_test_X = X_validation.head(20)\n\noriginal_encoded = (\n    final_preprocessor.transform(\n        reload_test_X\n    )\n)\n\nreloaded_encoded = (\n    reloaded_preprocessor.transform(\n        reload_test_X\n    )\n)\n\noriginal_predictions = (\n    convert_predictions_to_bdt(\n        chosen_model.predict(\n            original_encoded\n        ),\n        chosen_target_strategy,\n    )\n)\n\nreloaded_predictions = (\n    convert_predictions_to_bdt(\n        reloaded_xgb_model.predict(\n            reloaded_encoded\n        ),\n        chosen_target_strategy,\n    )\n)\n\nassert np.allclose(\n    original_predictions,\n    reloaded_predictions,\n    rtol=0,\n    atol=1e-6,\n), \"Reloaded predictions do not match.\"\n\nprint(\n    \"All 20 reload-test predictions matched.\"\n)",
+    "text_outputs": [
+      "All 20 reload-test predictions matched.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 66,
+    "source": "def calculate_sha256(file_path):\n    sha256 = hashlib.sha256()\n\n    with Path(file_path).open(\"rb\") as file:\n        for block in iter(\n            lambda: file.read(\n                1024 * 1024\n            ),\n            b\"\",\n        ):\n            sha256.update(block)\n\n    return sha256.hexdigest()",
+    "text_outputs": [],
+    "type": "code"
+  },
+  {
+    "index": 67,
+    "source": "model_manifest = {\n    \"project_name\": \"DhakaNest\",\n    \"model_name\": \"XGBoost\",\n    \"candidate_version\": \"1.0.0\",\n    \"created_at_utc\": datetime.now(\n        timezone.utc\n    ).isoformat(),\n    \"xgboost_version\": xgb.__version__,\n    \"target_strategy\": (\n        chosen_target_strategy\n    ),\n    \"feature_columns\": FEATURE_COLUMNS,\n    \"target_column\": TARGET_COLUMN,\n    \"training_rows\": int(\n        len(train_df)\n    ),\n    \"validation_rows\": int(\n        len(validation_df)\n    ),\n    \"test_rows_used\": 0,\n    \"random_state\": RANDOM_STATE,\n    \"cross_validation\": {\n        \"method\": \"GroupKFold\",\n        \"folds\": 5,\n        \"search_method\": (\n            \"RandomizedSearchCV\"\n        ),\n        \"search_iterations\": 18,\n        \"selection_metric\": (\n            \"negative mean absolute error\"\n        ),\n    },\n    \"early_stopping\": {\n        \"maximum_estimators\": (\n            MAX_FINAL_ESTIMATORS\n        ),\n        \"early_stopping_rounds\": (\n            EARLY_STOPPING_ROUNDS\n        ),\n        \"selected_best_iteration\": int(\n            chosen_model.best_iteration\n        ),\n    },\n    \"best_parameters\": (\n        best_parameters_export\n    ),\n    \"validation_metrics\": (\n        chosen_validation_metrics\n    ),\n    \"artifact_files\": {\n        \"native_model\": (\n            MODEL_JSON_PATH.name\n        ),\n        \"preprocessor\": (\n            PREPROCESSOR_PATH.name\n        ),\n        \"metrics\": (\n            METRICS_JSON_PATH.name\n        ),\n        \"feature_schema\": (\n            FEATURE_SCHEMA_PATH.name\n        ),\n        \"sample_input\": (\n            SAMPLE_INPUT_PATH.name\n        ),\n        \"encoded_feature_names\": (\n            ENCODED_FEATURE_NAMES_PATH.name\n        ),\n    },\n    \"checksums\": {\n        \"native_model_sha256\": (\n            calculate_sha256(\n                MODEL_JSON_PATH\n            )\n        ),\n        \"preprocessor_sha256\": (\n            calculate_sha256(\n                PREPROCESSOR_PATH\n            )\n        ),\n    },\n    \"artifact_reload_verified\": True,\n    \"test_status\": (\n        \"Official test set remains untouched.\"\n    ),\n}\n\nMODEL_MANIFEST_PATH = (\n    XGB_ARTIFACT_DIR\n    / \"model_manifest.json\"\n)\n\nwith MODEL_MANIFEST_PATH.open(\n    \"w\",\n    encoding=\"utf-8\",\n) as file:\n    json.dump(\n        model_manifest,\n        file,\n        indent=2,\n    )\n\nprint(\"Saved:\", MODEL_MANIFEST_PATH)",
+    "text_outputs": [
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/model_manifest.json\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 68,
+    "source": "model_card = f\"\"\"# DhakaNest XGBoost Candidate\n\n## Model\n\n- Algorithm: XGBoost Regressor\n- Candidate version: 1.0.0\n- XGBoost version: {xgb.__version__}\n- Target strategy: {chosen_target_strategy}\n- Random state: {RANDOM_STATE}\n- Best iteration: {chosen_model.best_iteration}\n\n## Inputs\n\n- Broad area\n- Model micro-area\n- Area in square feet\n- Number of bedrooms\n- Number of bathrooms\n\n## Target\n\nMonthly base rent in BDT.\n\n## Dataset\n\n- Training rows: {len(train_df):,}\n- Validation rows: {len(validation_df):,}\n- Test rows used during candidate development: 0\n\n## Validation Performance\n\n- MAE: BDT {chosen_validation_metrics[\"mae_bdt\"]:,.2f}\n- RMSE: BDT {chosen_validation_metrics[\"rmse_bdt\"]:,.2f}\n- R\u00b2: {chosen_validation_metrics[\"r2\"]:.4f}\n- MAPE: {chosen_validation_metrics[\"mape_percent\"]:.2f}%\n- Median absolute error:\n  BDT {chosen_validation_metrics[\"median_absolute_error_bdt\"]:,.2f}\n- P90 absolute error:\n  BDT {chosen_validation_metrics[\"p90_absolute_error_bdt\"]:,.2f}\n\n## Development Method\n\nHyperparameters were selected using RandomizedSearchCV with five-fold\nGroupKFold cross-validation. The final raw-target and log-target candidates\nwere trained with validation-based early stopping.\n\n## Unseen Locations\n\nThe model was separately evaluated using complete micro-areas excluded from\na challenge-training subset. Broad-area and Dhaka-wide fallback approaches\nwere also evaluated.\n\n## Export\n\nThe fitted XGBoost model is saved in native JSON format. The scikit-learn\npreprocessor is saved separately using joblib. The target transformation\nstrategy is stored in the feature schema and manifest.\n\n## Limitations\n\n- The source data does not include listing IDs, exact coordinates,\n  furnishing, facilities, service charges, or listing dates.\n- The quality of location-based prediction depends on location normalization.\n- Predictions represent historical base-rent patterns from the supplied data.\n- The official untouched test dataset has not yet been evaluated.\n- The candidate must be compared with Random Forest and CatBoost before final\n  selection.\n\n## Deployment Status\n\nCandidate artifacts were exported and successfully reloaded. The model is not\nyet approved as the final production algorithm.\n\"\"\"\n\nMODEL_CARD_PATH = (\n    XGB_ARTIFACT_DIR\n    / \"model_card.md\"\n)\n\nMODEL_CARD_PATH.write_text(\n    model_card,\n    encoding=\"utf-8\",\n)\n\nprint(\"Saved:\", MODEL_CARD_PATH)",
+    "text_outputs": [
+      "Saved: /content/drive/MyDrive/DhakaNest_ML/artifacts/candidates/xgboost/model_card.md\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 69,
+    "source": "required_xgboost_outputs = [\n    MODEL_JSON_PATH,\n    PREPROCESSOR_PATH,\n    METRICS_JSON_PATH,\n    BEST_PARAMETERS_PATH,\n    FEATURE_SCHEMA_PATH,\n    ENVIRONMENT_PATH,\n    SAMPLE_INPUT_PATH,\n    MODEL_MANIFEST_PATH,\n    MODEL_CARD_PATH,\n    ENCODED_FEATURE_NAMES_PATH,\n    XGB_COMPARISON_PATH,\n    CV_RESULTS_PATH,\n    VALIDATION_PREDICTIONS_PATH,\n    FEATURE_IMPORTANCE_PATH,\n    UNSEEN_COMPARISON_PATH,\n    ACTUAL_PREDICTED_FIGURE_PATH,\n    RESIDUAL_FIGURE_PATH,\n    FEATURE_IMPORTANCE_FIGURE_PATH,\n    RAW_LEARNING_CURVE_PATH,\n    LOG_LEARNING_CURVE_PATH,\n]\n\nmissing_outputs = [\n    str(path)\n    for path in required_xgboost_outputs\n    if not path.exists()\n]\n\nif missing_outputs:\n    raise FileNotFoundError(\n        \"Missing XGBoost outputs:\\n\"\n        + \"\\n\".join(missing_outputs)\n    )\n\nassert MODEL_JSON_PATH.stat().st_size > 0\nassert PREPROCESSOR_PATH.stat().st_size > 0\n\nassert (\n    chosen_validation_metrics[\n        \"mae_bdt\"\n    ] > 0\n)\n\nassert (\n    chosen_validation_metrics[\n        \"rmse_bdt\"\n    ] > 0\n)\n\nprint(\"=\" * 70)\nprint(\"XGBOOST CANDIDATE COMPLETED SUCCESSFULLY\")\nprint(\"=\" * 70)\n\nprint(\n    \"Selected target strategy:\",\n    chosen_target_strategy,\n)\n\nprint(\n    \"Best iteration:\",\n    chosen_model.best_iteration,\n)\n\nprint(\n    \"Validation MAE:\",\n    round(\n        chosen_validation_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n)\n\nprint(\n    \"Validation RMSE:\",\n    round(\n        chosen_validation_metrics[\n            \"rmse_bdt\"\n        ],\n        2,\n    ),\n)\n\nprint(\n    \"Validation R\u00b2:\",\n    round(\n        chosen_validation_metrics[\n            \"r2\"\n        ],\n        4,\n    ),\n)\n\nprint(\n    \"Validation MAPE:\",\n    round(\n        chosen_validation_metrics[\n            \"mape_percent\"\n        ],\n        2,\n    ),\n)\n\nprint(\"Official test rows evaluated: 0\")\nprint(\"Artifact reload verified: Yes\")\nprint(\"All required files exist.\")",
+    "text_outputs": [
+      "======================================================================\nXGBOOST CANDIDATE COMPLETED SUCCESSFULLY\n======================================================================\nSelected target strategy: log1p\nBest iteration: 467\nValidation MAE: 3571.57\nValidation RMSE: 8842.54\nValidation R\u00b2: 0.8415\nValidation MAPE: 12.68\nOfficial test rows evaluated: 0\nArtifact reload verified: Yes\nAll required files exist.\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 70,
+    "source": "summary_for_review = {\n    \"model\": \"XGBoost\",\n    \"xgboost_version\": (\n        xgb.__version__\n    ),\n    \"target_strategy\": (\n        chosen_target_strategy\n    ),\n    \"training_rows\": int(\n        len(train_df)\n    ),\n    \"validation_rows\": int(\n        len(validation_df)\n    ),\n    \"dummy_validation_mae_bdt\": round(\n        dummy_validation_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"initial_xgboost_validation_mae_bdt\": round(\n        initial_validation_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"tuned_raw_validation_mae_bdt\": round(\n        raw_validation_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"tuned_log_validation_mae_bdt\": round(\n        log_validation_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"selected_validation_mae_bdt\": round(\n        chosen_validation_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"selected_validation_rmse_bdt\": round(\n        chosen_validation_metrics[\n            \"rmse_bdt\"\n        ],\n        2,\n    ),\n    \"selected_validation_r2\": round(\n        chosen_validation_metrics[\n            \"r2\"\n        ],\n        4,\n    ),\n    \"selected_validation_mape_percent\": round(\n        chosen_validation_metrics[\n            \"mape_percent\"\n        ],\n        2,\n    ),\n    \"selected_validation_median_absolute_error_bdt\": round(\n        chosen_validation_metrics[\n            \"median_absolute_error_bdt\"\n        ],\n        2,\n    ),\n    \"selected_validation_p90_absolute_error_bdt\": round(\n        chosen_validation_metrics[\n            \"p90_absolute_error_bdt\"\n        ],\n        2,\n    ),\n    \"train_validation_mae_gap_bdt\": round(\n        chosen_validation_metrics[\n            \"mae_bdt\"\n        ]\n        - chosen_train_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"selected_best_iteration\": int(\n        chosen_model.best_iteration\n    ),\n    \"unseen_primary_mae_bdt\": round(\n        unseen_primary_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"broad_area_fallback_mae_bdt\": round(\n        broad_fallback_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"dhaka_wide_fallback_mae_bdt\": round(\n        dhaka_wide_metrics[\n            \"mae_bdt\"\n        ],\n        2,\n    ),\n    \"best_parameters\": (\n        search.best_params_\n    ),\n    \"artifact_reload_verified\": True,\n    \"official_test_evaluated\": False,\n}\n\nprint(\n    json.dumps(\n        summary_for_review,\n        indent=2,\n    )\n)",
+    "text_outputs": [
+      "{\n  \"model\": \"XGBoost\",\n  \"xgboost_version\": \"3.3.0\",\n  \"target_strategy\": \"log1p\",\n  \"training_rows\": 10668,\n  \"validation_rows\": 2289,\n  \"dummy_validation_mae_bdt\": 9648.19,\n  \"initial_xgboost_validation_mae_bdt\": 3648.65,\n  \"tuned_raw_validation_mae_bdt\": 3683.36,\n  \"tuned_log_validation_mae_bdt\": 3571.57,\n  \"selected_validation_mae_bdt\": 3571.57,\n  \"selected_validation_rmse_bdt\": 8842.54,\n  \"selected_validation_r2\": 0.8415,\n  \"selected_validation_mape_percent\": 12.68,\n  \"selected_validation_median_absolute_error_bdt\": 1689.22,\n  \"selected_validation_p90_absolute_error_bdt\": 6454.96,\n  \"train_validation_mae_gap_bdt\": 471.41,\n  \"selected_best_iteration\": 467,\n  \"unseen_primary_mae_bdt\": 2770.13,\n  \"broad_area_fallback_mae_bdt\": 2797.8,\n  \"dhaka_wide_fallback_mae_bdt\": 3055.31,\n  \"best_parameters\": {\n    \"model__subsample\": 0.85,\n    \"model__reg_lambda\": 1.0,\n    \"model__reg_alpha\": 0.0,\n    \"model__n_estimators\": 800,\n    \"model__min_child_weight\": 10,\n    \"model__max_depth\": 7,\n    \"model__learning_rate\": 0.06,\n    \"model__gamma\": 0.0,\n    \"model__colsample_bytree\": 0.7\n  },\n  \"artifact_reload_verified\": true,\n  \"official_test_evaluated\": false\n}\n"
+    ],
+    "type": "code"
+  },
+  {
+    "index": 71,
+    "source": "from pathlib import Path\n\nPROJECT_ROOT = Path(\"/content/drive/MyDrive/DhakaNest_ML\")\n\nfiles_to_check = [\n    PROJECT_ROOT / \"data/splits/train.csv\",\n    PROJECT_ROOT / \"data/splits/validation.csv\",\n    PROJECT_ROOT / \"data/splits/test.csv\",\n    PROJECT_ROOT / \"data/splits/unseen_micro_area_train.csv\",\n    PROJECT_ROOT / \"data/splits/unseen_micro_area_challenge.csv\",\n\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/xgboost_model.json\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/preprocessor.joblib\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/metrics.json\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/best_parameters.json\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/feature_schema.json\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/training_environment.json\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/sample_input.json\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/model_manifest.json\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/model_card.md\",\n    PROJECT_ROOT / \"artifacts/candidates/xgboost/encoded_feature_names.csv\",\n\n    PROJECT_ROOT / \"reports/metrics/xgboost_metrics.json\",\n    PROJECT_ROOT / \"reports/metrics/xgboost_validation_comparison.csv\",\n    PROJECT_ROOT / \"reports/metrics/xgboost_cv_results.csv\",\n    PROJECT_ROOT / \"reports/metrics/xgboost_validation_predictions.csv\",\n    PROJECT_ROOT / \"reports/metrics/xgboost_largest_validation_errors.csv\",\n    PROJECT_ROOT / \"reports/metrics/xgboost_feature_importance.csv\",\n    PROJECT_ROOT / \"reports/metrics/xgboost_unseen_location_comparison.csv\",\n\n    PROJECT_ROOT / \"reports/figures/xgboost/actual_vs_predicted.png\",\n    PROJECT_ROOT / \"reports/figures/xgboost/validation_residual_distribution.png\",\n    PROJECT_ROOT / \"reports/figures/xgboost/feature_importance_top_25.png\",\n    PROJECT_ROOT / \"reports/figures/xgboost/raw_target_learning_curve.png\",\n    PROJECT_ROOT / \"reports/figures/xgboost/log_target_learning_curve.png\",\n\n    PROJECT_ROOT / \"notebooks/02_DhakaNest_XGBoost.ipynb\",\n]\n\nmissing_files = []\nempty_files = []\n\nfor path in files_to_check:\n    if not path.exists():\n        missing_files.append(str(path))\n    elif path.is_file() and path.stat().st_size == 0:\n        empty_files.append(str(path))\n\nprint(\"Files checked:\", len(files_to_check))\nprint(\"Missing files:\", len(missing_files))\nprint(\"Empty files:\", len(empty_files))\n\nif missing_files:\n    print(\"\\nMissing:\")\n    for path in missing_files:\n        print(\"-\", path)\n\nif empty_files:\n    print(\"\\nEmpty:\")\n    for path in empty_files:\n        print(\"-\", path)\n\nif not missing_files and not empty_files:\n    print(\"\\nAll required XGBoost files are safely stored in Google Drive.\")",
+    "text_outputs": [
+      "Files checked: 28\nMissing files: 0\nEmpty files: 0\n\nAll required XGBoost files are safely stored in Google Drive.\n"
+    ],
+    "type": "code"
+  }
+]

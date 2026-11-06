@@ -1,0 +1,90 @@
+{
+  "ablations": {
+    "NR_NO_AMENITIES_v1": [
+      "amenities"
+    ],
+    "NR_NO_KNN_v1": "NR_WSM_v1",
+    "NR_NO_RENT_FAIRNESS_v1": [
+      "rent_fairness"
+    ],
+    "NR_NO_WSM_v1": "NR_KNN_v1"
+  },
+  "authorization": "User master pre-human execution brief, 2026-11-04; no institutional authority inferred",
+  "collection_enabled": false,
+  "component_reference": "Unchanged production wsm_v4 scalar functions, four criterion renormalization",
+  "dataset": "benchmark_v1_1 immutable, original 60/140 profiles in three/seven disjoint families",
+  "deferred": [
+    "All genuine commute measurements",
+    "Original full five-criterion framework claims",
+    "Destination-first user study",
+    "Real-market and model-calibration validation"
+  ],
+  "diagnostics": {
+    "budget_perturbations": [
+      0.95,
+      1.05
+    ],
+    "counterbalanced_order": "Seeded rotation of six methods by profile and repetition",
+    "development_profiles": 60,
+    "k_perturbations": [
+      5,
+      15
+    ],
+    "metric": "Set Jaccard and mean absolute score change; no relevance claim",
+    "runtime_repetitions": 3,
+    "warmup_runs": 1
+  },
+  "ethics_approved": false,
+  "final_activity": "Approved human collection followed by the already-defined automated analysis and manuscript population. No final scientific conclusion is possible beforehand.",
+  "heldout_preparation": "Explicitly authorized nomination/controlled-ranking artifacts only after this lock and adapter tests; original partition retained. No labels, effectiveness, tuning or heldout diagnostic summaries.",
+  "human_protocol": "At least three independent active-consented assessments per pair; pre-adjudication agreement, blinded adjudication for spread>=2 or noninteger median; missing/cannot-judge never zero; repeats not independent ratings",
+  "knn_k": 10,
+  "method_ids": [
+    "NR_RANDOM_v1",
+    "NR_FILTER_v1",
+    "NR_KNN_v1",
+    "NR_WSM_v1",
+    "NR_HYBRID_v1",
+    "NR_AREA_FIRST_v1"
+  ],
+  "original_protocols_modified": false,
+  "parameters": "No effectiveness tuning or selection. K=10 and original priorities remain fixed. All sensitivity experiments development-only.",
+  "parent": "1.2.0-phase4-noroute",
+  "pool": "Per-profile original 24 plus deduplicated top-ten nominations from all six inventory methods and two component ablations. Retain factual hard negatives for rubric checks. Controlled effectiveness universe is the eligible subset; all pool records require judgments. No whole-market recall claim.",
+  "primary_comparisons": [
+    "NR_FILTER_v1",
+    "NR_KNN_v1",
+    "NR_WSM_v1"
+  ],
+  "question_ids": [
+    "NR_RQ1",
+    "NR_RQ2",
+    "NR_RQ3"
+  ],
+  "random_evaluation_trials": 1000,
+  "random_nomination_trial": 0,
+  "random_seed": 42,
+  "random_trial_scope": "Uniform permutations within the fully judged common eligible pool; average profile metrics before comparisons",
+  "secondary": [
+    "NDCG@5",
+    "Precision@5",
+    "Precision@10",
+    "candidate retention",
+    "judgment coverage",
+    "unjudged recommendation rate",
+    "empty results",
+    "zero-relevance cases",
+    "pre-adjudication ordinal alpha"
+  ],
+  "secondary_comparisons": [
+    "NR_NO_RENT_FAIRNESS_v1",
+    "NR_NO_AMENITIES_v1",
+    "NR_AREA_FIRST_v1"
+  ],
+  "single_primary": "NDCG@10",
+  "statistics": "Profile-macro paired differences, exact family-block sign permutation (two-sided), family-cluster bootstrap 10000 seed42, family-balanced sensitivity, Holm within fixed primary/secondary families. Few families severely limit inference; approval/exchangeability attestation required.",
+  "status": "TECHNICAL CONFIGURATION LOCK - SUPERVISOR / ETHICS APPROVAL PENDING",
+  "supervisor_approved": false,
+  "ties": "listing ID ascending after method keys",
+  "version": "prehuman-v1"
+}

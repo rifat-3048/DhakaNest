@@ -1,0 +1,29 @@
+DHAKANEST SUPERVISOR REVIEW PACKAGE
+
+FINAL DOCUMENTS
+documents/final/DhakaNest_Complete_Research_and_Development_Report.docx
+documents/final/DhakaNest_Complete_Research_and_Development_Report.pdf (38 pages)
+documents/final/DhakaNest_Academic_Research_Paper.docx
+documents/final/DhakaNest_Academic_Research_Paper.pdf (17 pages)
+
+The repository output folder also retains earlier authoring drafts for traceability. Only documents/final is the delivery edition.
+
+CONTENTS
+29 source-linked figure assets, including17 original ML figures and12 new charts/schematics. New charts include PDF/SVG and source-data JSON.
+sources/v4/*.content.json contains the final shared editable prose/table/equation source. DOCX paragraphs, tables and native equation objects are editable.
+source_to_claim_index.json, claim_to_evidence.json and source_reconciliation.json map claims to repository paths/hashes and Drive URLs.
+drive_snapshots and readable_drive retain inspected ML evidence without modifying originals.
+source_code contains the research-only authoring scripts. These do not run rankings or models.
+
+QA AND SCOPE
+22 authoring tests and50 backend scoring/explanation regressions passed. All1772 protected files match the pre-authoring checkpoint.
+PDFs were rendered and visually inspected. DOCX XML/content/objects were checked; native Microsoft Word rendering did not finish, so that layout verification is not claimed.
+The Word automation attempt and backup remain in the repository QA folder; it is not a required delivery/conversion step.
+Author/university/supervisor identities were not supplied; the documents use DhakaNest Project rather than invent personal or institutional details.
+All140 final-heldout recommendation profiles remain locked. Document creation grants no protocol, PolicyB or heldout approval.
+No new model inference, retraining, routing acquisition, fabricated judgments or statistical significance is included.
+
+REPRODUCTION
+See authoring_environment.json for exact isolated document-tool versions. Run source-integrity/numerical tests from the repository root with the recorded environment.
+The generators refuse to overwrite existing output versions; choose a new output version before a full regeneration.
+Frozen source datasets and provider receipts remain in the original repository; this package supplies locators rather than duplicating all large scientific inputs.

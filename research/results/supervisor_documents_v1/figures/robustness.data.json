@@ -1,0 +1,56 @@
+{
+  "K_15": {
+    "changed_members": 60,
+    "changed_order": 60,
+    "mean_jaccard": 0.5865190365190365,
+    "n": 60
+  },
+  "K_5": {
+    "changed_members": 60,
+    "changed_order": 60,
+    "mean_jaccard": 0.5,
+    "n": 60
+  },
+  "STRUCTURAL_BLOCK_ZEROED": {
+    "changed_members": 60,
+    "changed_order": 60,
+    "mean_jaccard": 0.2496283601159762,
+    "n": 60
+  },
+  "budget_x0.95": {
+    "changed_members": 4,
+    "changed_order": 15,
+    "mean_jaccard": 0.9878787878787879,
+    "n": 60
+  },
+  "budget_x1.05": {
+    "changed_members": 0,
+    "changed_order": 16,
+    "mean_jaccard": 1.0,
+    "n": 60
+  },
+  "destination_equal": {
+    "changed_members": 0,
+    "changed_order": 29,
+    "mean_jaccard": 1.0,
+    "n": 60
+  },
+  "destination_reverse": {
+    "changed_members": 0,
+    "changed_order": 34,
+    "mean_jaccard": 1.0,
+    "n": 60
+  },
+  "preferred_size_x0.95": {
+    "changed_members": 0,
+    "changed_order": 19,
+    "mean_jaccard": 1.0,
+    "n": 60
+  },
+  "preferred_size_x1.05": {
+    "changed_members": 0,
+    "changed_order": 15,
+    "mean_jaccard": 1.0,
+    "n": 60
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "approval_or_annotation_ready": false,
+  "elapsed_seconds": 200.06200000003446,
+  "exact_heldout_workload": null,
+  "historical_files_verified": 25666,
+  "human_labels_created": 0,
+  "manuscript": "Complete pre-human draft; human results, significance and scientific conclusions PENDING",
+  "memory": {
+    "available_bytes": 1465139200,
+    "peak_working_bytes": 399953920,
+    "total_bytes": 8344559616,
+    "working_bytes": 383188992
+  },
+  "new_API_requests": 0,
+  "new_rankings_executed": 0,
+  "recommended_option": {
+    "actual_overhead": null,
+    "aggregate_person_hours_at_bound_by_minutes_per_initial_or_repeat": {
+      "1": 98.67,
+      "2": 178.58,
+      "3": 258.5
+    },
+    "all_decisions_planning_budget_at_bound": 4948,
+    "base_judgments_upper_bound": 4566,
+    "base_three_assessor_judgments_expression": "954 + 3*H",
+    "bound_scope": "Eight current fixed engineering conditions: union Top10 + at most four random eligible and two resolved hard negatives. No silent nomination cap.",
+    "deduplication": "Within (tenant profile, listing) across methods only; never merge different profile contexts",
+    "development_base_judgments_exact": 954,
+    "development_pairs_exact": 318,
+    "development_profile_ids": [
+      "tenant-03-09",
+      "tenant-03-17",
+      "tenant-04-11",
+      "tenant-04-16",
+      "tenant-08-05",
+      "tenant-08-19"
+    ],
+    "full_original_panel_caveat": "Missing registered ablations and 1000 inventory-random trials are NOT covered by the 86-item bound; adding them requires a new budget/pool.",
+    "held_out_pairs_exact": null,
+    "held_out_pairs_upper_bound": 1204,
+    "held_out_profile_ids_input_only": [
+      "tenant-01-11",
+      "tenant-01-20",
+      "tenant-02-01",
+      "tenant-02-02",
+      "tenant-05-12",
+      "tenant-05-13",
+      "tenant-06-02",
+      "tenant-06-19",
+      "tenant-07-11",
+      "tenant-07-15",
+      "tenant-09-07",
+      "tenant-09-11",
+      "tenant-10-10",
+      "tenant-10-17"
+    ],
+    "held_out_ranks_executed": 0,
+    "human_labels_created": 0,
+    "id": "B_BALANCED_20_CURRENT_PANEL",
+    "overhead_assumptions": "5% repeat judgments and 10% pairs needing one extra adjudicator decision are budgeting assumptions, NOT expected empirical rates or guarantees. Actual rates require a pilot.",
+    "planning_adjudication_fraction": 0.1,
+    "planning_extra_adjudicator_decisions_at_bound": 153,
+    "planning_repeat_judgments_at_bound": 229,
+    "planning_repeat_rate": 0.05,
+    "power_demonstrated": false,
+    "profiles": 20,
+    "status": "PROPOSED_NOT_APPROVED",
+    "time_assumptions": "1/2/3 minutes initial or repeat; 5 minutes per adjudication; 2 hours training x 3 assessors. Unmeasured, not elapsed study time.",
+    "total_pairs_exact": null,
+    "total_pairs_expression": "318 + H; H is unknown, 0 <= H <= 1204",
+    "total_pairs_upper_bound": 1522
+  },
+  "remaining_human_dependent": [
+    "Supervisor provider and QC decisions",
+    "Study scope and panel, budgets and family-aware analysis approval",
+    "Separate held-out preparation authorization",
+    "Ethics approval or documented exemption, consent, pilot and assessor training",
+    "Real independent judgments and locked labels",
+    "Final analysis and manuscript human-result sections"
+  ],
+  "source_model_production_protected_files_verified": 834,
+  "technical_consolidation": "PASS",
+  "tests": [
+    {
+      "modules": [
+        "research.consolidation.tests",
+        "research.ors_qc_resolution.tests"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "research.noncommute.tests",
+        "research.preassessment.tests"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "research.tests.test_manifest",
+        "research.tests.test_protocol_validation",
+        "research.tests.test_annotation_pool"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "tests.test_recommendation_part1",
+        "tests.test_recommendation_part2",
+        "tests.test_recommendation_part3",
+        "tests.test_recommendation_part4",
+        "tests.test_recommendation_part5",
+        "tests.test_recommendation_part7"
+      ],
+      "returncode": 0
+    }
+  ],
+  "tracked_diff": "empty",
+  "unknown_reason": "Held-out rank execution explicitly prohibited",
+  "verdict": "PRE-HUMAN CONSOLIDATED"
+}

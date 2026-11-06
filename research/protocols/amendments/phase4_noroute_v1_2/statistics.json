@@ -1,0 +1,14 @@
+{
+  "protocol_version": "1.2.0-phase4-noroute",
+  "status": "DRAFT - SUPERVISOR / ETHICS APPROVAL PENDING",
+  "paired_observation": "One tenant profile; original families are dependence clusters, not 200 independent participants.",
+  "reporting": ["Profile-macro paired NDCG@10 difference", "Family-balanced paired mean difference", "Per-family descriptive effects", "95 percent family-cluster percentile-bootstrap sensitivity intervals using 10000 draws and seed 42", "Missing/zero-relevance profiles, rater missingness, judgment coverage"],
+  "small_cluster_warning": "Only three development and seven held-out scenario families. Bootstrap intervals are fragile sensitivity summaries, not population confirmation or repaired power.",
+  "primary_comparison_family": ["NR_HYBRID_v1 vs NR_FILTER_v1", "NR_HYBRID_v1 vs NR_KNN_v1", "NR_HYBRID_v1 vs NR_WSM_v1"],
+  "secondary_comparison_family": ["NR_NO_RENT_FAIRNESS_v1 vs NR_HYBRID_v1", "NR_NO_AMENITIES_v1 vs NR_HYBRID_v1", "NR_AREA_FIRST_v1 vs NR_HYBRID_v1"],
+  "multiplicity": "Holm within the prespecified primary/secondary families if justified inferential p-values later exist. No p-values are calculated by the descriptive adapter; no post hoc switching of families or one/two-sided tests.",
+  "inferential_gate": "Separate approval and exchangeability justification required for family-block paired permutation inference; never shuffle individual related profile variants as independent units. No significance claim or equivalence claim from Phase 4A.",
+  "agreement": "Pre-adjudication ordinal alpha with descriptive rater distributions; proposed uncertainty resamples profile/family blocks where estimable, not individual dependent judgments. Interval calibration remains limited with few families.",
+  "random_reference": "Future fully judged-pool reference averages 1000 seeded random trials per profile before paired aggregation; Phase 4A nominates trial zero only.",
+  "ethics_and_power": "Pilot duration, missingness and agreement inform feasible collection; final sample/workload and smallest meaningful effect must be reviewed before held-out collection/evaluation. Do not infer real-market generalization from synthetic samples."
+}

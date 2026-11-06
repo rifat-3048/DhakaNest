@@ -1,0 +1,74 @@
+{
+  "api_key_worked": null,
+  "blocked_code": "NETWORK_CONNECTION_FAILED",
+  "blocked_detail": "Request receipt/quota consumption may be unknown",
+  "commute_hypotheses_reactivated": false,
+  "durations_are_observed_traffic": false,
+  "elapsed_seconds": 6.98499999998603,
+  "endpoint": "https://api.heigit.org/openrouteservice/v2/matrix/driving-car",
+  "engines": {},
+  "genuine_provider_results_nonpending": 0,
+  "http_responses_received": 0,
+  "input_integrity": {
+    "coordinates": 2512,
+    "destinations": 12,
+    "logical_pairs": 30000,
+    "origins": 2500,
+    "physical_routes": 30000,
+    "read_only": true,
+    "source_sha256": {
+      "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+      "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+    },
+    "statuses": {
+      "missing": 30000
+    }
+  },
+  "local_memory": {
+    "available_bytes": 1167642624,
+    "peak_working_bytes": 138719232,
+    "total_bytes": 8344559616,
+    "working_bytes": 61902848
+  },
+  "logical_keys": 30000,
+  "max_concurrency": 1,
+  "measurements_are_osrm": false,
+  "methodology_amendment_approved": false,
+  "physical_keys": 30000,
+  "preserved_files": 834,
+  "production_and_history_unchanged": true,
+  "profile": "driving-car",
+  "provider": "openrouteservice",
+  "provider_cells_in_validated_responses_including_probe": 0,
+  "quota_usage": {
+    "account_total_usage": "Not independently observable; account may have other consumers",
+    "no_billing_or_upgrade": true,
+    "provider_quota_headers": [],
+    "published_defaults_not_account_entitlement": {
+      "matrix_daily": 500,
+      "matrix_per_minute": 40
+    },
+    "workflow_attempts_conservatively_counted": 1
+  },
+  "request_attempts_reserved": 1,
+  "status_counts": {
+    "API_ERROR": 0,
+    "COVERAGE_UNCERTAIN": 0,
+    "INVALID_RESPONSE": 0,
+    "PENDING": 30000,
+    "PROVIDER_NO_ROUTE": 0,
+    "RATE_LIMITED": 0,
+    "SNAP_FAILURE": 0,
+    "SUCCESS": 0
+  },
+  "successful_http_requests": 0,
+  "uncertainties": [
+    "Synthetic listing coordinates, not verified property locations",
+    "Provider-null does not prove physical impossibility",
+    "Cloud graph may change; provenance stored and mixed graphs blocked",
+    "Snapping offsets and zero metrics require research review",
+    "Original OSRM and non-commute artifacts are not replaced"
+  ],
+  "unique_successful_frozen_pairs": 0,
+  "verdict": "BLOCKED"
+}

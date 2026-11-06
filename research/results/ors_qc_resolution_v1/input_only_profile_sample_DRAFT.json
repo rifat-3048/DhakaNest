@@ -1,0 +1,51 @@
+{
+  "held_out_rankings": "LOCKED",
+  "method": "SHA256 deterministic seed-42, two per original family; no outcome-based replacement",
+  "not_whole_benchmark_equivalent": true,
+  "selection": {
+    "development": {
+      "family": [
+        "tenant-03-17",
+        "tenant-03-09"
+      ],
+      "hospital_access": [
+        "tenant-04-11",
+        "tenant-04-16"
+      ],
+      "strict_commute": [
+        "tenant-08-19",
+        "tenant-08-05"
+      ]
+    },
+    "final_held_out": {
+      "budget_constrained": [
+        "tenant-06-19",
+        "tenant-06-02"
+      ],
+      "flexible_budget": [
+        "tenant-07-11",
+        "tenant-07-15"
+      ],
+      "multi_worker": [
+        "tenant-05-12",
+        "tenant-05-13"
+      ],
+      "professional": [
+        "tenant-02-02",
+        "tenant-02-01"
+      ],
+      "rent_reasonableness": [
+        "tenant-10-10",
+        "tenant-10-17"
+      ],
+      "size_amenities": [
+        "tenant-09-07",
+        "tenant-09-11"
+      ],
+      "student": [
+        "tenant-01-11",
+        "tenant-01-20"
+      ]
+    }
+  }
+}

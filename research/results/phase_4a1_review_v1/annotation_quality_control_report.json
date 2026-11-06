@@ -1,0 +1,48 @@
+{
+  "adjudication": "Blinded senior review for spread >=2, mandatory-rule dispute, too few valid ratings or noninteger median; originals retained",
+  "agreement": "Ordinal alpha on first independent ratings BEFORE adjudication. No alpha calculated on real materials; no-variation undefined.",
+  "alternative_if_comprehensive_coverage_required": "Approve a separate rule-targeted development-only extension from the frozen inventory, with prospectively reviewed size (e.g. 60-72 pairs); the 48-pair subset alone cannot guarantee exhaustive coverage. Do not change this subset automatically.",
+  "blinding_checks_passed": true,
+  "boundary_rules_supplemented": [
+    "inclusive budgets/flexibility/room and size bounds",
+    "preferred size soft",
+    "must-have vs nice-to-have",
+    "household descriptive",
+    "move-in date"
+  ],
+  "duplicate_submission": "Reject duplicate presentation/assessor submissions; corrections require a new audited version",
+  "dwelling_not_complete_rental_suitability": true,
+  "ethics_repeat_disclosure_or_debrief_requires_review": true,
+  "human_quality_gates": "Pending prospective supervisor decision; no arbitrary numeric alpha/comprehension thresholds invented",
+  "human_relevance_grade_distribution": "UNKNOWN_NOT_LABELED",
+  "internal_files_never_assessor_handouts": [
+    "phase4a_verification.json",
+    "selection_provenance_INTERNAL.json",
+    "presentation_mappings_INTERNAL.json",
+    "base_empty_response_template_INTERNAL.json"
+  ],
+  "limits": [
+    "Only three mandatory-conflict rule types represented",
+    "Not all methods' top ten nominations covered",
+    "Two rent-boundary gaps are nonlocal (BDT 4000 and approximately 4500)",
+    "No known strong/weak relevance class coverage",
+    "Six eligible examples/profile cannot support final Top-10 superiority claims"
+  ],
+  "mandatory_conflict_rule_counts_INTERNAL": {
+    "furnishing": 1,
+    "must_have_amenities": 5,
+    "property_type": 6
+  },
+  "missing_information": "Cannot-judge remains null with explanation; unanswered records remain missing",
+  "no_route_or_model_information": true,
+  "numerical_weight_omission_tradeoff_comprehension_requires_pilot": true,
+  "public_previews_use_presentation_ids_only": true,
+  "repeats": "One per profile; first/second mapping hidden. Second occurrences excluded from independent agreement/consensus; cannot-judge comparisons flagged incomparable",
+  "rubric_scale": {
+    "0": "Unsuitable",
+    "1": "Weak suitability",
+    "2": "Reasonable suitability",
+    "3": "Strong suitability"
+  },
+  "status": "TECHNICAL_AUDIT_PASS_HUMAN_VALIDATION_PENDING"
+}

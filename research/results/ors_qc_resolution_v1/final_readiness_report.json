@@ -1,0 +1,295 @@
+{
+  "authorized_qc_investigation_complete": true,
+  "destination03_derived_separation_m": 0.0325244238820218,
+  "elapsed_seconds": 363.85900000005495,
+  "held_out_policy_outcomes_inspected": false,
+  "held_out_rankings_generated": 0,
+  "historical_files_verified": 25260,
+  "human_judgments": 0,
+  "long_origins": 19,
+  "memory": {
+    "available_bytes": 693297152,
+    "peak_working_bytes": 393715712,
+    "total_bytes": 8344559616,
+    "working_bytes": 67813376
+  },
+  "new_routing_api_requests": 0,
+  "no_confirmatory_claim": true,
+  "pending": [
+    "Supervisor chooses and approves QC/provider amendment",
+    "Freeze study scope, methods, sample and workload, retaining independent held-out families",
+    "Explicit authorization after approval for held-out preparation in a NEW version",
+    "Ethics and independent-assessor training/pilot before final pool and collection"
+  ],
+  "policies": {
+    "A_CONSERVATIVE": {
+      "accepted_or_caveat_routes": 27283,
+      "approved": false,
+      "common_location_scores_changed": 0,
+      "feasible_candidate_distribution": {
+        "count": 60,
+        "five_to_nine": 0,
+        "max": 1249,
+        "median": 277.0,
+        "min": 0,
+        "one_to_four": 0,
+        "ten_or_more": 50,
+        "zero": 10
+      },
+      "hybrid_top10_members_changed_profiles_vs_A": 0,
+      "hybrid_top10_order_changed_profiles_vs_A": 0,
+      "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+      "profiles_with_uncertainty": 47,
+      "profiles_with_zero_verified_candidates": [
+        "tenant-03-01",
+        "tenant-03-05",
+        "tenant-03-09",
+        "tenant-03-13",
+        "tenant-03-17",
+        "tenant-04-03",
+        "tenant-04-11",
+        "tenant-04-15",
+        "tenant-08-08",
+        "tenant-08-20"
+      ],
+      "review_required_routes": 2717,
+      "route_status_counts": {
+        "ACCEPTED": 27283,
+        "REVIEW_REQUIRED": 2717
+      },
+      "total_feasible_profile_listing_pairs": 23848,
+      "total_uncertain_profile_listing_pairs": 4921,
+      "zero_verified_all_uncertain": 10
+    },
+    "B_METADATA_AWARE": {
+      "accepted_or_caveat_routes": 29764,
+      "approved": false,
+      "common_location_scores_changed": 0,
+      "feasible_candidate_distribution": {
+        "count": 60,
+        "five_to_nine": 0,
+        "max": 1249,
+        "median": 424.0,
+        "min": 143,
+        "one_to_four": 0,
+        "ten_or_more": 60,
+        "zero": 0
+      },
+      "hybrid_top10_members_changed_profiles_vs_A": 10,
+      "hybrid_top10_order_changed_profiles_vs_A": 10,
+      "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+      "profiles_with_uncertainty": 44,
+      "profiles_with_zero_verified_candidates": [],
+      "review_required_routes": 236,
+      "route_status_counts": {
+        "ACCEPTED": 27283,
+        "ACCEPTED_WITH_CAVEAT": 2481,
+        "REVIEW_REQUIRED": 236
+      },
+      "total_feasible_profile_listing_pairs": 28545,
+      "total_uncertain_profile_listing_pairs": 223,
+      "zero_verified_all_uncertain": 0
+    },
+    "C_RELAXED_200": {
+      "accepted_or_caveat_routes": 29968,
+      "approved": false,
+      "common_location_scores_changed": 0,
+      "feasible_candidate_distribution": {
+        "count": 60,
+        "five_to_nine": 0,
+        "max": 1249,
+        "median": 430.0,
+        "min": 143,
+        "one_to_four": 0,
+        "ten_or_more": 60,
+        "zero": 0
+      },
+      "hybrid_top10_members_changed_profiles_vs_A": 13,
+      "hybrid_top10_order_changed_profiles_vs_A": 13,
+      "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+      "profiles_with_uncertainty": 16,
+      "profiles_with_zero_verified_candidates": [],
+      "review_required_routes": 32,
+      "route_status_counts": {
+        "ACCEPTED": 27470,
+        "ACCEPTED_WITH_CAVEAT": 2498,
+        "REVIEW_REQUIRED": 32
+      },
+      "total_feasible_profile_listing_pairs": 28713,
+      "total_uncertain_profile_listing_pairs": 27,
+      "zero_verified_all_uncertain": 0
+    },
+    "C_RELAXED_250": {
+      "accepted_or_caveat_routes": 29992,
+      "approved": false,
+      "common_location_scores_changed": 0,
+      "feasible_candidate_distribution": {
+        "count": 60,
+        "five_to_nine": 0,
+        "max": 1249,
+        "median": 430.0,
+        "min": 143,
+        "one_to_four": 0,
+        "ten_or_more": 60,
+        "zero": 0
+      },
+      "hybrid_top10_members_changed_profiles_vs_A": 13,
+      "hybrid_top10_order_changed_profiles_vs_A": 13,
+      "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+      "profiles_with_uncertainty": 6,
+      "profiles_with_zero_verified_candidates": [],
+      "review_required_routes": 8,
+      "route_status_counts": {
+        "ACCEPTED": 27492,
+        "ACCEPTED_WITH_CAVEAT": 2500,
+        "REVIEW_REQUIRED": 8
+      },
+      "total_feasible_profile_listing_pairs": 28725,
+      "total_uncertain_profile_listing_pairs": 15,
+      "zero_verified_all_uncertain": 0
+    },
+    "C_STRICT_100": {
+      "accepted_or_caveat_routes": 29440,
+      "approved": false,
+      "common_location_scores_changed": 240,
+      "feasible_candidate_distribution": {
+        "count": 60,
+        "five_to_nine": 0,
+        "max": 1249,
+        "median": 419.0,
+        "min": 142,
+        "one_to_four": 0,
+        "ten_or_more": 60,
+        "zero": 0
+      },
+      "hybrid_top10_members_changed_profiles_vs_A": 20,
+      "hybrid_top10_order_changed_profiles_vs_A": 20,
+      "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+      "profiles_with_uncertainty": 60,
+      "profiles_with_zero_verified_candidates": [],
+      "review_required_routes": 560,
+      "route_status_counts": {
+        "ACCEPTED": 26986,
+        "ACCEPTED_WITH_CAVEAT": 2454,
+        "REVIEW_REQUIRED": 560
+      },
+      "total_feasible_profile_listing_pairs": 28194,
+      "total_uncertain_profile_listing_pairs": 615,
+      "zero_verified_all_uncertain": 0
+    },
+    "Z_MODELED_ZERO": {
+      "accepted_or_caveat_routes": 29772,
+      "approved": false,
+      "common_location_scores_changed": 2633,
+      "feasible_candidate_distribution": {
+        "count": 60,
+        "five_to_nine": 0,
+        "max": 1249,
+        "median": 424.0,
+        "min": 143,
+        "one_to_four": 0,
+        "ten_or_more": 60,
+        "zero": 0
+      },
+      "hybrid_top10_members_changed_profiles_vs_A": 10,
+      "hybrid_top10_order_changed_profiles_vs_A": 10,
+      "outcome_metrics": "None; descriptive sensitivity is not accuracy, relevance or superiority",
+      "profiles_with_uncertainty": 44,
+      "profiles_with_zero_verified_candidates": [],
+      "review_required_routes": 228,
+      "route_status_counts": {
+        "ACCEPTED": 27283,
+        "ACCEPTED_WITH_CAVEAT": 2489,
+        "REVIEW_REQUIRED": 228
+      },
+      "total_feasible_profile_listing_pairs": 28558,
+      "total_uncertain_profile_listing_pairs": 208,
+      "zero_verified_all_uncertain": 0
+    }
+  },
+  "production_and_frozen_evidence_unchanged": true,
+  "proposed_metadata_resolution": "ACCEPTED_WITH_CAVEAT, not invented ORS offset",
+  "provider_offset_remains_absent": true,
+  "recommendation_basis": "Validated coordinate metadata evidence while retaining original 150 m review trigger and ambiguous road-zero review; not chosen for rank or coverage gains",
+  "recommended_policy": "B_METADATA_AWARE, approval pending",
+  "reconciliation_counts": {
+    "L_LONG_ORIGIN": 209,
+    "M_MISSING_DESTINATION_OFFSET": 2481,
+    "M_MISSING_DESTINATION_OFFSET & L_LONG_ORIGIN": 19,
+    "NONE": 27283,
+    "Z_ZERO_PROVIDER": 8
+  },
+  "remaining_pre_human_technical_work_complete": false,
+  "route_keys_preserved": 30000,
+  "scientific_approval_granted": false,
+  "technical_investigation": "PASS",
+  "tests": [
+    {
+      "modules": [
+        "research.ors_qc_resolution.tests",
+        "research.ors_integration.tests",
+        "research.ors_integration.comparator_tests",
+        "research.routing.openrouteservice_cloud.tests"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "research.tests.test_annotation_pool",
+        "research.tests.test_protocol_validation",
+        "research.tests.test_manifest",
+        "research.tests.test_candidate_construction",
+        "research.tests.test_offline_fixture"
+      ],
+      "returncode": 0
+    },
+    {
+      "modules": [
+        "tests.test_recommendation_part1",
+        "tests.test_recommendation_part2",
+        "tests.test_recommendation_part3",
+        "tests.test_recommendation_part4",
+        "tests.test_recommendation_part5",
+        "tests.test_recommendation_part7"
+      ],
+      "returncode": 0
+    }
+  ],
+  "verdict": "PARTIAL",
+  "workload": {
+    "bound_basis": "8 current engineering conditions x 10 nominations + at most 4 random eligible + 2 hard negatives per profile; deduplicated within profile",
+    "combined_max_judgments_bound": 4566,
+    "deduplication": "Same (profile,listing) across methods once; different tenant contexts NEVER merged",
+    "development_judgments_three_assessors": 954,
+    "development_profiles": [
+      "tenant-03-09",
+      "tenant-03-17",
+      "tenant-04-11",
+      "tenant-04-16",
+      "tenant-08-05",
+      "tenant-08-19"
+    ],
+    "development_unique_pairs": 318,
+    "held_out_judgments_max_bound": 3612,
+    "held_out_max_unique_pairs_bound": 1204,
+    "held_out_pools_or_ranks_generated": 0,
+    "labels_created": 0,
+    "limits": [
+      "Eight existing engineering conditions are not the complete registered ablation panel",
+      "Random trial 0 coverage does not cover 1000 inventory-random trials",
+      "Any controlled-pool random comparison must be separately preregistered and cannot imply end-to-end equivalence",
+      "Pilot/attention repeats/adjudication add work beyond these initial-judgment bounds",
+      "Family representation is balanced but two profiles per family is not a powered whole-benchmark estimate",
+      "Empty or low-survivor sampled profiles are retained, not replaced by better outcomes"
+    ],
+    "no_outcome_based_replacement": true,
+    "old_development_items": 3419,
+    "old_development_judgments": 10257,
+    "recommendation": "Approve a smaller explicitly scoped family-balanced substudy with complete Top10 union for its declared panel; keep full-benchmark/1000-trial claims deferred",
+    "scopes_not_equivalent": "Small 20-profile family-balanced substudy, not the original 200-profile benchmark; only six development pools computed",
+    "selected_development_count": 6,
+    "selected_held_out_count_input_only": 14,
+    "status": "DRAFT_SUPERVISOR_AND_ETHICS_APPROVAL_PENDING"
+  },
+  "zero_routes": 8
+}

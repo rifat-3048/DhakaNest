@@ -1,0 +1,211 @@
+{
+  "access_correctness_diagnostic": {
+    "actual": {
+      "distance_meters": 199.906778021835,
+      "duration_seconds": 35.9832200439303,
+      "modeled_time_not_observed": true,
+      "optimization": "fastest_time",
+      "path_edge_ids": [
+        0,
+        2
+      ],
+      "provider": "osm_python_car_stage_b_v1",
+      "status": "success",
+      "unsupported_semantics": []
+    },
+    "barrier_nodes": [],
+    "cause": "any permitted motorcar/motor_vehicle tag opens the gate, ignoring higher-priority motorcar=no",
+    "critical_discrepancy_confirmed": true,
+    "expected_status": "no_route_in_modeled_network",
+    "fix_implemented": false,
+    "fixture": {
+      "barrier": "gate",
+      "motor_vehicle": "yes",
+      "motorcar": "no"
+    },
+    "id": "C-BARRIER-ACCESS-PRECEDENCE",
+    "severity": "HIGH",
+    "smallest_recommended_fix": "Use ordered node access precedence for known barriers, with explicit denial winning over lower-priority permission. Add conflicting node-tag regression cases before Stage C.",
+    "source": "research/routing/windows_native/graph.py:build_graph barrier loop"
+  },
+  "at_utc": "2026-11-03T14:15:32.453060+00:00",
+  "blocked_resource_is_preflight_status_not_route_measurement": true,
+  "blockers": [
+    "BLOCKED_RESOURCE",
+    "STAGE_B_CRITICAL_ACCESS_PRECEDENCE_DEFECT",
+    "REAL_MAP_WORKER_NOT_ENABLED"
+  ],
+  "coverage_snap_path_reference_speed_validation": "NOT_EXECUTED_NO_REAL_MAP",
+  "disk_evidence_bytes_before_final_report": 129663,
+  "disk_free_bytes": 82111004672,
+  "elapsed_preparation_seconds": 81.96900000004098,
+  "environment_isolated": true,
+  "frozen_benchmarks_changed": false,
+  "frozen_inputs": {
+    "coordinates": 2512,
+    "destinations": 12,
+    "logical_pairs": 30000,
+    "origins": 2500,
+    "physical_routes": 30000,
+    "read_only": true,
+    "source_sha256": {
+      "logical_route_pairs.jsonl": "d1098d9d27a1dbc3d1398ed3695a3b449d2d22b666940e1221857d23888909a6",
+      "unique_physical_routes.jsonl": "95d7dbfdcf406286381efec136df24ecf4fe9dcbd9f9cd02c7308fcd6424cd25"
+    },
+    "statuses": {
+      "missing": 30000
+    }
+  },
+  "full_acquisition_authorized": false,
+  "full_acquisition_feasibility": "UNESTABLISHED",
+  "historical_checksums": {
+    "recovery_outputs_verified": 9,
+    "sealed_phases": {
+      "historical": {
+        "historical": {
+          "historical": {
+            "manifest_revision": 2,
+            "phase_3_output_hashes_verified": 51,
+            "prior_output_hashes_verified": 44
+          },
+          "phase_3b_output_hashes_verified": 52
+        },
+        "phase_3c_hashes_verified": 30
+      },
+      "phase_3d_hashes_verified": 26
+    }
+  },
+  "legacy_native_toolchain_suites_excluded": true,
+  "memory_at_real_gate": {
+    "available_bytes": 925700096,
+    "peak_working_bytes": 140857344,
+    "total_bytes": 8344559616,
+    "working_bytes": 140857344
+  },
+  "memory_before": {
+    "available_bytes": 1070530560,
+    "peak_working_bytes": 24256512,
+    "total_bytes": 8344559616,
+    "working_bytes": 24080384
+  },
+  "methodology_amendment_approved": false,
+  "new_test_failures": 0,
+  "pilot_3000_authorized": false,
+  "pilot_3000_justified": false,
+  "production_changed": false,
+  "real_budget": {
+    "available_floor_bytes": 1073741824,
+    "committed_bytes": 2147483648,
+    "entry_available_bytes": 3221225472,
+    "seconds": 120
+  },
+  "real_routes_attempted": 0,
+  "real_routes_successful": 0,
+  "real_worker_resource_measurements": null,
+  "remaining": [
+    "Review/fix critical node access precedence with explicit authorization; rerun Stage B and diagnostic",
+    "Free >=3 GiB physical RAM before substantial ingestion",
+    "Enable and validate real-map ingestion in a contained worker; retain 1 GiB physical floor and 2 GiB job commit cap",
+    "Acquire map/provenance and test fixed sample with 15/25 km buffer stability; no automatic pilot"
+  ],
+  "route_outcome_counts": {
+    "COVERAGE_UNCERTAIN": 0,
+    "NO_PATH_IN_MODEL": 0,
+    "PROCESSING_ERROR": 0,
+    "SUCCESS": 0,
+    "UNSNAPPABLE": 0,
+    "UNSUPPORTED_ROUTING_SEMANTICS": 0
+  },
+  "sample": {
+    "destinations": 12,
+    "membership_frozen_before_real_routing": true,
+    "origins": 10,
+    "physical_pairs": 120,
+    "policy": {
+      "coordinate_precision": "original JSON numeric values, no coordinate regeneration",
+      "destinations_per_origin": 12,
+      "method": "Sort origins by latitude/id; split into five equal-count latitude bands; within each band sort longitude/id and split west/east halves. Select the minimum SHA256(seed + newline + origin_id) in each of ten strata. Use all twelve frozen destinations for each selected origin.",
+      "origins": 10,
+      "seed": "DhakaNest-stage-c-spatial-120-v1",
+      "selection_uses_routing_outcomes": false,
+      "version": 1
+    },
+    "policy_sha256": "9bf83ffaa761f283f0ba113f82269ab34b13bc770772a03567d2a06e1a7fac76",
+    "sha256": "d34588377b9b14f98406719e4ed34c7f7c46be2828746331ef3b58aab6bc1022"
+  },
+  "sample_pairs_unattempted": 120,
+  "source_map": {
+    "attribution": "OpenStreetMap contributors",
+    "bytes": null,
+    "candidate_url": "https://download.geofabrik.de/asia/bangladesh-latest.osm.pbf",
+    "downloaded": false,
+    "license": "ODbL 1.0",
+    "license_reference": "https://www.openstreetmap.org/copyright",
+    "osm_data_timestamp": null,
+    "retrieved_at": null,
+    "sha256": null,
+    "source_page": "https://download.geofabrik.de/asia/bangladesh.html"
+  },
+  "stage_b_original_30_files_unchanged": true,
+  "stage_b_test_report": {
+    "errors": 0,
+    "failures": 0,
+    "full_acquisition_executed": false,
+    "memory": {
+      "available_bytes": 889081856,
+      "peak_working_bytes": 290041856,
+      "total_bytes": 8344559616,
+      "working_bytes": 204050432
+    },
+    "real_map_processed": false,
+    "skipped": 0,
+    "source_type": "synthetic_tests_only",
+    "tests_run": 53
+  },
+  "stage_c_verdict": "BLOCKED",
+  "stop_required_by_stage_b_verification_rule": true,
+  "synthetic_resume": {
+    "graph_sha256": "9187c375a6c1345d9471ba16d3092a878aee32ae1a321c946e2cd9b841414b35",
+    "logical_pairs": 3,
+    "memory": {
+      "minimum_available_physical_bytes": 876187648,
+      "monitor_failure": null,
+      "peak_process_working_bytes": 80875520,
+      "synthetic_bounded_exemption": true
+    },
+    "physical_pairs": 3,
+    "provenance": {
+      "complete": true,
+      "counts": {
+        "node": 4,
+        "relation": 1,
+        "way": 3
+      },
+      "coverage_uncertain": false,
+      "exclusions": {},
+      "format": ".pbf",
+      "source_bytes": 409,
+      "source_sha256": "bdbec7b818b46cea7974e186236995c49cd1b0611dd5724f0804fd377801b13e",
+      "source_type": "synthetic_fixture",
+      "unsupported": []
+    },
+    "real_benchmark_measurements_created": 0,
+    "result_sha256": "47cf6fb12a7518192b9362f9b5672069e31d608387ff81313a3267182657307b",
+    "resumption_identical": true,
+    "source_sha256": "bdbec7b818b46cea7974e186236995c49cd1b0611dd5724f0804fd377801b13e",
+    "statuses": {
+      "physical-0a2231e59c47af1e25d55066ccbb77361dbb0df47f330acbbf3bdd6ce0f72cde": "success",
+      "physical-45c62ed5382b760ed6c625d12ca85afb902d18a87d6ed775d7e3f30bb4c0ae94": "success",
+      "physical-bfebe82f04e9849520c4725421b9e366b853a2d1f594c17ff2d9d1b6784fd6dd": "no_route_in_modeled_network"
+    }
+  },
+  "tests_passed": {
+    "backend": 104,
+    "core_research": 124,
+    "stage_b": 53,
+    "stage_c_preparation": 13
+  },
+  "tracked_diff": "empty",
+  "verified_wheels": 11,
+  "watchdog_evidence": "watchdog_evidence.json"
+}

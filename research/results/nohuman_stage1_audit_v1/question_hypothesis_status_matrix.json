@@ -1,0 +1,629 @@
+[
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "RQ1",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Does the complete DhakaNest framework improve rental recommendation relevance compared with predefined area-first and simpler recommendation approaches?",
+    "source_id": "RQ1",
+    "source_path": "research/protocols/research_questions.json",
+    "source_sha256": "effadaec0ac66f12b7e545a8b1f15a1401387502ffa6a2a26964b593c314ec72",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "RQ2",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "How much do destination awareness, destination importance, and maximum-commute constraints contribute to recommendation quality?",
+    "source_id": "RQ2",
+    "source_path": "research/protocols/research_questions.json",
+    "source_sha256": "effadaec0ac66f12b7e545a8b1f15a1401387502ffa6a2a26964b593c314ec72",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING",
+      "UNSUPPORTED_OR_DEFERRED"
+    ],
+    "audit_id": "RQ3",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Does destination-first rental discovery improve users' ability to identify suitable homes compared with area-first rental discovery?",
+    "source_id": "RQ3",
+    "source_path": "research/protocols/research_questions.json",
+    "source_sha256": "effadaec0ac66f12b7e545a8b1f15a1401387502ffa6a2a26964b593c314ec72",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "No valid replacement for consented workflow/decision-quality evidence; UI functionality tests do not test user benefit"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "RQ4",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "What are the individual contributions of KNN selection, WSM ranking, Rent Fairness, amenities, and floor-size matching?",
+    "source_id": "RQ4",
+    "source_path": "research/protocols/research_questions.json",
+    "source_sha256": "effadaec0ac66f12b7e545a8b1f15a1401387502ffa6a2a26964b593c314ec72",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "RQ5",
+    "available_evidence": [
+      "research/results/ors_qc_resolution_v1/qc_policy_comparison.json",
+      "research/protocols/hypotheses.json"
+    ],
+    "cannot_claim": "Do not infer relevance, real-world robustness, significance or support for H5 from self-defined scores/overlap",
+    "classification": "COMPUTATIONALLY_TESTABLE",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": true,
+    "final_paper_treatment": "Retain only evidence-backed historical audit and separately defined computational tests",
+    "kind": "original_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "How stable are recommendations across tenant requirements, areas, budgets, routing conditions, and candidate-pool compositions?",
+    "source_id": "RQ5",
+    "source_path": "research/protocols/research_questions.json",
+    "source_sha256": "effadaec0ac66f12b7e545a8b1f15a1401387502ffa6a2a26964b593c314ec72",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Freeze bounded perturbations/chance reference, measure overlap and constraints; H5's chance-reference hypothesis is NOT satisfied by descriptive overlap alone"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING",
+      "EXTERNAL_GROUND_TRUTH_REQUIRED"
+    ],
+    "audit_id": "RQ6",
+    "available_evidence": [
+      "ml/evidence/metrics/xgboost_official_test_metrics.json",
+      "ml/evidence/metrics/xgboost_official_test_predictions.csv",
+      "ml/evidence/manifests/official_test_evaluation_manifest.json"
+    ],
+    "cannot_claim": "Historical asking-rent test error is not current production-refit performance, present market value, demographic fairness or external calibration",
+    "classification": "COMPUTATIONALLY_TESTABLE",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": true,
+    "final_paper_treatment": "Retain only evidence-backed historical audit and separately defined computational tests",
+    "kind": "original_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "How reliable and interpretable is the selected XGBoost rent model across rent, size, and geographic segments?",
+    "source_id": "RQ6",
+    "source_path": "research/protocols/research_questions.json",
+    "source_sha256": "effadaec0ac66f12b7e545a8b1f15a1401387502ffa6a2a26964b593c314ec72",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Audit frozen official-test target/prediction alignment and historical error; prospectively define subgroup boundaries before any H6 test; no training or new inference"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "H1",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "The full DhakaNest method has no positive mean paired NDCG@10 difference relative to each prespecified principal baseline.",
+    "source_id": "H1",
+    "source_path": "research/protocols/hypotheses.json",
+    "source_sha256": "639892c6909399fb60afe2909104e78dcfb02032f921b4db1389071d9c2e0ad1",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "H2",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Destination-aware routing, importance, and commute constraints do not improve mean paired NDCG@10 over their prespecified destination-reduced controls.",
+    "source_id": "H2",
+    "source_path": "research/protocols/hypotheses.json",
+    "source_sha256": "639892c6909399fb60afe2909104e78dcfb02032f921b4db1389071d9c2e0ad1",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING",
+      "UNSUPPORTED_OR_DEFERRED"
+    ],
+    "audit_id": "H3",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Destination-first and area-first workflows have the same distribution of independently assessed selected-property relevance after accounting for participant and task effects.",
+    "source_id": "H3",
+    "source_path": "research/protocols/hypotheses.json",
+    "source_sha256": "639892c6909399fb60afe2909104e78dcfb02032f921b4db1389071d9c2e0ad1",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "No valid replacement for consented workflow/decision-quality evidence; UI functionality tests do not test user benefit"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "H4A",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "KNN shortlist selection does not change mean paired NDCG@10 relative to ranking all eligible commute-complete candidates with WSM.",
+    "source_id": "H4A",
+    "source_path": "research/protocols/hypotheses.json",
+    "source_sha256": "639892c6909399fb60afe2909104e78dcfb02032f921b4db1389071d9c2e0ad1",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "H4B",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Five-criterion WSM reranking does not improve mean paired NDCG@10 over KNN similarity ordering.",
+    "source_id": "H4B",
+    "source_path": "research/protocols/hypotheses.json",
+    "source_sha256": "639892c6909399fb60afe2909104e78dcfb02032f921b4db1389071d9c2e0ad1",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "H4C",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "original_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Removing Rent Fairness and renormalizing the remaining WSM weights does not change mean paired NDCG@10.",
+    "source_id": "H4C",
+    "source_path": "research/protocols/hypotheses.json",
+    "source_sha256": "639892c6909399fb60afe2909104e78dcfb02032f921b4db1389071d9c2e0ad1",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "H5",
+    "available_evidence": [
+      "research/results/ors_qc_resolution_v1/qc_policy_comparison.json",
+      "research/protocols/hypotheses.json"
+    ],
+    "cannot_claim": "Do not infer relevance, real-world robustness, significance or support for H5 from self-defined scores/overlap",
+    "classification": "COMPUTATIONALLY_TESTABLE",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": true,
+    "final_paper_treatment": "Retain only evidence-backed historical audit and separately defined computational tests",
+    "kind": "original_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Recommendation overlap under each prespecified realistic perturbation is no greater than the protocol's chance reference distribution.",
+    "source_id": "H5",
+    "source_path": "research/protocols/hypotheses.json",
+    "source_sha256": "639892c6909399fb60afe2909104e78dcfb02032f921b4db1389071d9c2e0ad1",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Freeze bounded perturbations/chance reference, measure overlap and constraints; H5's chance-reference hypothesis is NOT satisfied by descriptive overlap alone"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING",
+      "EXTERNAL_GROUND_TRUTH_REQUIRED"
+    ],
+    "audit_id": "H6",
+    "available_evidence": [
+      "ml/evidence/metrics/xgboost_official_test_metrics.json",
+      "ml/evidence/metrics/xgboost_official_test_predictions.csv",
+      "ml/evidence/manifests/official_test_evaluation_manifest.json"
+    ],
+    "cannot_claim": "Historical asking-rent test error is not current production-refit performance, present market value, demographic fairness or external calibration",
+    "classification": "COMPUTATIONALLY_TESTABLE",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": true,
+    "final_paper_treatment": "Retain only evidence-backed historical audit and separately defined computational tests",
+    "kind": "original_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Expected absolute XGBoost test error is equal across prespecified rent, size, and geographic groups.",
+    "source_id": "H6",
+    "source_path": "research/protocols/hypotheses.json",
+    "source_sha256": "639892c6909399fb60afe2909104e78dcfb02032f921b4db1389071d9c2e0ad1",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Audit frozen official-test target/prediction alignment and historical error; prospectively define subgroup boundaries before any H6 test; no training or new inference"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "NR_RQ1",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "NR_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Does the non-route hybrid improve held-out dwelling-relevance NDCG@10 over prespecified non-route comparisons?",
+    "source_id": "NR_RQ1",
+    "source_path": "research/protocols/amendments/phase4_noroute_v1_2/amendment.json",
+    "source_sha256": "942f1bc9a6f4b83aa37c0dab59362128690e8784d61a30f93dd7b0d05236d4c5",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "NR_RQ1::embedded_hypothesis",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": "::embedded_hypothesis is an audit locator, NOT a newly registered hypothesis",
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "NR_embedded_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "NR_HYBRID_v1 has a positive mean paired NDCG@10 difference versus NR_FILTER_v1, NR_KNN_v1, and NR_WSM_v1.",
+    "source_id": "NR_RQ1",
+    "source_path": "research/protocols/amendments/phase4_noroute_v1_2/amendment.json",
+    "source_sha256": "942f1bc9a6f4b83aa37c0dab59362128690e8784d61a30f93dd7b0d05236d4c5",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "NR_RQ2",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "NR_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "What quality/retention/runtime changes arise from KNN selection and four-criterion reranking?",
+    "source_id": "NR_RQ2",
+    "source_path": "research/protocols/amendments/phase4_noroute_v1_2/amendment.json",
+    "source_sha256": "942f1bc9a6f4b83aa37c0dab59362128690e8784d61a30f93dd7b0d05236d4c5",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "NR_RQ2::embedded_hypothesis",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": "::embedded_hypothesis is an audit locator, NOT a newly registered hypothesis",
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "NR_embedded_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Reranking changes NDCG@10 on identical KNN shortlists; KNN changes relevant-candidate retention and computational cost versus all eligible candidates.",
+    "source_id": "NR_RQ2",
+    "source_path": "research/protocols/amendments/phase4_noroute_v1_2/amendment.json",
+    "source_sha256": "942f1bc9a6f4b83aa37c0dab59362128690e8784d61a30f93dd7b0d05236d4c5",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "NR_RQ3",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "NR_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Do stored rent-fairness and soft-amenity criteria change independently judged dwelling rankings?",
+    "source_id": "NR_RQ3",
+    "source_path": "research/protocols/amendments/phase4_noroute_v1_2/amendment.json",
+    "source_sha256": "942f1bc9a6f4b83aa37c0dab59362128690e8784d61a30f93dd7b0d05236d4c5",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "NR_RQ3::embedded_hypothesis",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": "::embedded_hypothesis is an audit locator, NOT a newly registered hypothesis",
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "NR_embedded_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Each prespecified criterion-removal ablation changes paired NDCG@10 relative to the same-shortlist hybrid.",
+    "source_id": "NR_RQ3",
+    "source_path": "research/protocols/amendments/phase4_noroute_v1_2/amendment.json",
+    "source_sha256": "942f1bc9a6f4b83aa37c0dab59362128690e8784d61a30f93dd7b0d05236d4c5",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "ORS_RQ1",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "ORS_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Within the approved synthetic scenario cohort and judged pool, how does full ORS hybrid relevance compare with area-first, filter, KNN-only and WSM-only controls?",
+    "source_id": "ORS_RQ1",
+    "source_path": "research/consolidation/prospective_specification.json",
+    "source_sha256": "d23a858b83dfa0fd2e0fa5982eb130cd2bdfae257895fe19b8064415726a65fd",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "ORS_RQ1::embedded_hypothesis",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": "::embedded_hypothesis is an audit locator, NOT a newly registered hypothesis",
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "ORS_embedded_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Family-weighted mean paired NDCG@10 difference is non-positive for each declared control",
+    "source_id": "ORS_RQ1",
+    "source_path": "research/consolidation/prospective_specification.json",
+    "source_sha256": "d23a858b83dfa0fd2e0fa5982eb130cd2bdfae257895fe19b8064415726a65fd",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "ORS_RQ2",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "ORS_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Does original destination importance versus equal importance change independently judged relevance with common routes/constraints?",
+    "source_id": "ORS_RQ2",
+    "source_path": "research/consolidation/prospective_specification.json",
+    "source_sha256": "d23a858b83dfa0fd2e0fa5982eb130cd2bdfae257895fe19b8064415726a65fd",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "ORS_RQ2::embedded_hypothesis",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": "::embedded_hypothesis is an audit locator, NOT a newly registered hypothesis",
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "ORS_embedded_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "No positive family-weighted NDCG@10 difference",
+    "source_id": "ORS_RQ2",
+    "source_path": "research/consolidation/prospective_specification.json",
+    "source_sha256": "d23a858b83dfa0fd2e0fa5982eb130cd2bdfae257895fe19b8064415726a65fd",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "ORS_RQ3",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "ORS_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "What changes when stored Rent Fairness is removed on the same full-method shortlist?",
+    "source_id": "ORS_RQ3",
+    "source_path": "research/consolidation/prospective_specification.json",
+    "source_sha256": "d23a858b83dfa0fd2e0fa5982eb130cd2bdfae257895fe19b8064415726a65fd",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "ORS_RQ3::embedded_hypothesis",
+    "available_evidence": [
+      "research/results/ors_scientific_validation_v1_1/final_report.json",
+      "research/results/prehuman_v1/readiness_report.json"
+    ],
+    "cannot_claim": "No independent relevance, usefulness, satisfaction, NDCG superiority or human decision-quality claim can be established without appropriate human evidence",
+    "classification": "HUMAN_EVIDENCE_REQUIRED",
+    "embedded_id_note": "::embedded_hypothesis is an audit locator, NOT a newly registered hypothesis",
+    "evaluatable_without_humans": false,
+    "final_paper_treatment": "Retain as explicit unanswered historical aim; exclude as a tested relevance claim",
+    "kind": "ORS_embedded_hypothesis",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "Paired family-weighted relevance difference is zero",
+    "source_id": "ORS_RQ3",
+    "source_path": "research/consolidation/prospective_specification.json",
+    "source_sha256": "d23a858b83dfa0fd2e0fa5982eb130cd2bdfae257895fe19b8064415726a65fd",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Constraint, feature, score and rank invariants; retention/runtime/overlap as separately named computational observations, not tests of this relevance claim"
+  },
+  {
+    "additional_conditions": [
+      "APPROVAL_PENDING"
+    ],
+    "audit_id": "ORS_RQ4",
+    "available_evidence": [
+      "research/results/ors_qc_resolution_v1/qc_policy_comparison.json",
+      "research/results/ors_qc_resolution_delivery_v1/postverification.json"
+    ],
+    "cannot_claim": "Only the declared development QC sensitivity is complete; no relevance improvement or all-profile robustness follows",
+    "classification": "COMPLETED_WITH_VALID_EVIDENCE",
+    "embedded_id_note": null,
+    "evaluatable_without_humans": true,
+    "final_paper_treatment": "Retain bounded technical finding",
+    "kind": "ORS_question",
+    "original_hypothesis_satisfied": false,
+    "original_intended_claim": "How sensitive are development feasibility and ordering to the six frozen QC alternatives?",
+    "source_id": "ORS_RQ4",
+    "source_path": "research/consolidation/prospective_specification.json",
+    "source_sha256": "d23a858b83dfa0fd2e0fa5982eb130cd2bdfae257895fe19b8064415726a65fd",
+    "supervisor_decision": "Approve provider/QC/no-human scope and any revised test, subgroup/perturbation definitions; retain ORS held-out lock until separately authorized",
+    "valid_computational_work": "Existing six-scenario, sixty-development-profile feasibility/accessibility/rank sensitivity; no new execution needed to establish this bounded fact"
+  }
+]
