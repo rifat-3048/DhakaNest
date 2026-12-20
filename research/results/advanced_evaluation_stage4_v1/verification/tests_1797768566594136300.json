@@ -1,0 +1,15 @@
+{
+ "modules": [
+  "research.advanced_evaluation_stage4.tests"
+ ],
+ "n": 12,
+ "failed": 0,
+ "skipped": 0,
+ "log": "test_freeze (research.advanced_evaluation_stage4.tests.Metrics.test_freeze) ... ok\ntest_identity (research.advanced_evaluation_stage4.tests.Metrics.test_identity) ... ok\ntest_knn (research.advanced_evaluation_stage4.tests.Metrics.test_knn) ... ok\ntest_lock (research.advanced_evaluation_stage4.tests.Metrics.test_lock) ... ok\ntest_missing (research.advanced_evaluation_stage4.tests.Metrics.test_missing) ... ok\ntest_partial (research.advanced_evaluation_stage4.tests.Metrics.test_partial) ... ok\ntest_price (research.advanced_evaluation_stage4.tests.Metrics.test_price) ... ok\ntest_priorities (research.advanced_evaluation_stage4.tests.Metrics.test_priorities) ... ok\ntest_reverse (research.advanced_evaluation_stage4.tests.Metrics.test_reverse) ... ok\ntest_rng (research.advanced_evaluation_stage4.tests.Metrics.test_rng) ... ok\ntest_ties (research.advanced_evaluation_stage4.tests.Metrics.test_ties) ... ok\ntest_tri (research.advanced_evaluation_stage4.tests.Metrics.test_tri) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.005s\n\nOK\n",
+ "memory": {
+  "total_bytes": 8344559616,
+  "available_bytes": 789082112,
+  "working_bytes": 160714752,
+  "peak_working_bytes": 160714752
+ }
+}

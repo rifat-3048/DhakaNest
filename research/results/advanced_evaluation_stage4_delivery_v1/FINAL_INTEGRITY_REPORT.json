@@ -1,0 +1,75 @@
+{
+ "verdict": "PARTIAL",
+ "profiles": 60,
+ "held_out": 0,
+ "new_routes": 0,
+ "models_changed": 0,
+ "protected": 2789,
+ "protocol_sha256": "ede1ee937546050ae9cbffdad9fff859f82151f448bf71fae48a0b8fd406eaaa",
+ "historical": "all targeted files match",
+ "ranking_records": 11280,
+ "unique_design_slots_per_profile": 176,
+ "counting": "188 records per profile including 12 C comparisons reusing B orders. Slots include equal reference controls and inactive changes; not distinct outputs. 13 timed methods x 600 measured plus shared preparation.",
+ "local_active": 540,
+ "global_trials": 6000,
+ "worker_seconds": [
+  344.92,
+  38.48
+ ],
+ "peak_bytes": 399777792,
+ "tests": [
+  {
+   "modules": [
+    "research.advanced_evaluation_stage4.tests"
+   ],
+   "n": 12,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "modules": [
+    "research.nohuman_stage21.tests",
+    "research.nohuman_stage2.tests",
+    "research.ors_integration.tests",
+    "research.ors_qc_resolution.tests",
+    "research.ors_integration.comparator_tests"
+   ],
+   "n": 100,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "modules": [
+    "tests.test_recommendation_part1",
+    "tests.test_recommendation_part2",
+    "tests.test_recommendation_part3",
+    "tests.test_recommendation_part4",
+    "tests.test_recommendation_part5",
+    "tests.test_recommendation_part7"
+   ],
+   "n": 128,
+   "failed": 1,
+   "skipped": 0
+  },
+  {
+   "modules": [
+    "tests.test_recommendation_part1",
+    "tests.test_recommendation_part2",
+    "tests.test_recommendation_part3",
+    "tests.test_recommendation_part4",
+    "tests.test_recommendation_part5",
+    "tests.test_recommendation_part7"
+   ],
+   "n": 128,
+   "failed": 0,
+   "skipped": 0
+  }
+ ],
+ "limits": [
+  "Process high water, not aggregate process tree; combined sklearn cosine and internal selection.",
+  "Mask restoration verified by input identity rather than fresh rank calls.",
+  "Independent checks cover main outcomes and selected figure fields, not every auxiliary field.",
+  "Guarded resume implemented; no full interruption drill.",
+  "No relevance or population claims."
+ ]
+}

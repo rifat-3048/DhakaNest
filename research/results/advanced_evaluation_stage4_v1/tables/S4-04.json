@@ -1,0 +1,110 @@
+[
+ {
+  "condition": "B10",
+  "n": 60,
+  "retention": 0.22833333333333333,
+  "utility": 0.6190113638490194,
+  "loss": 0.0972215083067735,
+  "relative": 0.13487402818101818,
+  "missed": 0.7429428556857314
+ },
+ {
+  "condition": "B20",
+  "n": 60,
+  "retention": 0.295,
+  "utility": 0.6524747592935868,
+  "loss": 0.0637581128622061,
+  "relative": 0.08854312054871073,
+  "missed": 0.7416278588450533
+ },
+ {
+  "condition": "B30",
+  "n": 60,
+  "retention": 0.4033333333333333,
+  "utility": 0.6710859954541739,
+  "loss": 0.04514687670161904,
+  "relative": 0.06212839190928538,
+  "missed": 0.7381805306241257
+ },
+ {
+  "condition": "B50",
+  "n": 60,
+  "retention": 0.5183333333333333,
+  "utility": 0.6848986479709427,
+  "loss": 0.03133422418485031,
+  "relative": 0.042530483729575866,
+  "missed": 0.7323809646874065
+ },
+ {
+  "condition": "B100",
+  "n": 60,
+  "retention": 0.7266666666666667,
+  "utility": 0.7026290771719321,
+  "loss": 0.01360379498386077,
+  "relative": 0.018224897078953268,
+  "missed": 0.704997865424732
+ },
+ {
+  "condition": "Ball",
+  "n": 60,
+  "retention": 1.0,
+  "utility": 0.7162328721557929,
+  "loss": 0.0,
+  "relative": 0.0,
+  "missed": null
+ },
+ {
+  "condition": "BFILTER",
+  "n": 60,
+  "retention": 1.0,
+  "utility": 0.44665964773676653,
+  "loss": 0.2695732244190264,
+  "relative": 0.37361005394936636,
+  "missed": null
+ },
+ {
+  "condition": "BAREA_FIRST",
+  "n": 60,
+  "retention": 1.0,
+  "utility": 0.5248427791782431,
+  "loss": 0.19139009297754986,
+  "relative": 0.2662180034132775,
+  "missed": null
+ },
+ {
+  "condition": "BRANDOM_TRIAL0",
+  "n": 60,
+  "retention": 1.0,
+  "utility": 0.4746645818718214,
+  "loss": 0.24156829028397153,
+  "relative": 0.3350863910805596,
+  "missed": null
+ },
+ {
+  "condition": "BKNN_MATCHED_SHORTLIST",
+  "n": 60,
+  "retention": 0.22833333333333333,
+  "utility": 0.6190113638490194,
+  "loss": 0.0972215083067735,
+  "relative": 0.13487402818101818,
+  "missed": 0.7429428556857314
+ },
+ {
+  "condition": "BKNN_ID_TIE",
+  "n": 60,
+  "retention": 0.225,
+  "utility": 0.6183884188387221,
+  "loss": 0.09784445331707081,
+  "relative": 0.1354644194949573,
+  "missed": 0.7424743909184534
+ },
+ {
+  "condition": "BWSM_ALL_V4",
+  "n": 60,
+  "retention": 1.0,
+  "utility": 0.7162328721557929,
+  "loss": 0.0,
+  "relative": 0.0,
+  "missed": null
+ }
+]

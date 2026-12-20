@@ -1,0 +1,32 @@
+[
+ {
+  "question": "retrieval",
+  "endpoint": "retention",
+  "result": 0.22833333333333333,
+  "interpretation": "not relevance"
+ },
+ {
+  "question": "cost",
+  "endpoint": "matched ratio",
+  "result": 3.1777744623062714,
+  "interpretation": "kernel only"
+ },
+ {
+  "question": "location",
+  "endpoint": "shift",
+  "result": 1.8800000000000001,
+  "interpretation": "positions"
+ },
+ {
+  "question": "rent",
+  "endpoint": "reversals",
+  "result": 10087,
+  "interpretation": "pairs"
+ },
+ {
+  "question": "metadata",
+  "endpoint": "D03 recovered",
+  "result": 4697,
+  "interpretation": "conditional"
+ }
+]

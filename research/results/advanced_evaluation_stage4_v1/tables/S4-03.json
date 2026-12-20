@@ -1,0 +1,122 @@
+[
+ {
+  "condition": "B10",
+  "n": 60,
+  "retrieved": 10,
+  "reduction": 96.7525752608367,
+  "cosine": 0.7871095,
+  "top1": 0.45,
+  "overlap5": 0.2833333333333333,
+  "overlap10": 0.22833333333333333
+ },
+ {
+  "condition": "B20",
+  "n": 60,
+  "retrieved": 20,
+  "reduction": 93.50515052167337,
+  "cosine": 0.784969,
+  "top1": 0.4166666666666667,
+  "overlap5": 0.33666666666666667,
+  "overlap10": 0.295
+ },
+ {
+  "condition": "B30",
+  "n": 60,
+  "retrieved": 30,
+  "reduction": 90.25772578251006,
+  "cosine": 0.7795888333333334,
+  "top1": 0.3333333333333333,
+  "overlap5": 0.4266666666666667,
+  "overlap10": 0.4033333333333333
+ },
+ {
+  "condition": "B50",
+  "n": 60,
+  "retrieved": 50,
+  "reduction": 83.76287630418344,
+  "cosine": 0.7726816666666667,
+  "top1": 0.2833333333333333,
+  "overlap5": 0.55,
+  "overlap10": 0.5183333333333333
+ },
+ {
+  "condition": "B100",
+  "n": 60,
+  "retrieved": 100,
+  "reduction": 67.52575260836689,
+  "cosine": 0.7594526666666667,
+  "top1": 0.08333333333333333,
+  "overlap5": 0.78,
+  "overlap10": 0.7266666666666667
+ },
+ {
+  "condition": "Ball",
+  "n": 60,
+  "retrieved": 475.75,
+  "reduction": 0.0,
+  "cosine": 0.7364688333333334,
+  "top1": 0,
+  "overlap5": 1.0,
+  "overlap10": 1.0
+ },
+ {
+  "condition": "BFILTER",
+  "n": 60,
+  "retrieved": 475.75,
+  "reduction": 0.0,
+  "cosine": 0.6221065,
+  "top1": 1,
+  "overlap5": 0.0033333333333333335,
+  "overlap10": 0.016666666666666666
+ },
+ {
+  "condition": "BAREA_FIRST",
+  "n": 60,
+  "retrieved": 475.75,
+  "reduction": 0.0,
+  "cosine": 0.6601276666666667,
+  "top1": 1,
+  "overlap5": 0.03333333333333333,
+  "overlap10": 0.07833333333333334
+ },
+ {
+  "condition": "BRANDOM_TRIAL0",
+  "n": 60,
+  "retrieved": 475.75,
+  "reduction": 0.0,
+  "cosine": 0.6452963333333334,
+  "top1": 1,
+  "overlap5": 0.023333333333333334,
+  "overlap10": 0.02666666666666667
+ },
+ {
+  "condition": "BKNN_MATCHED_SHORTLIST",
+  "n": 60,
+  "retrieved": 10,
+  "reduction": 96.7525752608367,
+  "cosine": 0.7871095,
+  "top1": 0.7166666666666667,
+  "overlap5": 0.23666666666666666,
+  "overlap10": 0.22833333333333333
+ },
+ {
+  "condition": "BKNN_ID_TIE",
+  "n": 60,
+  "retrieved": 10,
+  "reduction": 96.7525752608367,
+  "cosine": 0.7871095,
+  "top1": 0.7166666666666667,
+  "overlap5": 0.23333333333333334,
+  "overlap10": 0.225
+ },
+ {
+  "condition": "BWSM_ALL_V4",
+  "n": 60,
+  "retrieved": 475.75,
+  "reduction": 0.0,
+  "cosine": 0.7364688333333334,
+  "top1": 0,
+  "overlap5": 1.0,
+  "overlap10": 1.0
+ }
+]
