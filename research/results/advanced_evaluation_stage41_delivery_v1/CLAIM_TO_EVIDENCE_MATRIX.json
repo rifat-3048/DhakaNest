@@ -1,0 +1,152 @@
+[
+ {
+  "id": 1,
+  "claim": "K10 is not necessary for this objective.",
+  "evidence": "Restricted retrieval excluded 77.67% of M7 Top-10 placements.",
+  "source": "statistics.json",
+  "field": "M1.retain10",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 2,
+  "claim": "Larger pools preserve more of this benchmark.",
+  "evidence": "At K100, symmetric retention reached 72.33%.",
+  "source": "statistics.json",
+  "field": "M5.retain10",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 3,
+  "claim": "Structural similarity improves on average.",
+  "evidence": "M7 lost 0.05064 cosine relative to M1.",
+  "source": "statistics.json",
+  "field": "7-1.cos",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 4,
+  "claim": "Direct scoring is practical here.",
+  "evidence": "M7 median was 2.614 ms; not a web latency.",
+  "source": "statistics.json",
+  "field": "M7.warm",
+  "aggregate": "median",
+  "n": 300,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 5,
+  "claim": "Symmetry conflicts with affordability.",
+  "evidence": "10,087 reversals across 28,545 pairs.",
+  "source": "statistics.json",
+  "field": "price-1.sym",
+  "aggregate": "sum",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 6,
+  "claim": "Premium-only is weakly monotone for fixed feasible inputs.",
+  "evidence": "Zero reversals at a 1% cut.",
+  "source": "statistics.json",
+  "field": "price-1.premium",
+  "aggregate": "sum",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 7,
+  "claim": "A trade-off remains.",
+  "evidence": "M8 lost 6.33 percentage points of preferred-amenity coverage.",
+  "source": "statistics.json",
+  "field": "8-7.amenities",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 8,
+  "claim": "Benchmark removal changes outcomes beyond Budget.",
+  "evidence": "51/60 first choices changed.",
+  "source": "statistics.json",
+  "field": "9-8.top1",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 9,
+  "claim": "The system is location-responsive.",
+  "evidence": "9/40 winners changed after equalization.",
+  "source": "statistics.json",
+  "field": "M8_equal.top1",
+  "aggregate": "mean",
+  "n": 40,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 10,
+  "claim": "Retrieval is not necessary for destination effects.",
+  "evidence": "20/40 winners changed on reversal.",
+  "source": "statistics.json",
+  "field": "M8_reverse.top1",
+  "aggregate": "mean",
+  "n": 40,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 11,
+  "claim": "Direction is consistent for mean rent, not every profile.",
+  "evidence": "All three family means fell, 52/60 individual means fell.",
+  "source": "statistics.json",
+  "field": "8-7.rent",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 12,
+  "claim": "Objective optimality is guaranteed, not preference quality.",
+  "evidence": "Exhaustive self-gap is zero by definition.",
+  "source": "statistics.json",
+  "field": "M7.gap",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 13,
+  "claim": "Tie rules matter.",
+  "evidence": "Seven first choices changed; membership changed for all 60.",
+  "source": "statistics.json",
+  "field": "M1.tie_top1",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 14,
+  "claim": "Under a premium-avoidance objective evaluate direct M8.",
+  "evidence": "43.5% of M8 placements were above prediction.",
+  "source": "statistics.json",
+  "field": "M8.above",
+  "aggregate": "mean",
+  "n": 60,
+  "status": "conditional development evidence only"
+ },
+ {
+  "id": 15,
+  "claim": "Narrow efficiency and quality claims.",
+  "evidence": "M1 median 8.958 ms is slower than M7.",
+  "source": "statistics.json",
+  "field": "M1.warm",
+  "aggregate": "median",
+  "n": 300,
+  "status": "conditional development evidence only"
+ }
+]

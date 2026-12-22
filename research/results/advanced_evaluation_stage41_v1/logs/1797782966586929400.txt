@@ -1,0 +1,33 @@
+al) ... ok
+test_price (research.advanced_evaluation_stage4.tests.Metrics.test_price) ... ok
+test_priorities (research.advanced_evaluation_stage4.tests.Metrics.test_priorities) ... ok
+test_reverse (research.advanced_evaluation_stage4.tests.Metrics.test_reverse) ... ok
+test_rng (research.advanced_evaluation_stage4.tests.Metrics.test_rng) ... ok
+test_ties (research.advanced_evaluation_stage4.tests.Metrics.test_ties) ... ok
+test_tri (research.advanced_evaluation_stage4.tests.Metrics.test_tri) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.298s
+
+OK
+
+.test_empty_candidates_not_padded) ... ok
+test_exact_ties_use_ids_even_with_reversed_input (research.ors_integration.comparator_tests.ComparatorRevisionTests.test_exact_ties_use_ids_even_with_reversed_input) ... ok
+test_full_reference_not_modified (research.ors_integration.comparator_tests.ComparatorRevisionTests.test_full_reference_not_modified) ... ok
+test_nonknn_comparators_unchanged (research.ors_integration.comparator_tests.ComparatorRevisionTests.test_nonknn_comparators_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 100 tests in 16.284s
+
+OK
+
+... ok
+test_precision_at_five_uses_binary_relevance_threshold (tests.test_recommendation_part7.RecommendationMetricTests.test_precision_at_five_uses_binary_relevance_threshold) ... ok
+test_precision_short_list_uses_returned_count_denominator (tests.test_recommendation_part7.RecommendationMetricTests.test_precision_short_list_uses_returned_count_denominator) ... ok
+test_zero_ideal_dcg_returns_zero (tests.test_recommendation_part7.RecommendationMetricTests.test_zero_ideal_dcg_returns_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 128 tests in 0.342s
+
+OK
+

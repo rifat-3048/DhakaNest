@@ -1,0 +1,7 @@
+# Central Research Claim Assessment
+
+The proposed claim is defensible if personalized means responding to supplied priorities, and interpretable means exposing component arithmetic, not demonstrated human comprehension.
+
+1. Conservative: In 60 synthetic Dhaka scenarios, an explicit eligibility and scoring pipeline combined stored model assessments and archived road times. All 540 primary outputs passed feasibility checks (INDEPENDENT_VERIFICATION.json); 223 uncertain pairs remained outside. This establishes software consistency, not real availability.
+2. Strongest supported: With fixed constraints, reversing anchor priorities changed 20/40 exhaustive premium winners (T41-10), while mandatory K10 preserved only 24.83% of that objective's ten (T41-04). A one-sided rule removed 10,087 one-percent price-cut reversals (T41-07), but reduced preferred-amenity coverage by 6.33 points vs exhaustive symmetry (T41-08). The result distinguishes membership control, soft responsiveness and price monotonicity; it cannot identify human preference or a universally best architecture.
+3. Future hypothesis only: Independent renters may prefer transparent, priority-sensitive premium scoring to structural gating. There are zero independent labels in this evaluation; M1's 0.787 versus M8's 0.736 cosine is countervailing evidence. Test blinded, independently sampled assessments and unseen scenarios with approval. Do not claim satisfaction, fair-market calibration or population effects.

@@ -1,0 +1,66 @@
+{
+ "A": {
+  "topic": "baseline",
+  "status": "REUSED_VERIFIED",
+  "scope": "production M1 hashes and archived order; exact replay",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "B": {
+  "topic": "retrieval",
+  "status": "RECOMPUTED_FOR_COMPARABILITY",
+  "scope": "reference controls only; controlled ID ties, new methods and paired endpoints require new computation",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "C": {
+  "topic": "displacement",
+  "status": "RECOMPUTED_FOR_COMPARABILITY",
+  "scope": "reference controls only; controlled ID ties, new methods and paired endpoints require new computation",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "D": {
+  "topic": "destination",
+  "status": "RECOMPUTED_FOR_COMPARABILITY",
+  "scope": "reference controls only; controlled ID ties, new methods and paired endpoints require new computation",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "E": {
+  "topic": "rent",
+  "status": "RECOMPUTED_FOR_COMPARABILITY",
+  "scope": "reference controls only; controlled ID ties, new methods and paired endpoints require new computation",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "F": {
+  "topic": "weights",
+  "status": "RECOMPUTED_FOR_COMPARABILITY",
+  "scope": "same seed and validated raw random vectors, newly ranked",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "G": {
+  "topic": "constraints",
+  "status": "RECOMPUTED_FOR_COMPARABILITY",
+  "scope": "reference controls only; controlled ID ties, new methods and paired endpoints require new computation",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "H": {
+  "topic": "timing",
+  "status": "RECOMPUTED_FOR_COMPARABILITY",
+  "scope": "new timing harness; historical latency excluded",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "I": {
+  "topic": "metadata",
+  "status": "REUSED_VERIFIED",
+  "scope": "D03 reconstruction and offset evidence only",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "J": {
+  "topic": "cases",
+  "status": "RECOMPUTED_FOR_COMPARABILITY",
+  "scope": "reference controls only; controlled ID ties, new methods and paired endpoints require new computation",
+  "compatibility": "Stage4 protected inventory and member checks, identical split and Policy B; original full feasible normalization. No historical pooling. See STAGE4_RECORD_RECONCILIATION.md."
+ },
+ "integration": {
+  "status": "NEW_EXPERIMENT",
+  "scope": "M1-M9 factorial, common objectives, recovery, independent checks"
+ }
+}

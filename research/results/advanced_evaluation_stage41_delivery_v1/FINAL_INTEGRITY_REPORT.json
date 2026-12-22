@@ -1,0 +1,18 @@
+{
+ "technical": "PASS within exploratory scope",
+ "protected": 3307,
+ "initial": "clean main",
+ "final": "new Stage 4.1 directories only",
+ "protocol_sha256": "64eade82762ba1e4b879bbc7caf739073b1496568978f8feb2da94ae6836cf57",
+ "heldout": 0,
+ "requests": 0,
+ "approval": false,
+ "primary": 540,
+ "auxiliary": 65400,
+ "verification": [
+  "INDEPENDENT_VERIFICATION.json",
+  "auxiliary_checks.json",
+  "display_checks.json"
+ ],
+ "limitations": "Scientific recovery tested on two profiles, not interrupted timing replay. No user, unseen-profile or market inference."
+}

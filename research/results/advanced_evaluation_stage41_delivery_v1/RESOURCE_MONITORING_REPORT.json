@@ -1,0 +1,110 @@
+{
+ "nominal_interval_seconds": 0.2,
+ "tree_peak": 434958336,
+ "private_peak": 418729984,
+ "worker_peak": 400117760,
+ "available_min": 553242624,
+ "monitored_seconds": 360.2359999999171,
+ "primary_seconds": 116.39100000006147,
+ "samples": 1689,
+ "caveats": "Sampled Windows working sets include shared pages. Per PID records in logs. Worker peak here is largest individual sample. No unique physical peak or cold service measurement. Sum excludes report generation, plotting and packaging.",
+ "runs": [
+  {
+   "module": "engine",
+   "args": [
+    "resumed",
+    "interrupt"
+   ],
+   "code": 73,
+   "parent": 17628,
+   "launcher": 23848,
+   "seconds": 22.281000000075437,
+   "peak": 422707200
+  },
+  {
+   "module": "engine",
+   "args": [
+    "resumed"
+   ],
+   "code": 0,
+   "parent": 27696,
+   "launcher": 28508,
+   "seconds": 14.344000000040978,
+   "peak": 422207488
+  },
+  {
+   "module": "engine",
+   "args": [
+    "continuous"
+   ],
+   "code": 0,
+   "parent": 27696,
+   "launcher": 19792,
+   "seconds": 16.5,
+   "peak": 425062400
+  },
+  {
+   "module": "engine",
+   "args": [],
+   "code": 0,
+   "parent": 27696,
+   "launcher": 17272,
+   "seconds": 116.39100000006147,
+   "peak": 434958336
+  },
+  {
+   "module": "verify",
+   "args": [],
+   "code": 0,
+   "parent": 23860,
+   "launcher": 6140,
+   "seconds": 131.93799999996554,
+   "peak": 280154112
+  },
+  {
+   "module": "analysis",
+   "args": [],
+   "code": 0,
+   "parent": 20968,
+   "launcher": 25416,
+   "seconds": 10.875,
+   "peak": 254529536
+  },
+  {
+   "module": "tests",
+   "args": [],
+   "code": 0,
+   "parent": 21816,
+   "launcher": 7188,
+   "seconds": 21.45299999997951,
+   "peak": 425885696
+  },
+  {
+   "module": "audit",
+   "args": [],
+   "code": 1,
+   "parent": 29380,
+   "launcher": 13432,
+   "seconds": 2.093999999924563,
+   "peak": 121487360
+  },
+  {
+   "module": "audit",
+   "args": [],
+   "code": 0,
+   "parent": 24504,
+   "launcher": 9924,
+   "seconds": 2.093999999924563,
+   "peak": 119492608
+  },
+  {
+   "module": "supplement",
+   "args": [],
+   "code": 0,
+   "parent": 28992,
+   "launcher": 6772,
+   "seconds": 22.265999999945052,
+   "peak": 71888896
+  }
+ ]
+}
