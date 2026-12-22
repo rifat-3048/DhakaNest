@@ -1,0 +1,1 @@
+The first bundle attempt stopped before writing reports: git rev-parse HEAD rejected the sandbox owner's SID. The final command uses Stage 4.1's repository-specific command-line setting for this read-only query. No persistent configuration changes.

@@ -1,0 +1,8 @@
+% Requires longtable
+\begingroup\scriptsize\setlength{\tabcolsep}{2pt}\begin{longtable}{lllllllll}
+first & second & wins & ties & losses & MAE & relative\_pct & RMSE & MedAE \\
+\hline\endhead
+xgboost & catboost & 1154 & 0 & 1135 & 63.9295 & 1.7585 & 395.6839 & -67.8190 \\
+xgboost & random\_forest & 1284 & 0 & 1005 & 150.1680 & 4.0349 & 167.3382 & 103.4355 \\
+catboost & random\_forest & 1224 & 0 & 1065 & 86.2385 & 2.3172 & -228.3457 & 171.2545 \\
+\end{longtable}\endgroup

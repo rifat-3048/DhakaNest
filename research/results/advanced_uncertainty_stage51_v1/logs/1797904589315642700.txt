@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\DhakaNest\research\advanced_uncertainty_stage51\verify.py", line 125, in <module>
+    with offline():run()
+                   ^^^^^
+  File "D:\DhakaNest\research\advanced_uncertainty_stage51\verify.py", line 62, in run
+    check(not loses(max(0,v-1e-6),what),str((r,what)))
+  File "D:\DhakaNest\research\advanced_evaluation_stage4\common.py", line 25, in check
+    if not v:raise ValueError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^
+ValueError: ({'profile': 'tenant-03-18', 'm': '7', 't': '30', 'n': '454', 'winner': '271', 'gap': '0.014421052631579001', 'gap5': '0.036643243243243306', 'cut': '0.0009085822664770538', 'ties': '0', 'near': '0', 'cert1': '1', 'cert2': '1', 'cert5': '0', 'cert10': '0', 'cert15': '0', 'cert20': '0', 'cert30': '0', 'winnerBound': '0.02646350860595703', 'winnerStatus': 'VERIFIED_NUMERICAL', 'rivalBound': '0.08798599243164062', 'rivalStatus': 'VERIFIED_NUMERICAL', 'bothBound': '0.022214889526367188', 'bothStatus': 'VERIFIED_NUMERICAL', 'globalBound': '0.05', 'globalStatus': 'UPPER_BOUND'}, 'winner')

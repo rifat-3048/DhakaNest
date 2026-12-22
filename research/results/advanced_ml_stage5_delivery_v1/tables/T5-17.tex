@@ -1,0 +1,20 @@
+% Requires longtable
+\begingroup\scriptsize\setlength{\tabcolsep}{2pt}\begin{longtable}{lllll}
+model & feature & columns & importance & fraction \\
+\hline\endhead
+xgboost & broad\_area & 68 & 0.4428 & 0.4428 \\
+xgboost & model\_micro\_area & 197 & 0.4800 & 0.4800 \\
+xgboost & area\_sqft & 1 & 0.0365 & 0.0365 \\
+xgboost & bedrooms & 1 & 0.0045 & 0.0045 \\
+xgboost & bathrooms & 1 & 0.0362 & 0.0362 \\
+catboost & broad\_area & 1 & 30.2382 & 0.3024 \\
+catboost & model\_micro\_area & 1 & 12.6532 & 0.1265 \\
+catboost & area\_sqft & 1 & 47.3405 & 0.4734 \\
+catboost & bedrooms & 1 & 4.8317 & 0.0483 \\
+catboost & bathrooms & 1 & 4.9364 & 0.0494 \\
+random\_forest & broad\_area & 68 & 0.1215 & 0.1215 \\
+random\_forest & model\_micro\_area & 197 & 0.0918 & 0.0918 \\
+random\_forest & area\_sqft & 1 & 0.5736 & 0.5736 \\
+random\_forest & bedrooms & 1 & 0.0665 & 0.0665 \\
+random\_forest & bathrooms & 1 & 0.1467 & 0.1467 \\
+\end{longtable}\endgroup

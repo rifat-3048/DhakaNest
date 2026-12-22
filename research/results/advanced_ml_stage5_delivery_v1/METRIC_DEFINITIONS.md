@@ -1,0 +1,5 @@
+# Metric Definitions
+
+Let y be positive recorded monthly BDT, p positive archived BDT, r=p-y (opposite the archived residual), a=|r|. Invalid, nonfinite or misaligned rows block analysis; none were dropped. One vote per row. MAE=mean(a); MSE=mean(r²) in BDT²; RMSE its root; R²=1-sum(r²)/sum((y-mean(y))²), blank for constant targets. MedAE, P75/90/95/99 and maximum summarize a with linear quantiles. Bias and med_bias summarize signed r. trim5 removes floor(0.05n) losses per tail. Under and over are strict percentages.
+
+MAPE and MedAPE summarize 100a/y, sMAPE averages 200a/(p+y), WAPE=100 sum(a)/sum(y); RMSLE uses log(1+p)-log(1+y). Within thresholds inclusive; above and below count signed misses. Low y magnifies percentage error; WAPE emphasizes large rents. Calibration regresses y on p descriptively; gap is absolute bin mean bias. Correlations are Pearson. Pair gains subtract first loss from second, relative to the second; R² uses first minus second. Positive and negative contributions are signed, not shares of gross improvement.

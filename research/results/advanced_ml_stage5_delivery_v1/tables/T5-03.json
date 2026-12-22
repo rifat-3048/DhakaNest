@@ -1,0 +1,1 @@
+[{"feature":"area_sqft","units":"sq ft","transform":"median"},{"feature":"bedrooms","units":"count","transform":"median"},{"feature":"bathrooms","units":"count","transform":"median"},{"feature":"broad_area","units":"category","transform":"mode + indicators / native Cat"},{"feature":"model_micro_area","units":"pooled category","transform":"mode + indicators / native Cat"}]

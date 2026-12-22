@@ -1,0 +1,3 @@
+# Dependence Assumptions
+
+The resampling unit is the recorded duplicate group, not a verified dwelling. Each draw samples as many groups as observed with replacement and expands all members, retaining paired model outcomes and variable row totals. This approximates independent groups under the historical mixture only. Nearby units, repeated layouts, omitted features and common training induce residual dependence. XGBoost and CatBoost absolute errors correlate 0.946. Intervals cannot quantify retraining, winner selection, time drift or city-wide sampling. A new spatial/temporal blocked study needs independent property IDs.

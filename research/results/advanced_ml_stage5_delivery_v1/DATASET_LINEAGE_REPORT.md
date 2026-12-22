@@ -1,0 +1,7 @@
+# Dataset Lineage Report
+
+Notebook 00 and the raw/processed manifests trace ml/data/raw/houserentdhaka.csv (28,800 rows) through removal of the index and 13,541 repeated rows, leaving 15,259. Eleven invalid entries were excluded, not assigned zero rent. The remaining 15,248 records retain expensive observations. Location text was normalized into broad and micro areas; support below 30 was pooled by broad area. Data are historical listing proxies. Source collection dates, sampling frame, building identity, executed leases and contemporary representativeness are not established.
+
+A seed-42 grouped split searched size and distribution balance (100 outer and 10 inner candidates; size, rent-band and broad-area discrepancies weighted 10:2:1). The 10,668 training, 2,289 validation and 2,291 test rows reconstruct the processed dataset exactly by record_id. Their 9,723, 2,083 and 2,084 duplicate groups are disjoint. The separate unseen-location diagnostic is not a fourth partition to add to this total.
+
+Candidate hashes in MODEL_ARTIFACT_LINEAGE match archived files. Selection recorded at 09:37:08 UTC on 31 July 2026 precedes official access at 09:37:47. The official metrics identify native XGBoost df6e3277, not production e63b4c21. The latter used 12,957 train plus validation rows, zero test rows, 468 trees and a new preprocessor. The 2,500 synthetic assessment provenance entries reference the deployed manifest. History is documentary, not a forensic guarantee of every past access.

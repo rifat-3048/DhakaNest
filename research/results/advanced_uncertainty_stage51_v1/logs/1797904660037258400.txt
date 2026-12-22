@@ -1,0 +1,27 @@
+A0 original
+A-50 original
+A-40 original
+A-30 original
+A-25 original
+A-20 original
+A-15 original
+A-10 original
+A-5 original
+A-2 original
+A-1 original
+A1 original
+A2 original
+A5 original
+A10 original
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\DhakaNest\research\advanced_uncertainty_stage51\verify.py", line 125, in <module>
+    with offline():run()
+                   ^^^^^
+  File "D:\DhakaNest\research\advanced_uncertainty_stage51\verify.py", line 113, in run
+    check(chosen==list(r['ids'][j,0]),str((k,key,name)))
+  File "D:\DhakaNest\research\advanced_evaluation_stage4\common.py", line 25, in check
+    if not v:raise ValueError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^
+ValueError: ('A15', 'base_3', 'tenant-08-12')

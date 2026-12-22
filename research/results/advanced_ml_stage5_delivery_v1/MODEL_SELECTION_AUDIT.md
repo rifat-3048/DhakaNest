@@ -1,0 +1,3 @@
+# Model Selection Audit
+
+The winner manifest orders validation MAE then RMSE then R². Reconstructed values agree at reported precision; no tie-break needed. Training-to-validation MAE gaps about 471/580/802 BDT for XGB/Cat/RF suggest different optimism; reuse of validation for early stopping and selection affects the comparison. Official test is not a second competition. Separate unseen micro-area summaries (1,119 cases, primary unknown handling) report MAE 2,770.13/2,781.09/2,843.30 and R² .671/.651/.658 (ml/evidence/metrics/*_unseen_location_comparison.csv). These are aggregate diagnostics only; no paired inference or pooling.
